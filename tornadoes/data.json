@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-03T06:15:43Z",
+  "generated_at": "2026-12-04T14:19:33Z",
   "recent": [
+    {
+      "date": "2026-12-04T11:42:00+00:00",
+      "ef": "UNK",
+      "location": "3 N Clay City",
+      "county": "Baldwin",
+      "state": "AL",
+      "lat": "30.52",
+      "lon": "-87.79",
+      "notes": "Trees and powerlines down along CR48 near the CR9 junction... matching a tornado debris signature on radar. Time estimated from radar. (MOB)"
+    },
+    {
+      "date": "2026-12-02T17:17:00+00:00",
+      "ef": "UNK",
+      "location": "2 E Sun City",
+      "county": "Maricopa",
+      "state": "AZ",
+      "lat": "33.62",
+      "lon": "-112.24",
+      "notes": "***DELAYED REPORT***A brief EF-0 tornado with maximum winds of 65-85 mph touched down in Peoria... just southwest of the Peoria Sports Complex. Based on the damage surv (PSR)"
+    },
     {
       "date": "2026-11-29T21:20:00+00:00",
       "ef": "UNK",
