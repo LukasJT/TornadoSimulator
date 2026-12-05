@@ -1,6 +1,106 @@
 {
-  "generated_at": "2026-12-04T14:19:33Z",
+  "generated_at": "2026-12-05T15:13:04Z",
   "recent": [
+    {
+      "date": "2026-12-04T22:17:00+00:00",
+      "ef": "UNK",
+      "location": "5 NE Hentown",
+      "county": "Early",
+      "state": "GA",
+      "lat": "31.34",
+      "lon": "-84.8",
+      "notes": "Tornadic debris signature (TDS) on radar with a corresponding picture of a wall cloud from this area. There was likely a brief tornado touchdown in this rural area base (TAE)"
+    },
+    {
+      "date": "2026-12-04T21:12:00+00:00",
+      "ef": "UNK",
+      "location": "2 NE Saffold",
+      "county": "Early",
+      "state": "GA",
+      "lat": "31.14",
+      "lon": "-85.02",
+      "notes": "Numerous pictures and video of a rotating wall cloud in the area with a brief TDS (tornadic debris signature) appearing on radar. Likely a brief tornado touchdown. No d (TAE)"
+    },
+    {
+      "date": "2026-12-04T16:18:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Polkville",
+      "county": "Scott",
+      "state": "MS",
+      "lat": "32.25",
+      "lon": "-89.69",
+      "notes": "TDS on Hwy 13. (JAN)"
+    },
+    {
+      "date": "2026-12-04T16:08:00+00:00",
+      "ef": "UNK",
+      "location": "2 S Cross Roads",
+      "county": "Rankin",
+      "state": "MS",
+      "lat": "32.22",
+      "lon": "-89.77",
+      "notes": "TDS on Hwy 43. (JAN)"
+    },
+    {
+      "date": "2026-12-04T16:00:00+00:00",
+      "ef": "UNK",
+      "location": "5 N Johns",
+      "county": "Rankin",
+      "state": "MS",
+      "lat": "32.2",
+      "lon": "-89.84",
+      "notes": "TDS noted just E of Johns Shiloh rd. (JAN)"
+    },
+    {
+      "date": "2026-12-04T13:55:00+00:00",
+      "ef": "UNK",
+      "location": "4 S Ratliff Ferry",
+      "county": "Rankin",
+      "state": "MS",
+      "lat": "32.54",
+      "lon": "-89.85",
+      "notes": "TDS noted along Pete Lake Rd... along with video of the tornado. (JAN)"
+    },
+    {
+      "date": "2026-12-04T12:53:00+00:00",
+      "ef": "UNK",
+      "location": "1 SE Clinton",
+      "county": "Hinds",
+      "state": "MS",
+      "lat": "32.32",
+      "lon": "-90.33",
+      "notes": "Power lines down across Springridge Rd. at Abby Oaks Dr. (JAN)"
+    },
+    {
+      "date": "2026-12-04T12:51:00+00:00",
+      "ef": "UNK",
+      "location": "2 SW Clinton",
+      "county": "Hinds",
+      "state": "MS",
+      "lat": "32.31",
+      "lon": "-90.35",
+      "notes": "This tornado started just to the southwest of the Old Vineyard neighborhood and impacted multiple homes in that neighborhood before crossing Springridge road... crossin (JAN)"
+    },
+    {
+      "date": "2026-12-04T12:50:00+00:00",
+      "ef": "UNK",
+      "location": "2 S Clinton",
+      "county": "Hinds",
+      "state": "MS",
+      "lat": "32.32",
+      "lon": "-90.34",
+      "notes": "Home sustained roof damage with multiple trees down in the Kirkwood Subdivision on Royal Oak Dr. (JAN)"
+    },
+    {
+      "date": "2026-12-04T12:50:00+00:00",
+      "ef": "UNK",
+      "location": "1 SW Clinton",
+      "county": "Hinds",
+      "state": "MS",
+      "lat": "32.32",
+      "lon": "-90.35",
+      "notes": "Numerous trees down in Olde Vineyard Subdivision off Clinton-Raymond Rd... with a house sustaining roof damage on Concord Dr. (JAN)"
+    },
     {
       "date": "2026-12-04T11:42:00+00:00",
       "ef": "UNK",
