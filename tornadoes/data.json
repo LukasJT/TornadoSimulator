@@ -1,6 +1,116 @@
 {
-  "generated_at": "2026-12-05T15:13:04Z",
+  "generated_at": "2026-12-06T15:15:34Z",
   "recent": [
+    {
+      "date": "2026-12-06T13:15:00+00:00",
+      "ef": "UNK",
+      "location": "4 NW Tomnolen",
+      "county": "Webster",
+      "state": "MS",
+      "lat": "33.52",
+      "lon": "-89.42",
+      "notes": "Mobile home damage at Union Church Road. Possible tornado. (JAN)"
+    },
+    {
+      "date": "2026-12-06T06:26:00+00:00",
+      "ef": "UNK",
+      "location": "Siloam Springs",
+      "county": "Benton",
+      "state": "AR",
+      "lat": "36.19",
+      "lon": "-94.54",
+      "notes": "Radar confirmed by CC drop. Reports of power lines down. (TSA)"
+    },
+    {
+      "date": "2026-12-06T03:52:00+00:00",
+      "ef": "UNK",
+      "location": "1 SW Toltec Mounds Stat",
+      "county": "Lonoke",
+      "state": "AR",
+      "lat": "34.64",
+      "lon": "-92.07",
+      "notes": "Roof reported blown off garage. Windows were blown out of a nearby house... outbuilding destroyed. (LZK)"
+    },
+    {
+      "date": "2026-12-06T01:12:00+00:00",
+      "ef": "UNK",
+      "location": "3 NW Ada",
+      "county": "Pontotoc",
+      "state": "OK",
+      "lat": "34.79",
+      "lon": "-96.71",
+      "notes": "Pictures received from Emergency Manager. (OUN)"
+    },
+    {
+      "date": "2026-12-06T00:33:00+00:00",
+      "ef": "UNK",
+      "location": "2 N Marlow",
+      "county": "Stephens",
+      "state": "OK",
+      "lat": "34.68",
+      "lon": "-97.96",
+      "notes": "Likely tornado. Marlow EM reports structural damage and semi overturned on US-81. (OUN)"
+    },
+    {
+      "date": "2026-12-06T00:25:00+00:00",
+      "ef": "UNK",
+      "location": "4 E Davis",
+      "county": "Murray",
+      "state": "OK",
+      "lat": "34.51",
+      "lon": "-97.05",
+      "notes": "Tornado developed between Davis and Sulphur and moved northeast. EM reports home destroyed 5 miles north of Sulphur. Tornado likely continued northeast into SW Pontotoc (OUN)"
+    },
+    {
+      "date": "2026-12-06T00:04:00+00:00",
+      "ef": "UNK",
+      "location": "3 S Turner Falls",
+      "county": "Murray",
+      "state": "OK",
+      "lat": "34.38",
+      "lon": "-97.16",
+      "notes": "Storm chaser observation of a tornado south of Turner Falls and north of Springer. (OUN)"
+    },
+    {
+      "date": "2026-12-05T23:03:00+00:00",
+      "ef": "UNK",
+      "location": "2 W Burkburnett",
+      "county": "Wichita",
+      "state": "TX",
+      "lat": "34.1",
+      "lon": "-98.6",
+      "notes": "Livestream video from broadcast media. (OUN)"
+    },
+    {
+      "date": "2026-12-05T22:50:00+00:00",
+      "ef": "UNK",
+      "location": "6 W Iowa Park",
+      "county": "Wichita",
+      "state": "TX",
+      "lat": "33.98",
+      "lon": "-98.77",
+      "notes": "Spotter report of brief tornado west of Iowa Park. (OUN)"
+    },
+    {
+      "date": "2026-12-05T22:39:00+00:00",
+      "ef": "UNK",
+      "location": "6 NW Kamay",
+      "county": "Wichita",
+      "state": "TX",
+      "lat": "33.93",
+      "lon": "-98.86",
+      "notes": "Spotter report of brief tornado north of Kadane Corner. (OUN)"
+    },
+    {
+      "date": "2026-12-05T22:29:00+00:00",
+      "ef": "UNK",
+      "location": "4 NE Maysville",
+      "county": "McClain",
+      "state": "OK",
+      "lat": "34.86",
+      "lon": "-97.37",
+      "notes": "Live coverage of tornado on broadcast media between Maysville and Wayne. (OUN)"
+    },
     {
       "date": "2026-12-04T22:17:00+00:00",
       "ef": "UNK",
@@ -50,6 +160,16 @@
       "lat": "32.2",
       "lon": "-89.84",
       "notes": "TDS noted just E of Johns Shiloh rd. (JAN)"
+    },
+    {
+      "date": "2026-12-04T15:57:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Johns",
+      "county": "Rankin",
+      "state": "MS",
+      "lat": "32.19",
+      "lon": "-89.86",
+      "notes": "This tornado touched down near the intersection of Johns Shiloh Road and Kersh Road where it did minor tree damage in a narrow... concentrated corridor. It tracked nort (JAN)"
     },
     {
       "date": "2026-12-04T13:55:00+00:00",
