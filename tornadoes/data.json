@@ -1,6 +1,106 @@
 {
-  "generated_at": "2026-12-06T15:15:34Z",
+  "generated_at": "2026-12-07T18:28:58Z",
   "recent": [
+    {
+      "date": "2026-12-06T23:22:00+00:00",
+      "ef": "UNK",
+      "location": "3 NW Gordonville",
+      "county": "Lowndes",
+      "state": "AL",
+      "lat": "32.17",
+      "lon": "-86.75",
+      "notes": "TDS observed on radar between Johnson Road and CR 17. (BMX)"
+    },
+    {
+      "date": "2026-12-06T22:40:00+00:00",
+      "ef": "UNK",
+      "location": "2 NW Stewartville",
+      "county": "Coosa",
+      "state": "AL",
+      "lat": "33.1",
+      "lon": "-86.26",
+      "notes": "Trees down in the area of Jones Lake Road near the Talladega/Coosa county line. TDS observed via radar. (BMX)"
+    },
+    {
+      "date": "2026-12-06T21:30:00+00:00",
+      "ef": "UNK",
+      "location": "Trio",
+      "county": "Bibb",
+      "state": "AL",
+      "lat": "32.91",
+      "lon": "-87.02",
+      "notes": "TDS observed at CR 29 and Highway 82. Several trees down in the same area. (BMX)"
+    },
+    {
+      "date": "2026-12-06T21:08:00+00:00",
+      "ef": "UNK",
+      "location": "1 NE Tuskeegee Universi",
+      "county": "Macon",
+      "state": "AL",
+      "lat": "32.44",
+      "lon": "-85.7",
+      "notes": "TDS observed on the north side of Tuskegee. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:49:00+00:00",
+      "ef": "UNK",
+      "location": "2 N Legion Field",
+      "county": "Jefferson",
+      "state": "AL",
+      "lat": "33.53",
+      "lon": "-86.84",
+      "notes": "Roof damage to a warehouse and downed trees along Finley Boulevard with a TDS. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:45:00+00:00",
+      "ef": "UNK",
+      "location": "Midfield",
+      "county": "Jefferson",
+      "state": "AL",
+      "lat": "33.47",
+      "lon": "-86.91",
+      "notes": "TDS observed on BMX radar. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:15:00+00:00",
+      "ef": "UNK",
+      "location": "4 W Birmingport",
+      "county": "Jefferson",
+      "state": "AL",
+      "lat": "33.55",
+      "lon": "-87.17",
+      "notes": "Structure damage on Buddy Vines Camp Road west of Birmingport. Likely tornado damage. Time estimated based on radar. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:00:00+00:00",
+      "ef": "UNK",
+      "location": "4 W Wilsonville",
+      "county": "Shelby",
+      "state": "AL",
+      "lat": "33.24",
+      "lon": "-86.55",
+      "notes": "Report of trees down and at least one residence damaged in the area of CR 55 and 48/Blue Springs Road. TDS observed. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:00:00+00:00",
+      "ef": "UNK",
+      "location": "4 NW Wilsonville",
+      "county": "Shelby",
+      "state": "AL",
+      "lat": "33.26",
+      "lon": "-86.54",
+      "notes": "Damage reported at Four Mile Baptist Church in Wilsonville. (BMX)"
+    },
+    {
+      "date": "2026-12-06T13:15:00+00:00",
+      "ef": "UNK",
+      "location": "4 SW Phoenix",
+      "county": "Warren",
+      "state": "MS",
+      "lat": "32.54",
+      "lon": "-90.61",
+      "notes": "Extensive tree damage along Youngton Rd 1 mile S of county line. (JAN)"
+    },
     {
       "date": "2026-12-06T13:15:00+00:00",
       "ef": "UNK",
@@ -9,7 +109,17 @@
       "state": "MS",
       "lat": "33.52",
       "lon": "-89.42",
-      "notes": "Mobile home damage at Union Church Road. Possible tornado. (JAN)"
+      "notes": "*** 1 INJ *** Mobile home damage at Union Church Road. 1 resident of the mobile home was injured. (JAN)"
+    },
+    {
+      "date": "2026-12-06T12:30:00+00:00",
+      "ef": "UNK",
+      "location": "1 NW Maumelle",
+      "county": "Pulaski",
+      "state": "AR",
+      "lat": "34.86",
+      "lon": "-92.42",
+      "notes": "A storm survey found that a brief EF-1 tornado touched down just off Hidden Valley Loop and continued over Odom Boulevard and Ouachita Drive causing roof and tree damag (LZK)"
     },
     {
       "date": "2026-12-06T06:26:00+00:00",
@@ -22,14 +132,44 @@
       "notes": "Radar confirmed by CC drop. Reports of power lines down. (TSA)"
     },
     {
-      "date": "2026-12-06T03:52:00+00:00",
+      "date": "2026-12-06T03:51:00+00:00",
       "ef": "UNK",
       "location": "1 SW Toltec Mounds Stat",
       "county": "Lonoke",
       "state": "AR",
       "lat": "34.64",
-      "lon": "-92.07",
-      "notes": "Roof reported blown off garage. Windows were blown out of a nearby house... outbuilding destroyed. (LZK)"
+      "lon": "-92.08",
+      "notes": "An EF-1 tornado with max winds of 95 mph touched down near Plum Bayou Mounds Archeological State Park. (LZK)"
+    },
+    {
+      "date": "2026-12-06T03:41:00+00:00",
+      "ef": "UNK",
+      "location": "5 SW Kurthwood",
+      "county": "Vernon",
+      "state": "LA",
+      "lat": "31.28",
+      "lon": "-93.2",
+      "notes": "Damage noted to pine trees where tornado crossed Hawthorne Rd west of Highway 117. (LCH)"
+    },
+    {
+      "date": "2026-12-06T03:38:00+00:00",
+      "ef": "UNK",
+      "location": "6 NW Slagle",
+      "county": "Vernon",
+      "state": "LA",
+      "lat": "31.25",
+      "lon": "-93.22",
+      "notes": "A tornado touched down near Tank Trail Road west of Highway 117 as noted by a tornado debris signature from KPOE radar data. The tornado continued northeast through nor (LCH)"
+    },
+    {
+      "date": "2026-12-06T03:36:00+00:00",
+      "ef": "UNK",
+      "location": "6 SW Kurthwood",
+      "county": "Vernon",
+      "state": "LA",
+      "lat": "31.25",
+      "lon": "-93.21",
+      "notes": "A tornado path began near the intersection of Tank Trail Road and West Hawthorne Road. The path traveled north - northeast through the forest and ended 1/3 of mile west (LCH)"
     },
     {
       "date": "2026-12-06T01:12:00+00:00",
@@ -110,6 +250,26 @@
       "lat": "34.86",
       "lon": "-97.37",
       "notes": "Live coverage of tornado on broadcast media between Maysville and Wayne. (OUN)"
+    },
+    {
+      "date": "2026-12-05T21:08:00+00:00",
+      "ef": "UNK",
+      "location": "2 NE Union",
+      "county": "Scurry",
+      "state": "TX",
+      "lat": "32.75",
+      "lon": "-100.97",
+      "notes": "Scurry County Emergency Management shared dashcam video of a tornado with debris being lofted near the Snyder Gas Plant. (MAF)"
+    },
+    {
+      "date": "2026-12-05T20:43:00+00:00",
+      "ef": "UNK",
+      "location": "4 NE Lake J.b. Thomas",
+      "county": "Borden",
+      "state": "TX",
+      "lat": "32.63",
+      "lon": "-101.21",
+      "notes": "Confirmed tornado from spotter picture shared on social media near FM 1610. No visible damage noted from storm damage survey. (MAF)"
     },
     {
       "date": "2026-12-04T22:17:00+00:00",
