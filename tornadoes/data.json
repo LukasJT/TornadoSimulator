@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-07T18:28:58Z",
+  "generated_at": "2026-12-08T17:40:42Z",
   "recent": [
+    {
+      "date": "2026-12-07T01:17:00+00:00",
+      "ef": "UNK",
+      "location": "3 SW Canton",
+      "county": "Wayne",
+      "state": "MI",
+      "lat": "42.27",
+      "lon": "-83.51",
+      "notes": "Confirmed EF0 with max winds of 75 mph and path length of 0.5 mile. The period of the Tornado report was 1 minute. (DTX)"
+    },
+    {
+      "date": "2026-12-07T00:31:00+00:00",
+      "ef": "UNK",
+      "location": "4 NW Midway",
+      "county": "Massac",
+      "state": "IL",
+      "lat": "37.28",
+      "lon": "-88.67",
+      "notes": "A brief EF0 tornado touched down east of route 145. (PAH)"
+    },
+    {
+      "date": "2026-12-06T23:51:00+00:00",
+      "ef": "UNK",
+      "location": "2 E Pittsburg",
+      "county": "Williamson",
+      "state": "IL",
+      "lat": "37.77",
+      "lon": "-88.81",
+      "notes": "A brief EF0 tornado touched down near Paulton... IL. (PAH)"
+    },
+    {
+      "date": "2026-12-06T23:23:00+00:00",
+      "ef": "UNK",
+      "location": "4 S Clay County Country",
+      "county": "Clay",
+      "state": "AL",
+      "lat": "33.22",
+      "lon": "-85.81",
+      "notes": "An EF-0 tornado was confirmed. Path length 1.18 miles. Max wind 65 mph. (BMX)"
+    },
     {
       "date": "2026-12-06T23:22:00+00:00",
       "ef": "UNK",
@@ -19,7 +59,27 @@
       "state": "AL",
       "lat": "33.1",
       "lon": "-86.26",
-      "notes": "Trees down in the area of Jones Lake Road near the Talladega/Coosa county line. TDS observed via radar. (BMX)"
+      "notes": "An EF-1 tornado was confirmed in Coosa and Talladega counties. Path length 4.52 miles. Max wind 90 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T22:33:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Weogufka",
+      "county": "Coosa",
+      "state": "AL",
+      "lat": "33.08",
+      "lon": "-86.32",
+      "notes": "An EF-0 tornado was confirmed. Path length 1.3 miles. Max wind 60 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T21:42:00+00:00",
+      "ef": "UNK",
+      "location": "5 SE Opelika Sportsplex",
+      "county": "Lee",
+      "state": "AL",
+      "lat": "32.61",
+      "lon": "-85.32",
+      "notes": "An EF-0 tornado was confirmed. Path length 0.61 miles. Max wind 65 mph. (BMX)"
     },
     {
       "date": "2026-12-06T21:30:00+00:00",
@@ -42,6 +102,26 @@
       "notes": "TDS observed on the north side of Tuskegee. (BMX)"
     },
     {
+      "date": "2026-12-06T21:03:00+00:00",
+      "ef": "UNK",
+      "location": "3 W Tuskegee University",
+      "county": "Macon",
+      "state": "AL",
+      "lat": "32.42",
+      "lon": "-85.75",
+      "notes": "An EF-2 tornado was confirmed in Tuskegee. Path length 12.44 miles. Max wind 120 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T20:19:00+00:00",
+      "ef": "UNK",
+      "location": "2 E Shubuta",
+      "county": "Clarke",
+      "state": "MS",
+      "lat": "31.86",
+      "lon": "-88.66",
+      "notes": "This brief tornado begin just south of County Road 510 east of Shubuta snapping numerous trees and ended just north of County Road 510 snapping and uprooting a few tree (JAN)"
+    },
+    {
       "date": "2026-12-06T19:49:00+00:00",
       "ef": "UNK",
       "location": "2 N Legion Field",
@@ -52,6 +132,16 @@
       "notes": "Roof damage to a warehouse and downed trees along Finley Boulevard with a TDS. (BMX)"
     },
     {
+      "date": "2026-12-06T19:48:00+00:00",
+      "ef": "UNK",
+      "location": "1 NE Birmingham Souther",
+      "county": "Jefferson",
+      "state": "AL",
+      "lat": "33.53",
+      "lon": "-86.84",
+      "notes": "An EF-0 tornado was confirmed. Path length 1.5 miles. Max wind 70 mph. (BMX)"
+    },
+    {
       "date": "2026-12-06T19:45:00+00:00",
       "ef": "UNK",
       "location": "Midfield",
@@ -60,6 +150,26 @@
       "lat": "33.47",
       "lon": "-86.91",
       "notes": "TDS observed on BMX radar. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:44:00+00:00",
+      "ef": "UNK",
+      "location": "1 SE Midfield",
+      "county": "Jefferson",
+      "state": "AL",
+      "lat": "33.45",
+      "lon": "-86.9",
+      "notes": "An EF-0 tornado was confirmed. Path length 2.55 miles. Max wind 80 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T19:15:00+00:00",
+      "ef": "UNK",
+      "location": "1 W Little Shoal",
+      "county": "Jefferson",
+      "state": "AL",
+      "lat": "33.49",
+      "lon": "-87.27",
+      "notes": "An EF-0 tornado was confirmed. Path length 9.33 miles. Max wind 70 mph. (BMX)"
     },
     {
       "date": "2026-12-06T19:15:00+00:00",
@@ -92,14 +202,54 @@
       "notes": "Damage reported at Four Mile Baptist Church in Wilsonville. (BMX)"
     },
     {
-      "date": "2026-12-06T13:15:00+00:00",
+      "date": "2026-12-06T18:56:00+00:00",
       "ef": "UNK",
-      "location": "4 SW Phoenix",
-      "county": "Warren",
+      "location": "4 NE Columbiana",
+      "county": "Shelby",
+      "state": "AL",
+      "lat": "33.22",
+      "lon": "-86.58",
+      "notes": "An EF-1 tornado was confirmed. Path length 5.15 miles. Max wind 110 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T13:58:00+00:00",
+      "ef": "UNK",
+      "location": "West",
+      "county": "Holmes",
       "state": "MS",
-      "lat": "32.54",
-      "lon": "-90.61",
-      "notes": "Extensive tree damage along Youngton Rd 1 mile S of county line. (JAN)"
+      "lat": "33.2",
+      "lon": "-89.78",
+      "notes": "This very brief... weak tornado tracked through downtown west and did minor tree damage and roof damage. One tree fell onto and damaged a home. Several other homes had (JAN)"
+    },
+    {
+      "date": "2026-12-06T13:38:00+00:00",
+      "ef": "UNK",
+      "location": "4 E Hamilton",
+      "county": "Marion",
+      "state": "AL",
+      "lat": "34.14",
+      "lon": "-87.92",
+      "notes": "An EF-1 tornado was confirmed. Path length 2.5 miles. Max wind 100 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T13:30:00+00:00",
+      "ef": "UNK",
+      "location": "3 N Ebenezer",
+      "county": "Holmes",
+      "state": "MS",
+      "lat": "33.02",
+      "lon": "-90.08",
+      "notes": "Corrected for coordinates. This brief tornado touched down between Price Road and Ebenezer Road. It uprooted and snapped several softwood trees on Ebenezer Road. It cro (JAN)"
+    },
+    {
+      "date": "2026-12-06T13:30:00+00:00",
+      "ef": "UNK",
+      "location": "2 NW Franklin",
+      "county": "Holmes",
+      "state": "MS",
+      "lat": "33.05",
+      "lon": "-90.04",
+      "notes": "This brief tornado touched down between Price Road and Ebenezer Road. It uprooted and snapped several softwood trees on Ebenezer Road. It crossed Hickory Spring Road wh (JAN)"
     },
     {
       "date": "2026-12-06T13:15:00+00:00",
@@ -112,6 +262,36 @@
       "notes": "*** 1 INJ *** Mobile home damage at Union Church Road. 1 resident of the mobile home was injured. (JAN)"
     },
     {
+      "date": "2026-12-06T13:13:00+00:00",
+      "ef": "UNK",
+      "location": "4 SW Phoenix",
+      "county": "Warren",
+      "state": "MS",
+      "lat": "32.54",
+      "lon": "-90.61",
+      "notes": "This brief... weak tornado began in Warren County and tracked into Yazoo County along Phoenix road. Along the path... several uprooted and snapped pines were noted. The (JAN)"
+    },
+    {
+      "date": "2026-12-06T13:13:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Stewart",
+      "county": "Webster",
+      "state": "MS",
+      "lat": "33.51",
+      "lon": "-89.42",
+      "notes": "*** 1 INJ *** This tornado moved northeastward along Union Church Road where it damaged softwood trees and several structures. A property with several buildings on it i (JAN)"
+    },
+    {
+      "date": "2026-12-06T12:42:00+00:00",
+      "ef": "UNK",
+      "location": "3 W Aberdeen",
+      "county": "Monroe",
+      "state": "MS",
+      "lat": "33.82",
+      "lon": "-88.6",
+      "notes": "An EF1 tornado affected the west side of Aberdeen... MS. Minor home damage was observed with numerous trees snapped and uprooted. (MEG)"
+    },
+    {
       "date": "2026-12-06T12:30:00+00:00",
       "ef": "UNK",
       "location": "1 NW Maumelle",
@@ -120,6 +300,16 @@
       "lat": "34.86",
       "lon": "-92.42",
       "notes": "A storm survey found that a brief EF-1 tornado touched down just off Hidden Valley Loop and continued over Odom Boulevard and Ouachita Drive causing roof and tree damag (LZK)"
+    },
+    {
+      "date": "2026-12-06T11:17:00+00:00",
+      "ef": "UNK",
+      "location": "Gilbert",
+      "county": "Franklin",
+      "state": "LA",
+      "lat": "32.05",
+      "lon": "-91.66",
+      "notes": "Near Winnsboro State Bank & Trust along Old Highway 15. (JAN)"
     },
     {
       "date": "2026-12-06T06:26:00+00:00",
@@ -242,6 +432,16 @@
       "notes": "Spotter report of brief tornado north of Kadane Corner. (OUN)"
     },
     {
+      "date": "2026-12-05T22:36:00+00:00",
+      "ef": "UNK",
+      "location": "7 NW Stonewall",
+      "county": "Caddo",
+      "state": "LA",
+      "lat": "32.32",
+      "lon": "-93.92",
+      "notes": "A long-track EF1 tornado first began from this cyclic supercell in southwest Caddo Parish northwest of Stonewall. The tornado would eventually track northeast into Shre (SHV)"
+    },
+    {
       "date": "2026-12-05T22:29:00+00:00",
       "ef": "UNK",
       "location": "4 NE Maysville",
@@ -270,6 +470,16 @@
       "lat": "32.63",
       "lon": "-101.21",
       "notes": "Confirmed tornado from spotter picture shared on social media near FM 1610. No visible damage noted from storm damage survey. (MAF)"
+    },
+    {
+      "date": "2026-12-05T20:38:00+00:00",
+      "ef": "UNK",
+      "location": "3 E Nacogdoches",
+      "county": "Nacogdoches",
+      "state": "TX",
+      "lat": "31.6",
+      "lon": "-94.6",
+      "notes": "An NWS Survey Team confirmed an EF2 tornado with peak winds of 125 mph began along TX Hwy 7E and tracked generally to the NE. Shortly after starting... the tornado move (SHV)"
     },
     {
       "date": "2026-12-04T22:17:00+00:00",
@@ -390,6 +600,16 @@
       "lat": "30.52",
       "lon": "-87.79",
       "notes": "Trees and powerlines down along CR48 near the CR9 junction... matching a tornado debris signature on radar. Time estimated from radar. (MOB)"
+    },
+    {
+      "date": "2026-12-04T11:39:00+00:00",
+      "ef": "UNK",
+      "location": "2 NE Clay City",
+      "county": "Baldwin",
+      "state": "AL",
+      "lat": "30.51",
+      "lon": "-87.79",
+      "notes": "An EF2 tornado was determined to have occurred in the Silverhill area. The tornado appears to have developed just south of the Heidelberg Dr and CR 9 junction. A TDS wa (MOB)"
     },
     {
       "date": "2026-12-02T17:17:00+00:00",
