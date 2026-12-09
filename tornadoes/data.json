@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-08T17:40:42Z",
+  "generated_at": "2026-12-09T19:58:14Z",
   "recent": [
+    {
+      "date": "2026-12-07T02:05:00+00:00",
+      "ef": "UNK",
+      "location": "3 NE Wardville",
+      "county": "Pittsburg",
+      "state": "OK",
+      "lat": "34.68",
+      "lon": "-95.99",
+      "notes": "NWS Tulsa survey team found EF-1 damage southwest and west of Kiowa. Time is estimated from Radar data. (TSA)"
+    },
     {
       "date": "2026-12-07T01:17:00+00:00",
       "ef": "UNK",
@@ -20,6 +30,16 @@
       "lat": "37.28",
       "lon": "-88.67",
       "notes": "A brief EF0 tornado touched down east of route 145. (PAH)"
+    },
+    {
+      "date": "2026-12-07T00:17:00+00:00",
+      "ef": "UNK",
+      "location": "2 SE Mill Spring",
+      "county": "Polk",
+      "state": "NC",
+      "lat": "35.28",
+      "lon": "-82.13",
+      "notes": "Damage Survey team found an EF0 tornado in Polk County... NC from the severe storms on the evening of Sunday... December 6th. A brief... weak tornado developed on Smith (GSP)"
     },
     {
       "date": "2026-12-06T23:51:00+00:00",
@@ -50,6 +70,26 @@
       "lat": "32.17",
       "lon": "-86.75",
       "notes": "TDS observed on radar between Johnson Road and CR 17. (BMX)"
+    },
+    {
+      "date": "2026-12-06T23:19:00+00:00",
+      "ef": "UNK",
+      "location": "3 E Collirene",
+      "county": "Lowndes",
+      "state": "AL",
+      "lat": "32.16",
+      "lon": "-86.78",
+      "notes": "An EF-1 tornado was confirmed. Path length 15.0 miles. Max wind 110 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T22:47:00+00:00",
+      "ef": "UNK",
+      "location": "2 E Euharlee",
+      "county": "Bartow",
+      "state": "GA",
+      "lat": "34.15",
+      "lon": "-84.89",
+      "notes": "NWS Survey found EF-1 Tornado Damage in Bartow county near Euharlee extending northeast towards Cartersville with max winds of 90-95 mph. (FFC)"
     },
     {
       "date": "2026-12-06T22:40:00+00:00",
@@ -92,6 +132,16 @@
       "notes": "TDS observed at CR 29 and Highway 82. Several trees down in the same area. (BMX)"
     },
     {
+      "date": "2026-12-06T21:28:00+00:00",
+      "ef": "UNK",
+      "location": "2 W Trio",
+      "county": "Bibb",
+      "state": "AL",
+      "lat": "32.9",
+      "lon": "-87.05",
+      "notes": "An EF-2 tornado was confirmed near Trio. Path length 4.3 miles. Max wind 120 mph. (BMX)"
+    },
+    {
       "date": "2026-12-06T21:08:00+00:00",
       "ef": "UNK",
       "location": "1 NE Tuskeegee Universi",
@@ -110,6 +160,16 @@
       "lat": "32.42",
       "lon": "-85.75",
       "notes": "An EF-2 tornado was confirmed in Tuskegee. Path length 12.44 miles. Max wind 120 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T20:32:00+00:00",
+      "ef": "UNK",
+      "location": "1 NE Ramhurst",
+      "county": "Murray",
+      "state": "GA",
+      "lat": "34.71",
+      "lon": "-84.72",
+      "notes": "EF1 Tornado with max winds of 95-100mph surveyed near Ramhurst... GA with EF1 damage concentrated along Old Federal Rd S and Dennis Mill Rd. (FFC)"
     },
     {
       "date": "2026-12-06T20:19:00+00:00",
@@ -312,6 +372,16 @@
       "notes": "Near Winnsboro State Bank & Trust along Old Highway 15. (JAN)"
     },
     {
+      "date": "2026-12-06T11:15:00+00:00",
+      "ef": "UNK",
+      "location": "1 SW Gilbert",
+      "county": "Franklin",
+      "state": "LA",
+      "lat": "32.05",
+      "lon": "-91.66",
+      "notes": "This tornado began on the southwest side of Gilbert where it did sporadic tree damage. It quickly moved to residential streets where structural damage was noted. Severa (JAN)"
+    },
+    {
       "date": "2026-12-06T06:26:00+00:00",
       "ef": "UNK",
       "location": "Siloam Springs",
@@ -360,6 +430,26 @@
       "lat": "31.25",
       "lon": "-93.21",
       "notes": "A tornado path began near the intersection of Tank Trail Road and West Hawthorne Road. The path traveled north - northeast through the forest and ended 1/3 of mile west (LCH)"
+    },
+    {
+      "date": "2026-12-06T02:19:00+00:00",
+      "ef": "UNK",
+      "location": "4 S Savanna",
+      "county": "Pittsburg",
+      "state": "OK",
+      "lat": "34.77",
+      "lon": "-95.84",
+      "notes": "A tornado destroyed a well-built outbuilding and severely damaged several others... damaged a double-wide manufactured home and damaged several other homes... snapped o (TSA)"
+    },
+    {
+      "date": "2026-12-06T02:05:00+00:00",
+      "ef": "UNK",
+      "location": "3 NE Wardville",
+      "county": "Pittsburg",
+      "state": "OK",
+      "lat": "34.68",
+      "lon": "-95.99",
+      "notes": "NWS Tulsa survey team found EF-1 damage southwest and west of Kiowa. Time is estimated from Radar data. (TSA)"
     },
     {
       "date": "2026-12-06T01:12:00+00:00",
@@ -480,6 +570,16 @@
       "lat": "31.6",
       "lon": "-94.6",
       "notes": "An NWS Survey Team confirmed an EF2 tornado with peak winds of 125 mph began along TX Hwy 7E and tracked generally to the NE. Shortly after starting... the tornado move (SHV)"
+    },
+    {
+      "date": "2026-12-05T10:36:00+00:00",
+      "ef": "UNK",
+      "location": "3 W Brownsville",
+      "county": "Paulding",
+      "state": "GA",
+      "lat": "33.81",
+      "lon": "-84.81",
+      "notes": "NWS Storm Survey found EF-0 Tornado Damage with max wind speeds of 70mph found near Bakers Bridge Road. (FFC)"
     },
     {
       "date": "2026-12-04T22:17:00+00:00",
