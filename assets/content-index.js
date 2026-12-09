@@ -1,4 +1,5 @@
 window.TORNADO_CONTENT_INDEX = [
+  {"title": "The 2026 U.S. Tornado Year in Review", "path": "/2026-tornado-year-in-review/", "description": "1,592 preliminary SPC tornado reports, Illinois leading every state, the busiest days and the deadliest tornadoes of 2026.", "category": "Season recaps", "keywords": "2026 tornado season recap how many tornadoes 2026 deadliest tornado 2026 illinois tornadoes"},
   {
     "title": "Tornado Hub — Tornado News, Simulator, Safety Guides & Games",
     "path": "/",
@@ -54,13 +55,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "About Tornado Hub — an educational resource for understanding tornadoes. Our data sources, editorial approach, and why we built this.",
     "category": "About",
     "keywords": "About — Tornado Hub About Tornado Hub — an educational resource for understanding tornadoes. Our data sources, editorial approach, and why we built this. about"
-  },
-  {
-    "title": "Adelaide Heat, Wind Change, and Severe Storm Guide",
-    "path": "/adelaide-heat-wind-change-storm-guide/",
-    "description": "An Adelaide weather guide for heatwaves, wind changes, fire weather, dust, severe thunderstorms, hail, and coastal wind decisions.",
-    "category": "Australia Local Weather",
-    "keywords": "Adelaide Heat, Wind Change, and Severe Storm Guide An Adelaide weather guide for heatwaves, wind changes, fire weather, dust, severe thunderstorms, hail, and coastal wind decisions. adelaide heat wind change storm guide"
   },
   {
     "title": "Advection Fog Explained: When Moist Air Moves Over a Cooler Surface",
@@ -131,13 +125,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Why airports delay flights for weather, what ground stops mean, and how thunderstorms, wind, fog, snow, and ice affect schedules.",
     "category": "Travel Weather",
     "keywords": "Airport Weather Delay Guide: Thunderstorms, Wind, Fog, Ice, and Ground Stops Why airports delay flights for weather, what ground stops mean, and how thunderstorms, wind, fog, snow, and ice affect schedules. airport weather delay guide"
-  },
-  {
-    "title": "Alabama Tornado Season Guide: Dixie Alley Outbreaks, Night Tornadoes, and Mobile Home Safety",
-    "path": "/alabama-tornado-season-guide/",
-    "description": "Why Alabama has high tornado risk, including Dixie Alley outbreaks, night tornadoes, trees, terrain, and mobile-home vulnerability.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Alabama Tornado Season Guide: Dixie Alley Outbreaks, Night Tornadoes, and Mobile Home Safety Why Alabama has high tornado risk, including Dixie Alley outbreaks, night tornadoes, trees, terrain, and mobile-home vulnerability. alabama tornado season guide"
   },
   {
     "title": "Alabama Tornadoes — Deadliest State for Modern Tornado Deaths",
@@ -238,13 +225,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Arizona Tornadoes - Rare Southwestern Events Arizona averages 4 tornadoes per year. Monsoon season occasionally produces weak tornadoes. Mountain and desert terrain limit formation. arizona tornadoes"
   },
   {
-    "title": "Arkansas Tornado Season Guide: Ozarks, Delta, Supercells, Squall Lines, and Flash Floods",
-    "path": "/arkansas-tornado-season-guide/",
-    "description": "How Arkansas severe weather works, including tornadoes, terrain, trees, Delta storms, Ozarks flash flooding, and night warnings.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Arkansas Tornado Season Guide: Ozarks, Delta, Supercells, Squall Lines, and Flash Floods How Arkansas severe weather works, including tornadoes, terrain, trees, Delta storms, Ozarks flash flooding, and night warnings. arkansas tornado season guide"
-  },
-  {
     "title": "Arkansas Tornadoes - Little Rock and the Southern Plains",
     "path": "/arkansas-tornadoes/",
     "description": "Arkansas averages 35 tornadoes per year. History includes 1997 Arkadelphia-Jonesboro outbreak, 2014 Vilonia-Mayflower EF4, and the 1952 Judsonia F4.",
@@ -264,13 +244,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Atlanta has been struck by multiple significant tornadoes: the 2008 EF2 hit CNN Center and Georgia Dome, plus the 2021 Newnan EF4. The metro faces real tornado risk.",
     "category": "Guide",
     "keywords": "Atlanta Tornadoes - When Downtown Was Hit and the Ongoing Risk Atlanta has been struck by multiple significant tornadoes: the 2008 EF2 hit CNN Center and Georgia Dome, plus the 2021 Newnan EF4. The metro faces real tornado risk. atlanta tornadoes"
-  },
-  {
-    "title": "Atmospheric River Records Explained: Moisture Plumes, Mountain Rain, Snow, and Flooding",
-    "path": "/atmospheric-river-records-explained/",
-    "description": "What atmospheric river records measure, why moisture transport matters, and how mountains turn plumes into extreme rain and snow.",
-    "category": "Flood Records",
-    "keywords": "Atmospheric River Records Explained: Moisture Plumes, Mountain Rain, Snow, and Flooding What atmospheric river records measure, why moisture transport matters, and how mountains turn plumes into extreme rain and snow. atmospheric river records explained"
   },
   {
     "title": "Atmospheric Rivers — The Sky's Firehoses",
@@ -315,20 +288,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Australia Flash Flood Road Safety Guide: Why Floodwater Is So Dangerous A detailed Australia flash flood road safety guide explaining intense rain, urban drainage, low crossings, vehicle risk, river response, and BoM flood warnings. australia flash flood road safety guide"
   },
   {
-    "title": "Australia Heatwave Warning Guide",
-    "path": "/australia-heatwave-warning-guide/",
-    "description": "An Australia heatwave guide covering BoM heatwave information, hot nights, humidity, outdoor work, fire weather, vulnerable people, and cooling decisions.",
-    "category": "Australia Weather",
-    "keywords": "Australia Heatwave Warning Guide An Australia heatwave guide covering BoM heatwave information, hot nights, humidity, outdoor work, fire weather, vulnerable people, and cooling decisions. australia heatwave warning guide"
-  },
-  {
-    "title": "Australia Severe Thunderstorm Warning Guide",
-    "path": "/australia-severe-thunderstorm-warning-guide/",
-    "description": "A guide to Australian severe thunderstorm warnings, including damaging wind, destructive wind, large hail, giant hail, heavy rainfall, flash flooding, radar, and safety decisions.",
-    "category": "Australia Weather",
-    "keywords": "Australia Severe Thunderstorm Warning Guide A guide to Australian severe thunderstorm warnings, including damaging wind, destructive wind, large hail, giant hail, heavy rainfall, flash flooding, radar, and safety decisions. australia severe thunderstorm warning guide"
-  },
-  {
     "title": "Australia Tornadoes and Severe Thunderstorms Guide: Supercells, Hail, Damaging Wind, and Warnings",
     "path": "/australia-tornadoes-severe-thunderstorms-guide/",
     "description": "A detailed guide to Australian tornadoes and severe thunderstorms, including supercells, hail, damaging winds, flash flooding, radar clues, and BoM warning habits.",
@@ -362,20 +321,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A hub for beginner-friendly aviation weather guides that also help travelers understand fog, low clouds, airport observations, and changing local conditions.",
     "category": "Aviation Weather",
     "keywords": "Aviation Weather Guides: METAR, TAF, Ceiling, Visibility, and Travel Weather A hub for beginner-friendly aviation weather guides that also help travelers understand fog, low clouds, airport observations, and changing local conditions. aviation weather guides"
-  },
-  {
-    "title": "Baltic Sea Storm Surge and Coastal Wind Weather Guide",
-    "path": "/baltic-sea-storm-surge-weather-guide/",
-    "description": "A Baltic Sea guide to wind setup, water level changes, coastal flooding, waves, ports, ferries, winter ice, and warning decisions.",
-    "category": "Baltic Weather",
-    "keywords": "Baltic Sea Storm Surge and Coastal Wind Weather Guide A Baltic Sea guide to wind setup, water level changes, coastal flooding, waves, ports, ferries, winter ice, and warning decisions. baltic sea storm surge weather guide"
-  },
-  {
-    "title": "Baltic Thunderstorm and Waterspout Weather Guide",
-    "path": "/baltic-thunderstorm-waterspout-guide/",
-    "description": "A Baltic regional guide to thunderstorms, waterspouts, hail, damaging wind, lightning, coastal storms, and European severe-weather reports.",
-    "category": "Baltic Weather",
-    "keywords": "Baltic Thunderstorm and Waterspout Weather Guide A Baltic regional guide to thunderstorms, waterspouts, hail, damaging wind, lightning, coastal storms, and European severe-weather reports. baltic thunderstorm waterspout guide"
   },
   {
     "title": "Barometer School Project: Track Air Pressure Before Weather Changes",
@@ -518,13 +463,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Biggest Tornado Outbreak Ever - 2011 Super Outbreak Details The biggest tornado outbreak in US history was April 27, 2011. 199 tornadoes in one day. 324 killed across 6 states. Complete details. biggest tornado outbreak ever"
   },
   {
-    "title": "The Biggest Tornado Outbreaks in US History - Ranked by Count",
-    "path": "/biggest-tornado-outbreaks/",
-    "description": "The biggest US tornado outbreaks by count: April 27, 2011 (216 tornadoes), April 3-4, 1974 (148), April 11, 1965 (47), and more.",
-    "category": "Guide",
-    "keywords": "The Biggest Tornado Outbreaks in US History - Ranked by Count The biggest US tornado outbreaks by count: April 27, 2011 (216 tornadoes), April 3-4, 1974 (148), April 11, 1965 (47), and more. biggest tornado outbreaks"
-  },
-  {
     "title": "Billion-Dollar Weather Disasters Explained: Why Losses Keep Growing",
     "path": "/billion-dollar-weather-disasters-explained/",
     "description": "What billion-dollar weather disasters are, why the count changes over time, and how inflation, exposure, and climate affect losses.",
@@ -551,13 +489,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Why the Blizzard of 1978 is remembered, including heavy snow, wind, coastal flooding, stranded vehicles, and forecast lessons.",
     "category": "Winter Weather History",
     "keywords": "Blizzard of 1978 Explained: Snow, Wind, Coastal Flooding, and Travel Shutdowns Why the Blizzard of 1978 is remembered, including heavy snow, wind, coastal flooding, stranded vehicles, and forecast lessons. blizzard 1978 explained"
-  },
-  {
-    "title": "Blizzard Records Explained: Snow, Wind, Visibility, Duration, and Drifts",
-    "path": "/blizzard-records-explained/",
-    "description": "What blizzard records measure, why visibility and wind matter, and how snow depth, drifts, and storm duration shape impacts.",
-    "category": "Winter Records",
-    "keywords": "Blizzard Records Explained: Snow, Wind, Visibility, Duration, and Drifts What blizzard records measure, why visibility and wind matter, and how snow depth, drifts, and storm duration shape impacts. blizzard records explained"
   },
   {
     "title": "Blizzard and Whiteout Driving Safety: When Roads Disappear",
@@ -600,13 +531,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Why bridges and overpasses ice before regular roads, and how drivers can spot freezing risk during winter travel.",
     "category": "Winter Weather",
     "keywords": "Bridge Icing Weather Guide: Why Overpasses Freeze First Why bridges and overpasses ice before regular roads, and how drivers can spot freezing risk during winter travel. bridge icing weather guide"
-  },
-  {
-    "title": "Brisbane Severe Thunderstorm and Flood Guide",
-    "path": "/brisbane-severe-thunderstorm-flood-guide/",
-    "description": "A Brisbane and southeast Queensland guide to severe thunderstorms, flash flooding, hail, damaging wind, tropical rain, and creek or road flooding.",
-    "category": "Australia Local Weather",
-    "keywords": "Brisbane Severe Thunderstorm and Flood Guide A Brisbane and southeast Queensland guide to severe thunderstorms, flash flooding, hail, damaging wind, tropical rain, and creek or road flooding. brisbane severe thunderstorm flood guide"
   },
   {
     "title": "Broadcast Meteorologist Career Guide: TV, Streaming, Graphics, and Public Communication",
@@ -714,13 +638,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Can You Outrun a Tornado in a Car? Why It's Almost Always a Bad Idea Can you outrun a tornado in a car? Sometimes yes with clear path, but usually NO. Why driving away is often dangerous, when it might work, and what to do instead. can you outrun a tornado"
   },
   {
-    "title": "Canberra Smoke, Heat, Storm, and Frost Weather Guide",
-    "path": "/canberra-smoke-heat-storm-guide/",
-    "description": "A Canberra and ACT guide to heat, smoke, bushfire weather, severe thunderstorms, frost, cold nights, hail, and mountain-influenced weather decisions.",
-    "category": "Australia Local Weather",
-    "keywords": "Canberra Smoke, Heat, Storm, and Frost Weather Guide A Canberra and ACT guide to heat, smoke, bushfire weather, severe thunderstorms, frost, cold nights, hail, and mountain-influenced weather decisions. canberra smoke heat storm guide"
-  },
-  {
     "title": "CAPE and CIN Explained: Storm Fuel and Storm Cap",
     "path": "/cape-and-cin-explained/",
     "description": "What CAPE and CIN mean in severe weather forecasting, why storm fuel needs a trigger, and why too much cap can stop storms from forming.",
@@ -735,53 +652,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Carbon Monoxide After Storms: Generators, Grills, Cars, and Hidden Dangers Carbon monoxide safety after storms and power outages, including generators, grills, vehicles, blocked vents, and battery-powered CO alarms. carbon monoxide after storm"
   },
   {
-    "title": "Carolina Tornado Season Guide: Spring Storms, Tropical Remnants, and Night Risk",
-    "path": "/carolina-tornado-season-guide/",
-    "description": "How tornado risk works in North Carolina and South Carolina, including spring outbreaks, tropical cyclone remnants, and fast-moving lines.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Carolina Tornado Season Guide: Spring Storms, Tropical Remnants, and Night Risk How tornado risk works in North Carolina and South Carolina, including spring outbreaks, tropical cyclone remnants, and fast-moving lines. carolina tornado season guide"
-  },
-  {
     "title": "Ceiling vs Visibility: What Low Clouds and Fog Mean for Travel Weather",
     "path": "/ceiling-vs-visibility-weather/",
     "description": "The difference between cloud ceiling and visibility, why aviation forecasts use both, and how low clouds, fog, rain, snow, and smoke affect travel.",
     "category": "Aviation Weather",
     "keywords": "Ceiling vs Visibility: What Low Clouds and Fog Mean for Travel Weather The difference between cloud ceiling and visibility, why aviation forecasts use both, and how low clouds, fog, rain, snow, and smoke affect travel. ceiling vs visibility weather"
-  },
-  {
-    "title": "Chase Day Cell Service — Rural Coverage Reality",
-    "path": "/chase-cell-service-strategy/",
-    "description": "Rural chase corridor has cell service gaps. Here is what to actually expect from each carrier and how to prepare.",
-    "category": "Chase tech",
-    "keywords": "Chase Day Cell Service — Rural Coverage Reality Rural chase corridor has cell service gaps. Here is what to actually expect from each carrier and how to prepare. chase cell service strategy"
-  },
-  {
-    "title": "Common Chase Forecasting Mistakes — What Beginners Get Wrong",
-    "path": "/chase-day-forecasting-mistakes/",
-    "description": "Every new chaser makes the same forecasting mistakes. Here are the most common — and how to fix them so you stop chasing dead skies.",
-    "category": "Forecasting mistakes",
-    "keywords": "Common Chase Forecasting Mistakes — What Beginners Get Wrong Every new chaser makes the same forecasting mistakes. Here are the most common — and how to fix them so you stop chasing dead skies. chase day forecasting mistakes"
-  },
-  {
-    "title": "Chase Day Photo Editing — From Card to Post",
-    "path": "/chase-day-photo-editing-workflow/",
-    "description": "After a chase, your workflow determines quality. Here is the actual step-by-step from memory card to published post.",
-    "category": "Photo workflow",
-    "keywords": "Chase Day Photo Editing — From Card to Post After a chase, your workflow determines quality. Here is the actual step-by-step from memory card to published post. chase day photo editing workflow"
-  },
-  {
-    "title": "Storm Chase Day Timing Guide — Hour by Hour",
-    "path": "/chase-day-timing-guide/",
-    "description": "What does a good chase day actually look like hour by hour? Here is a realistic schedule from morning forecast to post-chase drive home.",
-    "category": "Chase logistics",
-    "keywords": "Storm Chase Day Timing Guide — Hour by Hour What does a good chase day actually look like hour by hour? Here is a realistic schedule from morning forecast to post-chase drive home. chase day timing guide"
-  },
-  {
-    "title": "Chase Forecasting — Which Model to Actually Trust",
-    "path": "/chase-forecasting-model-comparison/",
-    "description": "HRRR, RAP, NAM, GFS, ECMWF — every chase day has multiple models saying different things. Here is when to trust which, and how to blend them.",
-    "category": "Chase forecasting",
-    "keywords": "Chase Forecasting — Which Model to Actually Trust HRRR, RAP, NAM, GFS, ECMWF — every chase day has multiple models saying different things. Here is when to trust which, and how to blend them. chase forecasting model comparison"
   },
   {
     "title": "Chase Day Forecasting — A Beginner's Walkthrough",
@@ -791,39 +666,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Chase Day Forecasting — A Beginner's Walkthrough A step-by-step walkthrough of what a storm chase forecast looks like on a real day. Start with the SPC outlook. Layer on model output. Refine with mesoanalysis. Pick a target. This is how experienced chasers actually think. chase forecasting tutorial"
   },
   {
-    "title": "Storm Chase Log Templates — What to Actually Record",
-    "path": "/chase-log-templates/",
-    "description": "A good chase log makes you a better forecaster. Here is what to actually record — with templates for chase day, chase season, chase career.",
-    "category": "Chase learning",
-    "keywords": "Storm Chase Log Templates — What to Actually Record A good chase log makes you a better forecaster. Here is what to actually record — with templates for chase day, chase season, chase career. chase log templates"
-  },
-  {
     "title": "Storm Chase Log — Free Chase Tracking Tool for Chasers",
     "path": "/chase-log/",
     "description": "A free, privacy-first storm chase log. Track your chases with date, target, storm mode, tornado observations, mileage, and photos. Data stored locally on your device only. Export to CSV for your records.",
     "category": "📓 Free chase tracker",
     "keywords": "Storm Chase Log — Free Chase Tracking Tool for Chasers A free, privacy-first storm chase log. Track your chases with date, target, storm mode, tornado observations, mileage, and photos. Data stored locally on your device only. Export to CSV for your records. chase log"
-  },
-  {
-    "title": "Chase Photo Licensing — Rates, Terms, and Contracts",
-    "path": "/chase-photo-licensing-explained/",
-    "description": "If you sell chase photos, licensing is complicated. Here are actual rates, standard terms, and contract templates for tornado photography.",
-    "category": "Chase business",
-    "keywords": "Chase Photo Licensing — Rates, Terms, and Contracts If you sell chase photos, licensing is complicated. Here are actual rates, standard terms, and contract templates for tornado photography. chase photo licensing explained"
-  },
-  {
-    "title": "Forming a Chase Team — Rules, Roles, and Dynamics",
-    "path": "/chase-team-formation/",
-    "description": "Serious chase groups have structure. Here is how to form a chase team — with roles, agreements, and dynamics that actually work.",
-    "category": "Chase organization",
-    "keywords": "Forming a Chase Team — Rules, Roles, and Dynamics Serious chase groups have structure. Here is how to form a chase team — with roles, agreements, and dynamics that actually work. chase team formation"
-  },
-  {
-    "title": "Chase Photographer Etiquette — Sharing Shots and Credit",
-    "path": "/chaser-etiquette-photography-team/",
-    "description": "When multiple chasers get the same shot, how does credit work? Here is the etiquette of chase photography credit.",
-    "category": "Chase community",
-    "keywords": "Chase Photographer Etiquette — Sharing Shots and Credit When multiple chasers get the same shot, how does credit work? Here is the etiquette of chase photography credit. chaser etiquette photography team"
   },
   {
     "title": "Storm Chaser Vehicles - Dominator, TIV, and Chase Cars",
@@ -952,20 +799,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Coastal and Marine Hazard Guides: Surge, Tides, Rip Currents, Beach Flags, and Boating Storms A hub for coastal and marine weather hazards, including coastal flooding, king tides, storm surge, rip currents, beach flags, and boating thunderstorms. coastal marine hazard guides"
   },
   {
-    "title": "Cold Wave Records Explained: Arctic Outbreaks, Wind Chill, Power Demand, and Freeze Damage",
-    "path": "/cold-wave-records-explained/",
-    "description": "How cold wave records happen, why wind chill matters, and how long-duration freezes affect people, pipes, crops, and power systems.",
-    "category": "Cold Records",
-    "keywords": "Cold Wave Records Explained: Arctic Outbreaks, Wind Chill, Power Demand, and Freeze Damage How cold wave records happen, why wind chill matters, and how long-duration freezes affect people, pipes, crops, and power systems. cold wave records explained"
-  },
-  {
-    "title": "Coldest Temperature Records Explained: Arctic Air, Snow Cover, Clear Nights, and Valleys",
-    "path": "/coldest-temperature-records-explained/",
-    "description": "How extreme cold records form, why valleys and snow cover matter, and how official cold readings are checked.",
-    "category": "Cold Records",
-    "keywords": "Coldest Temperature Records Explained: Arctic Air, Snow Cover, Clear Nights, and Valleys How extreme cold records form, why valleys and snow cover matter, and how official cold readings are checked. coldest temperature records explained"
-  },
-  {
     "title": "Colorado Tornadoes - Eastern Plains and Front Range Events",
     "path": "/colorado-tornadoes/",
     "description": "Colorado averages 45 tornadoes per year - most in the eastern plains. History includes 2008 Windsor EF3, 1990 Limon F3, and multiple significant events.",
@@ -1071,20 +904,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Dallas Tornadoes - The Metro Under Constant Tornado Threat Dallas-Fort Worth has been struck by multiple significant tornadoes: 1957, 2000 Fort Worth F3, 2015 Rowlett EF4, 2019 EF3. One of the most tornado-vulnerable US metros. dallas tornadoes"
   },
   {
-    "title": "Darwin Cyclone, Monsoon, and Thunderstorm Weather Guide",
-    "path": "/darwin-cyclone-monsoon-storm-guide/",
-    "description": "A Darwin and Top End guide to tropical cyclones, monsoon bursts, lightning, flooding rain, damaging wind, coastal water, and seasonal storm planning.",
-    "category": "Australia Local Weather",
-    "keywords": "Darwin Cyclone, Monsoon, and Thunderstorm Weather Guide A Darwin and Top End guide to tropical cyclones, monsoon bursts, lightning, flooding rain, damaging wind, coastal water, and seasonal storm planning. darwin cyclone monsoon storm guide"
-  },
-  {
-    "title": "Daugava River Flood Weather Guide",
-    "path": "/daugava-river-flood-weather-guide/",
-    "description": "A Daugava River weather guide for heavy rain, snowmelt, ice jams, river flooding, urban impacts, roads, and warning decisions in Latvia.",
-    "category": "Latvia Local Weather",
-    "keywords": "Daugava River Flood Weather Guide A Daugava River weather guide for heavy rain, snowmelt, ice jams, river flooding, urban impacts, roads, and warning decisions in Latvia. daugava river flood weather guide"
-  },
-  {
     "title": "Deadliest Tornadoes in U.S. History: Why Older Disasters Were So Deadly",
     "path": "/deadliest-tornadoes-us-history/",
     "description": "A guide to the deadliest U.S. tornadoes and why warning systems, housing, population, and time of day shaped the death toll.",
@@ -1139,13 +958,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A derecho history timeline covering long-lived damaging wind storms, bow echoes, power outages, crop damage, and severe thunderstorm warning lessons.",
     "category": "Wind Storm History",
     "keywords": "Derecho History Timeline: Long-Lived Wind Storms, Power Outages, and Crop Damage A derecho history timeline covering long-lived damaging wind storms, bow echoes, power outages, crop damage, and severe thunderstorm warning lessons. derecho history timeline"
-  },
-  {
-    "title": "Derecho Records Explained: Long-Lived Wind Storms, Damage Paths, and Extreme Gusts",
-    "path": "/derecho-records-explained/",
-    "description": "What derecho records measure, why some wind storms travel hundreds of miles, and how damage swaths are documented.",
-    "category": "Wind Storms",
-    "keywords": "Derecho Records Explained: Long-Lived Wind Storms, Damage Paths, and Extreme Gusts What derecho records measure, why some wind storms travel hundreds of miles, and how damage swaths are documented. derecho records explained"
   },
   {
     "title": "Derecho vs Tornado — What's the Difference?",
@@ -1216,13 +1028,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A downed power line safety guide covering distance, vehicles, floodwater, trees, generators, and utility reporting.",
     "category": "Outage Safety",
     "keywords": "Downed Power Line Safety: What to Do After Wind, Ice, Tornadoes, or Flooding A downed power line safety guide covering distance, vehicles, floodwater, trees, generators, and utility reporting. downed power line safety"
-  },
-  {
-    "title": "Drone Storm Photography — Rules, Gear, and Techniques",
-    "path": "/drone-storm-photography/",
-    "description": "Flying a drone to photograph storms is legal, dangerous, and heavily regulated. Here is what drone to buy, when to fly, what rules apply, and how to get shots that don't crash.",
-    "category": "Photography",
-    "keywords": "Drone Storm Photography — Rules, Gear, and Techniques Flying a drone to photograph storms is legal, dangerous, and heavily regulated. Here is what drone to buy, when to fly, what rules apply, and how to get shots that don't crash. drone storm photography"
   },
   {
     "title": "Drought Monitor Explained: D0 to D4 Categories and What They Mean",
@@ -1540,13 +1345,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Flash Flood Emergency Kit: Go-Bag Items for Fast Water and Evacuations A flash flood emergency kit guide for evacuation, waterproof documents, medications, chargers, shoes, water, and vehicle safety. flash flood emergency kit"
   },
   {
-    "title": "Flash Flood Records Explained: Extreme Rain, Terrain, Burn Scars, and Fast Water",
-    "path": "/flash-flood-records-explained/",
-    "description": "Why flash flood records happen, how terrain and burn scars amplify runoff, and why rainfall totals do not tell the whole story.",
-    "category": "Flood Records",
-    "keywords": "Flash Flood Records Explained: Extreme Rain, Terrain, Burn Scars, and Fast Water Why flash flood records happen, how terrain and burn scars amplify runoff, and why rainfall totals do not tell the whole story. flash flood records explained"
-  },
-  {
     "title": "Flash Flood Safety — Turn Around Don't Drown",
     "path": "/flash-flood-safety/",
     "description": "Flash floods kill more Americans than any other severe weather event. Here is how to recognize the risk, what to do, and why \"turn around don't drown\" saves lives.",
@@ -1580,13 +1378,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A flood history timeline explaining river floods, flash floods, coastal flooding, rainfall disasters, warning changes, and floodplain lessons.",
     "category": "Flood History",
     "keywords": "Flood History Timeline: River Floods, Flash Floods, Coastal Floods, and Rainfall Disasters A flood history timeline explaining river floods, flash floods, coastal flooding, rainfall disasters, warning changes, and floodplain lessons. flood history timeline"
-  },
-  {
-    "title": "Florida Tornado Season Guide: Sea Breezes, Squall Lines, Waterspouts, and Tropical Systems",
-    "path": "/florida-tornado-season-guide/",
-    "description": "Why Florida gets tornadoes from different setups, including sea-breeze storms, winter squall lines, waterspouts, and hurricanes.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Florida Tornado Season Guide: Sea Breezes, Squall Lines, Waterspouts, and Tropical Systems Why Florida gets tornadoes from different setups, including sea-breeze storms, winter squall lines, waterspouts, and hurricanes. florida tornado season guide"
   },
   {
     "title": "Florida Tornadoes - Highest Density in the US After Great Plains",
@@ -1750,13 +1541,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Generator Safety During Weather Outages: Carbon Monoxide, Placement, and Cords How to use generators more safely during storm outages, including carbon monoxide risk, outdoor placement, extension cords, fuel, and backfeed hazards. generator safety weather outage"
   },
   {
-    "title": "Georgia Tornado Season Guide: Spring Storms, Tropical Rain Bands, and Night Warnings",
-    "path": "/georgia-tornado-season-guide/",
-    "description": "How Georgia tornado risk works, including spring systems, tropical remnants, squall lines, terrain, trees, and Atlanta metro exposure.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Georgia Tornado Season Guide: Spring Storms, Tropical Rain Bands, and Night Warnings How Georgia tornado risk works, including spring systems, tropical remnants, squall lines, terrain, trees, and Atlanta metro exposure. georgia tornado season guide"
-  },
-  {
     "title": "Georgia Tornadoes - Gainesville 1936 and the Deep South Risk",
     "path": "/georgia-tornadoes/",
     "description": "Georgia tornado history: Gainesville 1936 F4 killed 203 (deadliest in state history), plus the Atlanta 2008 EF2 that struck downtown during an SEC tournament.",
@@ -1783,13 +1567,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A weather disaster go-bag guide for evacuations, flash floods, hurricanes, wildfires, tornado shelter moves, and overnight displacement.",
     "category": "Preparedness",
     "keywords": "Weather Disaster Go-Bag: What to Pack for Evacuation or Fast Shelter Moves A weather disaster go-bag guide for evacuations, flash floods, hurricanes, wildfires, tornado shelter moves, and overnight displacement. go bag weather disaster"
-  },
-  {
-    "title": "Gothenburg Coastal Wind, Rain, and Flood Weather Guide",
-    "path": "/gothenburg-coastal-wind-rain-guide/",
-    "description": "A Gothenburg and Swedish west coast weather guide for windstorms, heavy rain, coastal water, road and rail disruption, waves, and SMHI warnings.",
-    "category": "Sweden Local Weather",
-    "keywords": "Gothenburg Coastal Wind, Rain, and Flood Weather Guide A Gothenburg and Swedish west coast weather guide for windstorms, heavy rain, coastal water, road and rail disruption, waves, and SMHI warnings. gothenburg coastal wind rain guide"
   },
   {
     "title": "Graduation Weather Plan: Heat, Lightning, Wind, Rain, and Crowd Communication",
@@ -2016,32 +1793,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Heat Wave History Timeline: Deadly Heat, Urban Risk, Power Demand, and Nighttime Temperatures A heat wave history timeline covering deadly heat events, nighttime heat, humidity, city heat islands, power demand, and public health lessons. heat wave history timeline"
   },
   {
-    "title": "Heat Wave Records Explained: Duration, Nighttime Heat, Humidity, and Health Risk",
-    "path": "/heat-wave-records-explained/",
-    "description": "How heat wave records are measured, why hot nights matter, and why humidity and duration can be more dangerous than one hot afternoon.",
-    "category": "Heat Records",
-    "keywords": "Heat Wave Records Explained: Duration, Nighttime Heat, Humidity, and Health Risk How heat wave records are measured, why hot nights matter, and why humidity and duration can be more dangerous than one hot afternoon. heat wave records explained"
-  },
-  {
     "title": "Heat Wave Safety — Recognizing, Preventing, and Treating Heat Illness",
     "path": "/heat-wave-safety/",
     "description": "Heat waves kill more Americans than any other weather event. Here is how to prevent heat exhaustion and heatstroke, when to worry, and what to do when someone is affected.",
     "category": "Safety guide",
     "keywords": "Heat Wave Safety — Recognizing, Preventing, and Treating Heat Illness Heat waves kill more Americans than any other weather event. Here is how to prevent heat exhaustion and heatstroke, when to worry, and what to do when someone is affected. heat wave safety"
-  },
-  {
-    "title": "Helsinki Coastal Winter Weather Guide",
-    "path": "/helsinki-coastal-winter-weather-guide/",
-    "description": "A Helsinki weather guide for Gulf of Finland wind, snow, freezing rain, sea effect, ice, visibility, road weather, and coastal storm decisions.",
-    "category": "Finland Local Weather",
-    "keywords": "Helsinki Coastal Winter Weather Guide A Helsinki weather guide for Gulf of Finland wind, snow, freezing rain, sea effect, ice, visibility, road weather, and coastal storm decisions. helsinki coastal winter weather guide"
-  },
-  {
-    "title": "Highest Temperature Records Explained: Heat Domes, Deserts, Sensors, and Verification",
-    "path": "/highest-temperature-records-explained/",
-    "description": "Why extreme heat records happen, how official high temperatures are measured, and why sensor siting matters.",
-    "category": "Heat Records",
-    "keywords": "Highest Temperature Records Explained: Heat Domes, Deserts, Sensors, and Verification Why extreme heat records happen, how official high temperatures are measured, and why sensor siting matters. highest temperature records explained"
   },
   {
     "title": "Hiking Lightning Safety Guide: Ridges, Summits, Trees, and Turnaround Times",
@@ -2063,13 +1819,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A hub for U.S. weather disaster history, including famous tornadoes, hurricanes, floods, blizzards, dust storms, and recovery lessons.",
     "category": "Weather History",
     "keywords": "U.S. Weather Disaster History Hub: Famous Tornadoes, Hurricanes, Floods, Blizzards, and Dust Storms A hub for U.S. weather disaster history, including famous tornadoes, hurricanes, floods, blizzards, dust storms, and recovery lessons. historic us weather disaster hub"
-  },
-  {
-    "title": "Hobart Wind, Coastal Rain, and Mountain Weather Guide",
-    "path": "/hobart-wind-coastal-weather-guide/",
-    "description": "A Hobart and Tasmania weather guide for strong wind, coastal rain, mountain snow, marine hazards, cold fronts, and fast travel-condition changes.",
-    "category": "Australia Local Weather",
-    "keywords": "Hobart Wind, Coastal Rain, and Mountain Weather Guide A Hobart and Tasmania weather guide for strong wind, coastal rain, mountain snow, marine hazards, cold fronts, and fast travel-condition changes. hobart wind coastal weather guide"
   },
   {
     "title": "Hodograph Shapes — Every Type Explained",
@@ -2443,13 +2192,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Hurricane Namer — Guess the Hurricane on the Map | Tornado Simulator A map-based guessing game for famous hurricanes and tropical cyclones. Look at the storm's track on a map — guess which hurricane it is. 60+ named storms from Camille to Katrina to Helene. hurricane namer"
   },
   {
-    "title": "Hurricane Records Explained: Pressure, Wind, Rain, Surge, Size, and Damage",
-    "path": "/hurricane-records-explained/",
-    "description": "How hurricane records are measured, including minimum pressure, maximum wind, rainfall, storm surge, size, deaths, and cost.",
-    "category": "Tropical Records",
-    "keywords": "Hurricane Records Explained: Pressure, Wind, Rain, Surge, Size, and Damage How hurricane records are measured, including minimum pressure, maximum wind, rainfall, storm surge, size, deaths, and cost. hurricane records explained"
-  },
-  {
     "title": "Hurricane Season Preparedness — A Month-by-Month Guide",
     "path": "/hurricane-season-preparedness/",
     "description": "Preparing for hurricane season is a year-round project. Here is a month-by-month timeline for hurricane preparedness, from January through November.",
@@ -2520,13 +2262,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Idaho Tornadoes - Rare Mountain West Events Idaho averages 5 tornadoes per year. Mountain terrain and semi-arid climate limit tornado formation. Occasional weak events in southern Idaho. idaho tornadoes"
   },
   {
-    "title": "Illinois Tornado Season Guide: Midwest Supercells, Squall Lines, Hail, and Night Storms",
-    "path": "/illinois-tornado-season-guide/",
-    "description": "A guide to Illinois severe weather, including tornadoes, squall lines, hail, damaging wind, warm fronts, and changing storm modes.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Illinois Tornado Season Guide: Midwest Supercells, Squall Lines, Hail, and Night Storms A guide to Illinois severe weather, including tornadoes, squall lines, hail, damaging wind, warm fronts, and changing storm modes. illinois tornado season guide"
-  },
-  {
     "title": "Indiana Tornadoes - Palm Sunday, Super Outbreak, and Modern Events",
     "path": "/indiana-tornadoes/",
     "description": "Indiana averages 20 tornadoes per year. History includes 1965 Palm Sunday, 1974 Super Outbreak, 2005 Van Wert, and 2012 Henryville EF4.",
@@ -2574,13 +2309,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A country-by-country weather risk hub for Australia, Finland, Sweden, and Latvia, with official warning sources, severe storm context, and practical safety links.",
     "category": "International Weather",
     "keywords": "International Weather Risk Guides: Australia, Finland, Sweden, Latvia, and Europe A country-by-country weather risk hub for Australia, Finland, Sweden, and Latvia, with official warning sources, severe storm context, and practical safety links. international weather risk guides"
-  },
-  {
-    "title": "Iowa Tornado Season Guide: Corn Belt Storms, Derechos, Tornadoes, and Flooding",
-    "path": "/iowa-tornado-season-guide/",
-    "description": "A guide to Iowa severe weather, including tornadoes, derechos, hail, flash flooding, warm fronts, and fast-moving storm lines.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Iowa Tornado Season Guide: Corn Belt Storms, Derechos, Tornadoes, and Flooding A guide to Iowa severe weather, including tornadoes, derechos, hail, flash flooding, warm fronts, and fast-moving storm lines. iowa tornado season guide"
   },
   {
     "title": "Iowa Tornadoes - Parkersburg EF5 and the 1968 Outbreak",
@@ -2646,32 +2374,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "June Tornadoes - Third-Highest Month, Peak in Northern Plains June averages 240 US tornadoes - the third-highest month. Peak activity shifts north from Great Plains into Iowa, Wisconsin, and Minnesota. june tornadoes"
   },
   {
-    "title": "Jurmala Coastal Flood, Wind, and Beach Weather Guide",
-    "path": "/jurmala-coastal-flood-wind-guide/",
-    "description": "A Jurmala and Gulf of Riga guide for coastal wind, high water, beach hazards, waves, thunderstorms, winter ice, and local warning decisions.",
-    "category": "Latvia Local Weather",
-    "keywords": "Jurmala Coastal Flood, Wind, and Beach Weather Guide A Jurmala and Gulf of Riga guide for coastal wind, high water, beach hazards, waves, thunderstorms, winter ice, and local warning decisions. jurmala coastal flood wind guide"
-  },
-  {
-    "title": "Jyvaskyla Lake Thunderstorm and Forest Wind Guide",
-    "path": "/jyvaskyla-lake-thunderstorm-guide/",
-    "description": "A central Finland guide for lake thunderstorms, forest gusts, lightning, hail, power outages, summer camps, and inland travel decisions.",
-    "category": "Finland Local Weather",
-    "keywords": "Jyvaskyla Lake Thunderstorm and Forest Wind Guide A central Finland guide for lake thunderstorms, forest gusts, lightning, hail, power outages, summer camps, and inland travel decisions. jyvaskyla lake thunderstorm guide"
-  },
-  {
     "title": "Kansas City Tornadoes - Missouri-Kansas Metro History",
     "path": "/kansas-city-tornadoes/",
     "description": "Kansas City tornadoes: 1957 Ruskin Heights F5, 2003 Kansas City area, and regular Missouri-Kansas metro events.",
     "category": "Guide",
     "keywords": "Kansas City Tornadoes - Missouri-Kansas Metro History Kansas City tornadoes: 1957 Ruskin Heights F5, 2003 Kansas City area, and regular Missouri-Kansas metro events. kansas city tornadoes"
-  },
-  {
-    "title": "Kansas Tornado Season Guide: Plains Supercells, Drylines, Hail, and Rural Warning Gaps",
-    "path": "/kansas-tornado-season-guide/",
-    "description": "A Kansas tornado-season guide covering supercells, drylines, hail, rural visibility, warning lead time, and shelter decisions.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Kansas Tornado Season Guide: Plains Supercells, Drylines, Hail, and Rural Warning Gaps A Kansas tornado-season guide covering supercells, drylines, hail, rural visibility, warning lead time, and shelter decisions. kansas tornado season guide"
   },
   {
     "title": "Kansas Tornadoes — Highest Tornado Density in the US",
@@ -2702,13 +2409,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "King Tide Explained: Very High Tides, Coastal Flooding, and Sea Level Context What king tides are, why they matter for coastal flooding, and how they reveal vulnerable roads, docks, and neighborhoods. king tide explained"
   },
   {
-    "title": "Kiruna Arctic Cold, Snow, and Visibility Weather Guide",
-    "path": "/kiruna-arctic-cold-snow-guide/",
-    "description": "A Kiruna and northern Sweden guide for extreme cold, snow, blowing snow, road weather, aurora travel, darkness, and mountain exposure.",
-    "category": "Sweden Local Weather",
-    "keywords": "Kiruna Arctic Cold, Snow, and Visibility Weather Guide A Kiruna and northern Sweden guide for extreme cold, snow, blowing snow, road weather, aurora travel, darkness, and mountain exposure. kiruna arctic cold snow guide"
-  },
-  {
     "title": "Lake Breeze Explained: Cooler Air, Wind Shifts, and Thunderstorm Boundaries",
     "path": "/lake-breeze-explained/",
     "description": "How lake breezes form, why temperatures can drop near shorelines, and how lake breeze fronts can trigger or redirect thunderstorms.",
@@ -2737,25 +2437,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Landspouts — The Non-Supercell Tornado Landspouts are tornadoes that form without supercells — from developing thunderstorms interacting with pre-existing surface rotation. Here is how they differ from supercell tornadoes and why they matter. landspouts vs tornadoes"
   },
   {
-    "title": "Lapland Cold, Snow, and Road Weather Guide",
-    "path": "/lapland-cold-snow-road-weather-guide/",
-    "description": "A Lapland weather guide for extreme cold, snow, blowing snow, darkness, road weather, wind chill, travel spacing, and outdoor safety.",
-    "category": "Finland Local Weather",
-    "keywords": "Lapland Cold, Snow, and Road Weather Guide A Lapland weather guide for extreme cold, snow, blowing snow, darkness, road weather, wind chill, travel spacing, and outdoor safety. lapland cold snow road weather guide"
-  },
-  {
     "title": "Largest Hailstone Records: How Giant Hail Forms and Gets Measured",
     "path": "/largest-hailstone-records/",
     "description": "How giant hail forms inside supercell thunderstorms, how hailstones are measured, and why official records need careful documentation.",
     "category": "Hail Records",
     "keywords": "Largest Hailstone Records: How Giant Hail Forms and Gets Measured How giant hail forms inside supercell thunderstorms, how hailstones are measured, and why official records need careful documentation. largest hailstone records"
-  },
-  {
-    "title": "Latgale Thunderstorm, Hail, Wind, and Flood Guide",
-    "path": "/latgale-thunderstorm-flood-guide/",
-    "description": "A Latgale weather guide for inland Latvia thunderstorms, hail, damaging wind, heavy rain, local flooding, lake exposure, and severe-weather reports.",
-    "category": "Latvia Local Weather",
-    "keywords": "Latgale Thunderstorm, Hail, Wind, and Flood Guide A Latgale weather guide for inland Latvia thunderstorms, hail, damaging wind, heavy rain, local flooding, lake exposure, and severe-weather reports. latgale thunderstorm flood guide"
   },
   {
     "title": "Latvia Baltic Coastal Weather Guide: Gulf of Riga Wind, Waves, Water Levels, Winter Ice, and Storm Planning",
@@ -2800,13 +2486,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Latvia Weather Risk Guide: Warnings, Baltic Windstorms, Floods, Thunderstorms, Winter Weather, Heat, and Tornado Context A science-based Latvia weather guide covering official warnings, Meteoalarm, Baltic windstorms, flooding, thunderstorms, winter ice and snow, heat, drought, and tornado context. latvia weather risk guide"
   },
   {
-    "title": "Latvia Winter Road Ice, Snow, and Freezing Rain Guide",
-    "path": "/latvia-winter-road-ice-guide/",
-    "description": "A Latvia winter road-weather guide for snow, freezing rain, black ice, wind, low visibility, thaw-refreeze cycles, and travel decisions.",
-    "category": "Latvia Local Weather",
-    "keywords": "Latvia Winter Road Ice, Snow, and Freezing Rain Guide A Latvia winter road-weather guide for snow, freezing rain, black ice, wind, low visibility, thaw-refreeze cycles, and travel decisions. latvia winter road ice guide"
-  },
-  {
     "title": "Lawn Drainage Heavy Rain Guide: Standing Water, Soil, Slopes, and Yard Flooding",
     "path": "/lawn-drainage-heavy-rain-guide/",
     "description": "Why lawns hold water during heavy rain, how soil, slopes, drains, and grading matter, and when standing water points to a bigger drainage issue.",
@@ -2826,13 +2505,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Profiles of the most famous storm chasers past and present — from Roger Jensen (the first chaser) to Ted Fujita (the scientist) to Reed Timmer, Sean Casey and the Twistex team that lost their lives at El Reno 2013.",
     "category": "🎥 Profiles",
     "keywords": "Legendary Storm Chasers — The People Who Chase Tornadoes Profiles of the most famous storm chasers past and present — from Roger Jensen (the first chaser) to Ted Fujita (the scientist) to Reed Timmer, Sean Casey and the Twistex team that lost their lives at El Reno 2013. legendary storm chasers"
-  },
-  {
-    "title": "Liepaja Coastal Wind, Wave, and Storm Weather Guide",
-    "path": "/liepaja-coastal-wind-wave-guide/",
-    "description": "A Liepaja and Latvian Baltic coast guide for windstorms, waves, coastal water, port weather, winter ice, visibility, and warning decisions.",
-    "category": "Latvia Local Weather",
-    "keywords": "Liepaja Coastal Wind, Wave, and Storm Weather Guide A Liepaja and Latvian Baltic coast guide for windstorms, waves, coastal water, port weather, winter ice, visibility, and warning decisions. liepaja coastal wind wave guide"
   },
   {
     "title": "Lifted Index Explained: A Basic Instability Number for Thunderstorms",
@@ -2919,13 +2591,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Make a Rain Gauge Project: Measure Rainfall for a Weather Journal A student guide to making a simple rain gauge, placing it correctly, reading totals, and comparing rainfall with nearby official reports. make a rain gauge project"
   },
   {
-    "title": "Malmo and Oresund Wind, Flood, and Travel Weather Guide",
-    "path": "/malmo-oresund-wind-flood-guide/",
-    "description": "A Malmo and Oresund weather guide for coastal wind, heavy rain, bridge exposure, travel disruption, thunderstorms, and winter ice risk.",
-    "category": "Sweden Local Weather",
-    "keywords": "Malmo and Oresund Wind, Flood, and Travel Weather Guide A Malmo and Oresund weather guide for coastal wind, heavy rain, bridge exposure, travel disruption, thunderstorms, and winter ice risk. malmo oresund wind flood guide"
-  },
-  {
     "title": "Mammatus Clouds Explained: What Those Pouch-Shaped Clouds Mean",
     "path": "/mammatus-clouds-explained/",
     "description": "Mammatus clouds look ominous, but what do they actually mean? Learn how they form and why they often appear near strong thunderstorms.",
@@ -2994,13 +2659,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "What a megadrought is, how scientists study long droughts, and why reservoirs, groundwater, snowpack, and heat matter.",
     "category": "Drought",
     "keywords": "Megadrought Explained: Long-Term Dry Periods, Tree Rings, Reservoirs, and Climate What a megadrought is, how scientists study long droughts, and why reservoirs, groundwater, snowpack, and heat matter. megadrought explained"
-  },
-  {
-    "title": "Melbourne Wind, Hail, and Thunderstorm Weather Guide",
-    "path": "/melbourne-wind-hail-thunderstorm-guide/",
-    "description": "A Melbourne guide to cool changes, severe thunderstorms, hail, damaging wind, flash flooding, heat, smoke, and fast weather shifts in Victoria.",
-    "category": "Australia Local Weather",
-    "keywords": "Melbourne Wind, Hail, and Thunderstorm Weather Guide A Melbourne guide to cool changes, severe thunderstorms, hail, damaging wind, flash flooding, heat, smoke, and fast weather shifts in Victoria. melbourne wind hail thunderstorm guide"
   },
   {
     "title": "Memphis Tornadoes - Tennessee-Mississippi Delta Metro History",
@@ -3080,25 +2738,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Minnesota Tornadoes - Wadena, Twin Cities, and Northern Plains Minnesota averages 45 tornadoes per year. History includes 2010 Wadena EF4, 1965 Twin Cities outbreak, and the 2011 Central Minnesota outbreak. minnesota tornadoes"
   },
   {
-    "title": "Mississippi Tornado Season Guide: Long-Track Tornadoes, Night Risk, Trees, and Flooding",
-    "path": "/mississippi-tornado-season-guide/",
-    "description": "A Mississippi tornado-risk guide covering Dixie Alley setups, long-track tornadoes, night storms, mobile homes, and flash flooding.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Mississippi Tornado Season Guide: Long-Track Tornadoes, Night Risk, Trees, and Flooding A Mississippi tornado-risk guide covering Dixie Alley setups, long-track tornadoes, night storms, mobile homes, and flash flooding. mississippi tornado season guide"
-  },
-  {
     "title": "Mississippi Tornadoes — Dixie Alley's Deadliest State",
     "path": "/mississippi-tornadoes/",
     "description": "Mississippi has been struck by some of the deadliest tornadoes in US history: Tupelo 1936 (216 killed), Smithville 2011 EF5, Rolling Fork 2023 EF4.",
     "category": "Guide",
     "keywords": "Mississippi Tornadoes — Dixie Alley's Deadliest State Mississippi has been struck by some of the deadliest tornadoes in US history: Tupelo 1936 (216 killed), Smithville 2011 EF5, Rolling Fork 2023 EF4. mississippi tornadoes"
-  },
-  {
-    "title": "Missouri Tornado Season Guide: Ozarks Terrain, Squall Lines, Supercells, and Flooding",
-    "path": "/missouri-tornado-season-guide/",
-    "description": "How Missouri tornado and severe storm risk works, including Ozarks terrain, fast squall lines, supercells, night storms, and flash floods.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Missouri Tornado Season Guide: Ozarks Terrain, Squall Lines, Supercells, and Flooding How Missouri tornado and severe storm risk works, including Ozarks terrain, fast squall lines, supercells, night storms, and flash floods. missouri tornado season guide"
   },
   {
     "title": "Missouri Tornadoes - Joplin, St. Louis, and the Deadliest Path Ever",
@@ -3248,13 +2892,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "The Great Natchez Tornado of 1840 - 317 Killed, 2nd Deadliest Ever The Great Natchez tornado of May 6, 1840 killed at least 317 people in Natchez, Mississippi - the second-deadliest US tornado in history after the 1925 Tri-State event. natchez 1840"
   },
   {
-    "title": "Nebraska Tornado Season Guide: High Plains Storms, Hail, Wind, and Late-Day Supercells",
-    "path": "/nebraska-tornado-season-guide/",
-    "description": "How Nebraska severe weather works, including High Plains storms, large hail, damaging wind, tornadoes, and evening storm timing.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Nebraska Tornado Season Guide: High Plains Storms, Hail, Wind, and Late-Day Supercells How Nebraska severe weather works, including High Plains storms, large hail, damaging wind, tornadoes, and evening storm timing. nebraska tornado season guide"
-  },
-  {
     "title": "Nebraska Tornadoes - Grand Island, Hallam, and the Northern Plains",
     "path": "/nebraska-tornadoes/",
     "description": "Nebraska averages 55 tornadoes per year. Home to the 2004 Hallam tornado (widest ever until 2013), Grand Island 1980 outbreak (Night of the Twisters), and multiple violent events.",
@@ -3353,20 +2990,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Nor&#39;easter Explained: Coastal Storms, Wind, Snow, Rain, and Flooding What a nor&#39;easter is, why it affects the East Coast, and how wind direction, ocean moisture, and storm track shape impacts. nor easter explained"
   },
   {
-    "title": "Nordic Road Weather Warning Guide",
-    "path": "/nordic-road-weather-warning-guide/",
-    "description": "A Nordic road-weather guide for snow, ice, freezing rain, blowing snow, darkness, wind chill, bridges, ferries, and warning decisions.",
-    "category": "Nordic Weather",
-    "keywords": "Nordic Road Weather Warning Guide A Nordic road-weather guide for snow, ice, freezing rain, blowing snow, darkness, wind chill, bridges, ferries, and warning decisions. nordic road weather warning guide"
-  },
-  {
-    "title": "Norrland Snow, Wind, Cold, and Road Weather Guide",
-    "path": "/norrland-snow-wind-cold-guide/",
-    "description": "A Norrland weather guide for snow, wind chill, blowing snow, cold exposure, rural roads, power outages, and winter warning decisions.",
-    "category": "Sweden Local Weather",
-    "keywords": "Norrland Snow, Wind, Cold, and Road Weather Guide A Norrland weather guide for snow, wind chill, blowing snow, cold exposure, rural roads, power outages, and winter warning decisions. norrland snow wind cold guide"
-  },
-  {
     "title": "North Carolina Tornadoes - Coastal Plain, Piedmont, and Mountain Tornadoes",
     "path": "/north-carolina-tornadoes/",
     "description": "North Carolina averages 30 tornadoes per year. History includes 1988 Raleigh outbreak, 2011 April 16 outbreak, and multiple hurricane-spawned events.",
@@ -3423,13 +3046,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Oklahoma City Tornadoes - The Metro at the Heart of Tornado Alley Oklahoma City has been struck by multiple major tornadoes: Bridge Creek-Moore 1999, Moore 2013 EF5, May 3 1999 outbreak, and more. The most tornado-vulnerable major US metro. oklahoma city tornadoes"
   },
   {
-    "title": "Oklahoma Tornado Season Guide: Drylines, Supercells, May Storms, and Shelter Planning",
-    "path": "/oklahoma-tornado-season-guide/",
-    "description": "Why Oklahoma is tornado-prone, how drylines and supercells work, and what residents should know about shelter planning.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Oklahoma Tornado Season Guide: Drylines, Supercells, May Storms, and Shelter Planning Why Oklahoma is tornado-prone, how drylines and supercells work, and what residents should know about shelter planning. oklahoma tornado season guide"
-  },
-  {
     "title": "Oklahoma Tornadoes — History, Records, and Notable Events",
     "path": "/oklahoma-tornadoes/",
     "description": "Oklahoma tornado history: averages 65 tornadoes/year, home of Moore, Bridge Creek, El Reno, and the Great Plains storm chase alley. Full list of notable Oklahoma tornadoes.",
@@ -3456,13 +3072,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "On September 21, 2018, six tornadoes including two EF3s struck the Ottawa-Gatineau region, injuring dozens and knocking out power to hundreds of thousands — with zero deaths thanks to modern warnings.",
     "category": "Canadian historic event",
     "keywords": "Ottawa-Gatineau Tornadoes (September 21, 2018) — Six Tornadoes Hit the Capital Region On September 21, 2018, six tornadoes including two EF3s struck the Ottawa-Gatineau region, injuring dozens and knocking out power to hundreds of thousands — with zero deaths thanks to modern warnings. ottawa gatineau 2018 tornadoes"
-  },
-  {
-    "title": "Oulu and Bothnian Bay Winter Storm Guide",
-    "path": "/oulu-bothnian-bay-winter-storm-guide/",
-    "description": "An Oulu weather guide for snow, wind, sea-effect bands, blowing snow, sea ice, road weather, and Bothnian Bay storm decisions.",
-    "category": "Finland Local Weather",
-    "keywords": "Oulu and Bothnian Bay Winter Storm Guide An Oulu weather guide for snow, wind, sea-effect bands, blowing snow, sea ice, road weather, and Bothnian Bay storm decisions. oulu bothnian bay winter storm guide"
   },
   {
     "title": "Outdoor Event Tornado Plan for Sports, Fairs, and Festivals",
@@ -3547,13 +3156,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Pennsylvania averages 16 tornadoes per year. History includes the 1985 F5 outbreak, 1990 Plymouth F4, and multiple recent significant events.",
     "category": "Guide",
     "keywords": "Pennsylvania Tornadoes - 1985 Outbreak and Modern Events Pennsylvania averages 16 tornadoes per year. History includes the 1985 F5 outbreak, 1990 Plymouth F4, and multiple recent significant events. pennsylvania tornadoes"
-  },
-  {
-    "title": "Perth Heat, Bushfire Weather, and Coastal Wind Guide",
-    "path": "/perth-heat-bushfire-weather-guide/",
-    "description": "A Perth weather guide for heatwaves, bushfire weather, dry wind, smoke, coastal wind shifts, thunderstorms, and Western Australia warning decisions.",
-    "category": "Australia Local Weather",
-    "keywords": "Perth Heat, Bushfire Weather, and Coastal Wind Guide A Perth weather guide for heatwaves, bushfire weather, dry wind, smoke, coastal wind shifts, thunderstorms, and Western Australia warning decisions. perth heat bushfire weather guide"
   },
   {
     "title": "Pet Heat Wave Safety: Dogs, Cats, Pavement, Cars, and Cooling",
@@ -4571,13 +4173,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Rhode Island Tornadoes - Smallest State, Rarest Events Rhode Island averages under 1 tornado per year. Small state size and coastal position make tornadoes extremely rare. rhode island tornadoes"
   },
   {
-    "title": "Riga City Storm Drainage, Wind, and Flood Weather Guide",
-    "path": "/riga-city-storm-drainage-guide/",
-    "description": "A Riga weather guide for heavy rain, street flooding, windstorms, thunderstorm gusts, Daugava influence, winter ice, and warning decisions.",
-    "category": "Latvia Local Weather",
-    "keywords": "Riga City Storm Drainage, Wind, and Flood Weather Guide A Riga weather guide for heavy rain, street flooding, windstorms, thunderstorm gusts, Daugava influence, winter ice, and warning decisions. riga city storm drainage guide"
-  },
-  {
     "title": "Rip Current Forecast Guide: Beach Flags, Wind, Waves, Tides, and Sandbars",
     "path": "/rip-current-forecast-guide/",
     "description": "How rip current forecasts work, what beach flags mean, and why wind, waves, tides, and sandbars affect swimming danger.",
@@ -4716,13 +4311,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A hub for satellite weather explainers, including visible imagery, infrared imagery, water vapor loops, smoke, clouds, and tropical cyclone monitoring.",
     "category": "Satellite Weather Guides",
     "keywords": "Satellite Weather Guides: Visible, Infrared, Water Vapor, Smoke, and Storms A hub for satellite weather explainers, including visible imagery, infrared imagery, water vapor loops, smoke, clouds, and tropical cyclone monitoring. satellite weather guides"
-  },
-  {
-    "title": "Scandinavia Winter Storm Travel Guide",
-    "path": "/scandinavia-winter-storm-travel-guide/",
-    "description": "A Scandinavia winter travel guide for snow, wind, ferries, mountain roads, rail disruption, coastal storms, darkness, and multi-country warning checks.",
-    "category": "Nordic Weather",
-    "keywords": "Scandinavia Winter Storm Travel Guide A Scandinavia winter travel guide for snow, wind, ferries, mountain roads, rail disruption, coastal storms, darkness, and multi-country warning checks. scandinavia winter storm travel guide"
   },
   {
     "title": "School Bus Tornado Safety: Drivers, Routes, and Shelter Decisions",
@@ -4998,13 +4586,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Storm Chase Laws by State — What is Actually Legal Storm chasing is largely legal in the United States — but state-specific rules on trespassing, road obstruction, aerial drone use, and reporting requirements do apply. Here is a state-by-state summary of what chasers should know. state storm chase laws"
   },
   {
-    "title": "Stockholm Snow, Ice, Wind, and Coastal Weather Guide",
-    "path": "/stockholm-snow-ice-wind-guide/",
-    "description": "A Stockholm weather guide for snow, ice, wind, Baltic coastal effects, road and rail disruption, freezing rain, low visibility, and SMHI warnings.",
-    "category": "Sweden Local Weather",
-    "keywords": "Stockholm Snow, Ice, Wind, and Coastal Weather Guide A Stockholm weather guide for snow, ice, wind, Baltic coastal effects, road and rail disruption, freezing rain, low visibility, and SMHI warnings. stockholm snow ice wind guide"
-  },
-  {
     "title": "Radar Signatures — Every Sign of Severe Weather",
     "path": "/storm-anatomy-radar-signatures/",
     "description": "Every radar signature that reveals severe weather. Hook echo, TVS, bow echo, TDS, and more.",
@@ -5017,13 +4598,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A hub for thunderstorm boundary and radar feature guides, including gust fronts, outflow boundaries, inflow notches, hail cores, anvils, and straight-line wind.",
     "category": "Storm Boundaries",
     "keywords": "Storm Boundary Guides: Gust Fronts, Outflow Boundaries, Inflow Notches, and Hail Cores A hub for thunderstorm boundary and radar feature guides, including gust fronts, outflow boundaries, inflow notches, hail cores, anvils, and straight-line wind. storm boundary guides"
-  },
-  {
-    "title": "College Meteorology Programs — Where to Study Weather",
-    "path": "/storm-chase-college-programs/",
-    "description": "Interested in meteorology as career? Here are the top US programs, admissions requirements, and specialties.",
-    "category": "Education",
-    "keywords": "College Meteorology Programs — Where to Study Weather Interested in meteorology as career? Here are the top US programs, admissions requirements, and specialties. storm chase college programs"
   },
   {
     "title": "Storm Photography Ethics — Publishing Damage, Victims, and Aftermath",
@@ -5040,116 +4614,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Storm Chase Etiquette — The Unwritten Rules There is no law against being a jerk on a storm chase — but there is an unwritten code. Here is the etiquette every chaser should know before joining the crowd on a target day. storm chase etiquette"
   },
   {
-    "title": "Storm Chase First Aid — What to Carry and What to Do",
-    "path": "/storm-chase-first-aid/",
-    "description": "Storm chasers are often first on scene after a tornado. Here is the first aid kit to carry, what injuries to expect, and when to (and not to) render aid before EMS arrives.",
-    "category": "Chase safety",
-    "keywords": "Storm Chase First Aid — What to Carry and What to Do Storm chasers are often first on scene after a tornado. Here is the first aid kit to carry, what injuries to expect, and when to (and not to) render aid before EMS arrives. storm chase first aid"
-  },
-  {
     "title": "Storm Chase Logistics — Food, Fuel, and Bathroom Stops",
     "path": "/storm-chase-food-and-fuel/",
     "description": "Real chase logistics: where to get food at 11 PM in rural Oklahoma, gas station spacing in Kansas, and how to plan bathroom stops around a fast-moving supercell.",
     "category": "Chase logistics",
     "keywords": "Storm Chase Logistics — Food, Fuel, and Bathroom Stops Real chase logistics: where to get food at 11 PM in rural Oklahoma, gas station spacing in Kansas, and how to plan bathroom stops around a fast-moving supercell. storm chase food and fuel"
-  },
-  {
-    "title": "Chasing as Hobby vs Career — The Financial Reality",
-    "path": "/storm-chase-hobby-vs-career/",
-    "description": "Some chase as hobby. Some make it a career. Here is the honest financial reality of each path.",
-    "category": "Chase business",
-    "keywords": "Chasing as Hobby vs Career — The Financial Reality Some chase as hobby. Some make it a career. Here is the honest financial reality of each path. storm chase hobby vs career"
-  },
-  {
-    "title": "Storm Chase Injuries and Deaths — A Complete Record",
-    "path": "/storm-chase-injury-history/",
-    "description": "A complete record of chaser injuries and fatalities in the modern chase era. Who died, why, and what the community learned.",
-    "category": "Chase safety history",
-    "keywords": "Storm Chase Injuries and Deaths — A Complete Record A complete record of chaser injuries and fatalities in the modern chase era. Who died, why, and what the community learned. storm chase injury history"
-  },
-  {
-    "title": "Storm Chase Instagram Strategy — Building an Audience",
-    "path": "/storm-chase-instagram-strategy/",
-    "description": "If you chase and post, you might grow an audience. Here is the actual strategy — from hashtags to consistency to what actually converts.",
-    "category": "Chase social media",
-    "keywords": "Storm Chase Instagram Strategy — Building an Audience If you chase and post, you might grow an audience. Here is the actual strategy — from hashtags to consistency to what actually converts. storm chase instagram strategy"
-  },
-  {
-    "title": "Storm Chase Legal Liability — What You Need to Know",
-    "path": "/storm-chase-legal-liability/",
-    "description": "Chase legal liability spans traffic law, trespassing, damage causation, and commercial insurance. Here is the actual legal framework.",
-    "category": "Chase legal",
-    "keywords": "Storm Chase Legal Liability — What You Need to Know Chase legal liability spans traffic law, trespassing, damage causation, and commercial insurance. Here is the actual legal framework. storm chase legal liability"
-  },
-  {
-    "title": "Marketing Yourself as a Storm Chaser — Portfolio and Branding",
-    "path": "/storm-chase-marketing-yourself/",
-    "description": "If you want chase work, you need a brand. Here is how to build a portfolio, website, and social presence that gets you hired.",
-    "category": "Chase business",
-    "keywords": "Marketing Yourself as a Storm Chaser — Portfolio and Branding If you want chase work, you need a brand. Here is how to build a portfolio, website, and social presence that gets you hired. storm chase marketing yourself"
-  },
-  {
-    "title": "Storm Chaser Mental Health — Burnout, Trauma, and Community",
-    "path": "/storm-chase-mental-health/",
-    "description": "Storm chasers face documented mental health challenges — from PTSD after fatal outbreaks to seasonal burnout. Here is what the research shows and where to find help.",
-    "category": "Chaser wellbeing",
-    "keywords": "Storm Chaser Mental Health — Burnout, Trauma, and Community Storm chasers face documented mental health challenges — from PTSD after fatal outbreaks to seasonal burnout. Here is what the research shows and where to find help. storm chase mental health"
-  },
-  {
-    "title": "Chase Mistakes That Kill — Specific Stories and Lessons",
-    "path": "/storm-chase-mistakes-fatalities/",
-    "description": "Storm chasing has claimed lives. Here are the specific mistakes that led to fatalities, and what the community learned from each.",
-    "category": "Chase safety",
-    "keywords": "Chase Mistakes That Kill — Specific Stories and Lessons Storm chasing has claimed lives. Here are the specific mistakes that led to fatalities, and what the community learned from each. storm chase mistakes fatalities"
-  },
-  {
-    "title": "Storm Chase Off-Season — What to Do Between May and April",
-    "path": "/storm-chase-off-season/",
-    "description": "Storm chase off-season is 8+ months long. Here is what serious chasers do — from Argentina trips to case studies to gear projects.",
-    "category": "Chase lifestyle",
-    "keywords": "Storm Chase Off-Season — What to Do Between May and April Storm chase off-season is 8+ months long. Here is what serious chasers do — from Argentina trips to case studies to gear projects. storm chase off season"
-  },
-  {
-    "title": "Storm Chase and Relationships — How to Chase and Stay Married",
-    "path": "/storm-chase-partner-relationships/",
-    "description": "Storm chasing puts unusual demands on relationships. Absent weeks, unpredictable schedule, financial cost. Here is how experienced chasers navigate marriage, kids, and chase season.",
-    "category": "Chase lifestyle",
-    "keywords": "Storm Chase and Relationships — How to Chase and Stay Married Storm chasing puts unusual demands on relationships. Absent weeks, unpredictable schedule, financial cost. Here is how experienced chasers navigate marriage, kids, and chase season. storm chase partner relationships"
-  },
-  {
-    "title": "Storm Chase Photography Critique — What Makes a Great Shot",
-    "path": "/storm-chase-photography-critique/",
-    "description": "What separates a great storm photo from a mediocre one? Here is the critique framework — composition, timing, technical, emotional impact.",
-    "category": "Photo criticism",
-    "keywords": "Storm Chase Photography Critique — What Makes a Great Shot What separates a great storm photo from a mediocre one? Here is the critique framework — composition, timing, technical, emotional impact. storm chase photography critique"
-  },
-  {
-    "title": "Storm Chase Photography Gear — Cameras, Lenses, and Filters",
-    "path": "/storm-chase-photography-gear/",
-    "description": "What camera, lens, and gear serious storm chasers actually use. Budget kits under $1,000 through pro rigs at $8,000. Time-lapse, lightning triggers, drones, and mounts.",
-    "category": "Photography gear",
-    "keywords": "Storm Chase Photography Gear — Cameras, Lenses, and Filters What camera, lens, and gear serious storm chasers actually use. Budget kits under $1,000 through pro rigs at $8,000. Time-lapse, lightning triggers, drones, and mounts. storm chase photography gear"
-  },
-  {
-    "title": "Storm Chase Podcasting — Starting Your Own Show",
-    "path": "/storm-chase-podcast-guide/",
-    "description": "If you chase, you have stories worth telling. Here is how to start a chase podcast — from equipment to promotion.",
-    "category": "Chase media",
-    "keywords": "Storm Chase Podcasting — Starting Your Own Show If you chase, you have stories worth telling. Here is how to start a chase podcast — from equipment to promotion. storm chase podcast guide"
-  },
-  {
-    "title": "Storm Chase Radio Communications — Ham, GMRS, and What to Use",
-    "path": "/storm-chase-radio-comms/",
-    "description": "Storm chasing relies on radio when cell service fails. Here is what radios to buy, licenses to get, and how to communicate with other chasers and NWS.",
-    "category": "Chase communications",
-    "keywords": "Storm Chase Radio Communications — Ham, GMRS, and What to Use Storm chasing relies on radio when cell service fails. Here is what radios to buy, licenses to get, and how to communicate with other chasers and NWS. storm chase radio comms"
-  },
-  {
-    "title": "Solo Chasing vs Partner Chasing — Which Is Better",
-    "path": "/storm-chase-solo-vs-partner/",
-    "description": "Some chasers prefer solo. Others swear by chase partners. Here are the real trade-offs of each — safety, decisions, cost, and the psychological toll.",
-    "category": "Chase style",
-    "keywords": "Solo Chasing vs Partner Chasing — Which Is Better Some chasers prefer solo. Others swear by chase partners. Here are the real trade-offs of each — safety, decisions, cost, and the psychological toll. storm chase solo vs partner"
   },
   {
     "title": "Storm Chase Tour Guide - Booking a Professional Chase Trip",
@@ -5166,27 +4635,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Storm Chase Vehicle Buying Guide — What to Actually Drive What vehicle actually makes a good storm chase vehicle. Ground clearance, tires, hail resistance, roof racks, and fuel range. From SUVs to purpose-built Dominators. storm chase vehicle buying guide"
   },
   {
-    "title": "Storm Chase Vehicle Setup — Interior, Electronics, and Ergonomics",
-    "path": "/storm-chase-vehicle-setup/",
-    "description": "Once you have a chase vehicle, what do you install in it? Radios, laptops, mounts, storage, and the specific product recommendations chasers use.",
-    "category": "Chase vehicle",
-    "keywords": "Storm Chase Vehicle Setup — Interior, Electronics, and Ergonomics Once you have a chase vehicle, what do you install in it? Radios, laptops, mounts, storage, and the specific product recommendations chasers use. storm chase vehicle setup"
-  },
-  {
-    "title": "Storm Chase YouTube — Starting Your Channel",
-    "path": "/storm-chase-video-tutorial-startup/",
-    "description": "Launching a chase YouTube channel takes planning. Here is what to do from day 1 through your first 10k subscribers.",
-    "category": "Chase video",
-    "keywords": "Storm Chase YouTube — Starting Your Channel Launching a chase YouTube channel takes planning. Here is what to do from day 1 through your first 10k subscribers. storm chase video tutorial startup"
-  },
-  {
-    "title": "Storm Chasing vs Storm Spotting — What Is the Actual Difference?",
-    "path": "/storm-chase-vs-storm-spot/",
-    "description": "Storm chasing and storm spotting sound similar but are different activities with different goals, training, and community roles.",
-    "category": "Weather roles",
-    "keywords": "Storm Chasing vs Storm Spotting — What Is the Actual Difference? Storm chasing and storm spotting sound similar but are different activities with different goals, training, and community roles. storm chase vs storm spot"
-  },
-  {
     "title": "Storm Chaser Beginner Guide — Practical How-to for New Chasers",
     "path": "/storm-chaser-beginner-guide/",
     "description": "A no-fluff beginner's guide to storm chasing: the meteorology you need to learn, the gear that actually matters, how to read a Storm Prediction Center outlook, safety rules that keep chasers alive, and the ethics of the modern chase.",
@@ -5199,20 +4647,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A realistic guide to storm chasing as work, including research, media, photography, safety, forecasting, driving, and income expectations.",
     "category": "Weather Careers",
     "keywords": "Storm Chaser Career Guide: Research, Media, Safety, and Reality Checks A realistic guide to storm chasing as work, including research, media, photography, safety, forecasting, driving, and income expectations. storm chaser career guide"
-  },
-  {
-    "title": "Communicating with Family About Storm Chasing",
-    "path": "/storm-chaser-communication-family/",
-    "description": "Chase impacts family. Here is how to have the hard conversations, set expectations, and maintain relationships through chase season.",
-    "category": "Chase relationships",
-    "keywords": "Communicating with Family About Storm Chasing Chase impacts family. Here is how to have the hard conversations, set expectations, and maintain relationships through chase season. storm chaser communication family"
-  },
-  {
-    "title": "Storm Chaser Fitness — Training for the Season",
-    "path": "/storm-chaser-fitness/",
-    "description": "Storm chasing is sedentary in the moment but demanding over a season. Here is what off-season fitness training actually helps.",
-    "category": "Chase preparation",
-    "keywords": "Storm Chaser Fitness — Training for the Season Storm chasing is sedentary in the moment but demanding over a season. Here is what off-season fitness training actually helps. storm chaser fitness"
   },
   {
     "title": "Storm Chaser Game — Interactive Tornado Chase Adventure",
@@ -5229,67 +4663,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Storm Chaser Gear List — Complete Kit for Every Chase A complete storm chaser gear list — vehicle prep, radar and mapping, communications, cameras and video, safety, first aid, and photography extras. What you actually need for a real chase, without the fluff. storm chaser gear list"
   },
   {
-    "title": "Modern Storm Chaser Legends — The 2015-2026 Era",
-    "path": "/storm-chaser-legends-modern/",
-    "description": "The chase community has new legends since 2015. Here are the modern chasers who shape the culture in the livestream era.",
-    "category": "Community",
-    "keywords": "Modern Storm Chaser Legends — The 2015-2026 Era The chase community has new legends since 2015. Here are the modern chasers who shape the culture in the livestream era. storm chaser legends modern"
-  },
-  {
-    "title": "Storm Chaser Medical Kit — What to Actually Carry",
-    "path": "/storm-chaser-medical-kit/",
-    "description": "Every chaser should carry medical gear. Here is the actual list for first aid, trauma, and emergency medical.",
-    "category": "Chase safety",
-    "keywords": "Storm Chaser Medical Kit — What to Actually Carry Every chaser should carry medical gear. Here is the actual list for first aid, trauma, and emergency medical. storm chaser medical kit"
-  },
-  {
-    "title": "Chase Mentorship — Finding Guidance in the Community",
-    "path": "/storm-chaser-mentorship/",
-    "description": "New chasers benefit from mentorship. Here is how to find, work with, and eventually become a chase mentor.",
-    "category": "Chase community",
-    "keywords": "Chase Mentorship — Finding Guidance in the Community New chasers benefit from mentorship. Here is how to find, work with, and eventually become a chase mentor. storm chaser mentorship"
-  },
-  {
-    "title": "Storm Chaser Nutrition — Fueling for the Long Chase Day",
-    "path": "/storm-chaser-nutrition/",
-    "description": "A 12-hour chase day requires proper fueling. Here is what to eat, when to eat, and how to avoid the crash.",
-    "category": "Chase health",
-    "keywords": "Storm Chaser Nutrition — Fueling for the Long Chase Day A 12-hour chase day requires proper fueling. Here is what to eat, when to eat, and how to avoid the crash. storm chaser nutrition"
-  },
-  {
-    "title": "Advanced Chase Photography Workflow — Multi-Camera Setup",
-    "path": "/storm-chaser-photography-workflow-advanced/",
-    "description": "Professional chase photographers use multi-camera setups. Here is how to plan, shoot, and edit with multiple angles.",
-    "category": "Advanced photography",
-    "keywords": "Advanced Chase Photography Workflow — Multi-Camera Setup Professional chase photographers use multi-camera setups. Here is how to plan, shoot, and edit with multiple angles. storm chaser photography workflow advanced"
-  },
-  {
-    "title": "Storm Chasing as a Side Hustle — Can You Actually Make Money?",
-    "path": "/storm-chaser-side-hustle/",
-    "description": "Can storm chasing be a side hustle? Here is the real financial breakdown for content creators, photographers, and stringers — and why most chasers still lose money.",
-    "category": "Chase business",
-    "keywords": "Storm Chasing as a Side Hustle — Can You Actually Make Money? Can storm chasing be a side hustle? Here is the real financial breakdown for content creators, photographers, and stringers — and why most chasers still lose money. storm chaser side hustle"
-  },
-  {
-    "title": "Storm Chaser Taxes — What Actually Deducts",
-    "path": "/storm-chaser-taxes/",
-    "description": "If you sell chase footage, license photos, or run a chase tour, taxes change. Here is what actually deducts, what audits look for, and how to keep clean books.",
-    "category": "Chase business",
-    "keywords": "Storm Chaser Taxes — What Actually Deducts If you sell chase footage, license photos, or run a chase tour, taxes change. Here is what actually deducts, what audits look for, and how to keep clean books. storm chaser taxes"
-  },
-  {
     "title": "Storm Chaser - What They Do, How to Become One, and the Real Risks",
     "path": "/storm-chaser/",
     "description": "Storm chasers pursue severe weather to observe, document, and study. Learn what storm chasing involves, the science, the ethics, and the real risks including the 2013 El Reno deaths.",
     "category": "Guide",
     "keywords": "Storm Chaser - What They Do, How to Become One, and the Real Risks Storm chasers pursue severe weather to observe, document, and study. Learn what storm chasing involves, the science, the ethics, and the real risks including the 2013 El Reno deaths. storm chaser"
-  },
-  {
-    "title": "Storm Chaser History — From 1948 to 2026",
-    "path": "/storm-chasers-full-history/",
-    "description": "The complete history of storm chasing. From Roger Jensen's first documented chase in 1948, to the modern era of livestreamed intercepts. Key figures, technology shifts, and turning points.",
-    "category": "Chase history",
-    "keywords": "Storm Chaser History — From 1948 to 2026 The complete history of storm chasing. From Roger Jensen's first documented chase in 1948, to the modern era of livestreamed intercepts. Key figures, technology shifts, and turning points. storm chasers full history"
   },
   {
     "title": "Storm Chasing Abroad — Argentina, Bangladesh, Europe",
@@ -5346,13 +4724,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "What storm event databases contain, how events are categorized, and why historical weather damage records have limitations.",
     "category": "Storm Data",
     "keywords": "Storm Events Database Guide: How Historical Weather Damage Gets Archived What storm event databases contain, how events are categorized, and why historical weather damage records have limitations. storm events database guide"
-  },
-  {
-    "title": "Storm Photography Post-Processing — Lightroom Recipes",
-    "path": "/storm-photography-post-processing/",
-    "description": "Every storm photographer's Lightroom recipes for the classic storm shots. Supercell structure, lightning, tornado, mammatus, and post-storm cleanup. Practical settings and adjustments.",
-    "category": "Photo editing",
-    "keywords": "Storm Photography Post-Processing — Lightroom Recipes Every storm photographer's Lightroom recipes for the classic storm shots. Supercell structure, lightning, tornado, mammatus, and post-storm cleanup. Practical settings and adjustments. storm photography post processing"
   },
   {
     "title": "Storm Recovery Guides: Cleanup, Roof Damage, Floodwater, Mold, Power Lines, Insurance, and Renters",
@@ -5432,13 +4803,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Storm Surge vs Tide: What Raises Ocean Water During Coastal Storms? The difference between storm surge, tide, storm tide, waves, and coastal flooding during hurricanes and strong coastal storms. storm surge vs tide guide"
   },
   {
-    "title": "Storm Chase Tours vs DIY Storm Chasing — Cost, Safety, and Experience",
-    "path": "/storm-vs-storm-chase-tours/",
-    "description": "Should you book a storm chase tour or plan your own trip? Here is a full comparison of cost, learning curve, safety, and photography opportunities.",
-    "category": "Chase planning",
-    "keywords": "Storm Chase Tours vs DIY Storm Chasing — Cost, Safety, and Experience Should you book a storm chase tour or plan your own trip? Here is a full comparison of cost, learning curve, safety, and photography opportunities. storm vs storm chase tours"
-  },
-  {
     "title": "Straight-Line Wind Damage Guide: Why It Can Be as Serious as a Tornado",
     "path": "/straight-line-wind-damage-guide/",
     "description": "How straight-line thunderstorm winds damage trees, roofs, fences, and power lines, and why severe thunderstorm warnings deserve action.",
@@ -5465,20 +4829,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "How sump pumps fail during storms, why battery backups and water alarms matter, and what homeowners can check before heavy rain.",
     "category": "Flooding",
     "keywords": "Sump Pump Backup Guide: Battery Backup, Water Alarms, and Heavy Rain Prep How sump pumps fail during storms, why battery backups and water alarms matter, and what homeowners can check before heavy rain. sump pump backup guide"
-  },
-  {
-    "title": "1974 Super Outbreak Explained: Tornado Families, Forecasting, and Warning Lessons",
-    "path": "/super-outbreak-1974-explained/",
-    "description": "What happened during the 1974 Super Outbreak, why it was historic, and how it influenced tornado forecasting and warning awareness.",
-    "category": "Tornado History",
-    "keywords": "1974 Super Outbreak Explained: Tornado Families, Forecasting, and Warning Lessons What happened during the 1974 Super Outbreak, why it was historic, and how it influenced tornado forecasting and warning awareness. super outbreak 1974 explained"
-  },
-  {
-    "title": "2011 Super Outbreak Explained: Modern Warnings, Long-Track Tornadoes, and Dixie Alley Risk",
-    "path": "/super-outbreak-2011-explained/",
-    "description": "A guide to the 2011 Super Outbreak, including Dixie Alley vulnerability, long-track tornadoes, warning challenges, and recovery lessons.",
-    "category": "Tornado History",
-    "keywords": "2011 Super Outbreak Explained: Modern Warnings, Long-Track Tornadoes, and Dixie Alley Risk A guide to the 2011 Super Outbreak, including Dixie Alley vulnerability, long-track tornadoes, warning challenges, and recovery lessons. super outbreak 2011 explained"
   },
   {
     "title": "Super Typhoon Explained: What Makes a Typhoon Super?",
@@ -5551,13 +4901,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Sweden Windstorm and Power Outage Guide: Trees, Roads, Rail, Coasts, and Warnings A Sweden windstorm guide explaining damaging winds, trees, saturated soil, power outages, road and rail disruption, coastal waves, SMHI warnings, and preparation. sweden windstorm power outage guide"
   },
   {
-    "title": "Sydney Severe Thunderstorm, Hail, and Flash Flood Guide",
-    "path": "/sydney-severe-thunderstorm-hail-flood-guide/",
-    "description": "A local Sydney weather guide for severe thunderstorms, large hail, short-fuse flash flooding, damaging wind, lightning, and coastal rain setups.",
-    "category": "Australia Local Weather",
-    "keywords": "Sydney Severe Thunderstorm, Hail, and Flash Flood Guide A local Sydney weather guide for severe thunderstorms, large hail, short-fuse flash flooding, damaging wind, lightning, and coastal rain setups. sydney severe thunderstorm hail flood guide"
-  },
-  {
     "title": "TAF Forecast Explained: How Airport Forecasts Describe Changing Weather",
     "path": "/taf-forecast-explained/",
     "description": "What a TAF is, how it differs from a METAR, and how aviation forecasts communicate wind, visibility, clouds, and timing changes.",
@@ -5565,25 +4908,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "TAF Forecast Explained: How Airport Forecasts Describe Changing Weather What a TAF is, how it differs from a METAR, and how aviation forecasts communicate wind, visibility, clouds, and timing changes. taf forecast explained"
   },
   {
-    "title": "Tampere Thunderstorm Gust, Hail, and Lake Weather Guide",
-    "path": "/tampere-thunderstorm-wind-guide/",
-    "description": "A Tampere weather guide for inland Finland thunderstorms, lake recreation, damaging gusts, hail, lightning, falling trees, and warning decisions.",
-    "category": "Finland Local Weather",
-    "keywords": "Tampere Thunderstorm Gust, Hail, and Lake Weather Guide A Tampere weather guide for inland Finland thunderstorms, lake recreation, damaging gusts, hail, lightning, falling trees, and warning decisions. tampere thunderstorm wind guide"
-  },
-  {
     "title": "Temperature Inversion Explained: Why Air Gets Trapped Near the Ground",
     "path": "/temperature-inversion-explained/",
     "description": "How temperature inversions form, why they trap fog, smoke, pollution, and cold air, and why valleys often feel the strongest effects.",
     "category": "Weather Science",
     "keywords": "Temperature Inversion Explained: Why Air Gets Trapped Near the Ground How temperature inversions form, why they trap fog, smoke, pollution, and cold air, and why valleys often feel the strongest effects. temperature inversion explained"
-  },
-  {
-    "title": "Tennessee Tornado Season Guide: Night Storms, Hills, Rivers, and Fast Tornadoes",
-    "path": "/tennessee-tornado-season-guide/",
-    "description": "A Tennessee tornado guide covering night risk, hills, trees, river valleys, squall lines, supercells, and shelter planning.",
-    "category": "Regional Tornado Risk",
-    "keywords": "Tennessee Tornado Season Guide: Night Storms, Hills, Rivers, and Fast Tornadoes A Tennessee tornado guide covering night risk, hills, trees, river valleys, squall lines, supercells, and shelter planning. tennessee tornado season guide"
   },
   {
     "title": "Tennessee Tornadoes - Nashville, Cookeville, and the Dixie Alley Threat",
@@ -5670,13 +4999,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadle — Daily Tornado Wordle Game (Free, No Login) Play Tornadle — the daily Wordle-style word game with tornado names. Guess today's famous tornado town, historic outbreak, or storm-chaser term in six tries. Variable word length (4-12 letters), share your emoji grid, streak tracker, no signup. New puzzle every day at midnight Eastern. tornadle"
   },
   {
-    "title": "2025 Tornado Season Summary — What Happened",
-    "path": "/tornado-2025-season-summary/",
-    "description": "Recap of the 2025 US tornado season. Total tornadoes, major outbreaks, notable events.",
-    "category": "Season recap",
-    "keywords": "2025 Tornado Season Summary — What Happened Recap of the 2025 US tornado season. Total tornadoes, major outbreaks, notable events. tornado 2025 season summary"
-  },
-  {
     "title": "Tornado Activities for Kids - Educational Projects and Games",
     "path": "/tornado-activities-kids/",
     "description": "Tornado activities for kids: educational projects, science experiments, family drill games, and interactive learning about severe weather.",
@@ -5703,13 +5025,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A guide to Tornado Alley, why the phrase changes by source, and how Plains geography, moisture, drylines, and jet streams shape tornado risk.",
     "category": "Regional Tornado Risk",
     "keywords": "Tornado Alley Explained: Where It Is, Why It Shifts, and What It Means A guide to Tornado Alley, why the phrase changes by source, and how Plains geography, moisture, drylines, and jet streams shape tornado risk. tornado alley explained"
-  },
-  {
-    "title": "Farming in Tornado Alley — Livestock and Crop Safety",
-    "path": "/tornado-alley-farming-safety/",
-    "description": "Farming in tornado country requires specific preparation. Here is what to know about livestock, crops, and equipment.",
-    "category": "Rural safety",
-    "keywords": "Farming in Tornado Alley — Livestock and Crop Safety Farming in tornado country requires specific preparation. Here is what to know about livestock, crops, and equipment. tornado alley farming safety"
   },
   {
     "title": "Interactive Tornado Alley Map — US Tornado Statistics by State",
@@ -5766,13 +5081,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "What to expect in the 2026 US tornado chase season. La Niña status, seasonal forecasts, chase corridor predictions.",
     "category": "Season outlook",
     "keywords": "2026 Tornado Chase Season Outlook What to expect in the 2026 US tornado chase season. La Niña status, seasonal forecasts, chase corridor predictions. tornado chase season 2026"
-  },
-  {
-    "title": "Tornado Cleanup Guide — What to Do in the First Week",
-    "path": "/tornado-clean-up-guide/",
-    "description": "After a tornado, cleanup is dangerous and complex. Here is the week-by-week guide to what actually helps.",
-    "category": "Recovery",
-    "keywords": "Tornado Cleanup Guide — What to Do in the First Week After a tornado, cleanup is dangerous and complex. Here is the week-by-week guide to what actually helps. tornado clean up guide"
   },
   {
     "title": "Tornado Climatology by State — Frequency, Season, Peak Times",
@@ -5978,53 +5286,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornado in a Bottle Experiment - Easy Science Project for Kids Make a tornado in a bottle - classic science experiment for kids. Materials needed, step-by-step instructions, science explanation, and variations. tornado in a bottle experiment"
   },
   {
-    "title": "Tornadoes in Alabama — Complete History",
-    "path": "/tornado-in-alabama-history/",
-    "description": "Alabama tornado history with notable events, statistics, and preparedness. Average 47 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Alabama — Complete History Alabama tornado history with notable events, statistics, and preparedness. Average 47 tornadoes per year. tornado in alabama history"
-  },
-  {
-    "title": "Tornadoes in Alaska — Complete History",
-    "path": "/tornado-in-alaska-history/",
-    "description": "Alaska tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Alaska — Complete History Alaska tornado history with notable events, statistics, and preparedness. tornado in alaska history"
-  },
-  {
-    "title": "Tornadoes in Alberta — Complete History",
-    "path": "/tornado-in-alberta-history/",
-    "description": "Alberta tornado history with notable events, statistics, and preparedness. Average 12-15 tornadoes per year.",
-    "category": "Canada history",
-    "keywords": "Tornadoes in Alberta — Complete History Alberta tornado history with notable events, statistics, and preparedness. Average 12-15 tornadoes per year. tornado in alberta history"
-  },
-  {
-    "title": "Tornadoes in Arizona — Complete History",
-    "path": "/tornado-in-arizona-history/",
-    "description": "Arizona tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Arizona — Complete History Arizona tornado history with notable events, statistics, and preparedness. tornado in arizona history"
-  },
-  {
-    "title": "Tornadoes in Arkansas — Complete History",
-    "path": "/tornado-in-arkansas-history/",
-    "description": "Arkansas tornado history from the early 1900s to modern day. Notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Arkansas — Complete History Arkansas tornado history from the early 1900s to modern day. Notable events, statistics, and preparedness. tornado in arkansas history"
-  },
-  {
     "title": "Tornadoes in Birmingham — History and Risk",
     "path": "/tornado-in-birmingham/",
     "description": "Birmingham, Alabama tornado history: notable events, local risk factors, and how to prepare. Birmingham has been brushed or hit by violent tornadoes repeatedly — including F5/EF4 events in 1977, 1998, and 2011 — making it one of the highest-risk metros in America.",
     "category": "Alabama city",
     "keywords": "Tornadoes in Birmingham — History and Risk Birmingham, Alabama tornado history: notable events, local risk factors, and how to prepare. Birmingham has been brushed or hit by violent tornadoes repeatedly — including F5/EF4 events in 1977, 1998, and 2011 — making it one of the highest-risk metros in America. tornado in birmingham"
-  },
-  {
-    "title": "Tornadoes in British Columbia — Complete History",
-    "path": "/tornado-in-british-columbia-history/",
-    "description": "British Columbia tornado history with notable events, statistics, and preparedness. Average 1-2 tornadoes per year.",
-    "category": "Canada history",
-    "keywords": "Tornadoes in British Columbia — Complete History British Columbia tornado history with notable events, statistics, and preparedness. Average 1-2 tornadoes per year. tornado in british columbia history"
   },
   {
     "title": "Tornadoes in Calgary — History and Risk",
@@ -6034,20 +5300,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadoes in Calgary — History and Risk Calgary, Alberta tornado history: notable events, local risk factors, and how to prepare. Calgary's hail is world-famous, but tornadoes touch down across southern Alberta every summer too. tornado in calgary"
   },
   {
-    "title": "Tornadoes in California — Complete History",
-    "path": "/tornado-in-california-history/",
-    "description": "California tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in California — Complete History California tornado history with notable events, statistics, and preparedness. tornado in california history"
-  },
-  {
-    "title": "Tornadoes in Canada — Complete History",
-    "path": "/tornado-in-canada-history/",
-    "description": "Canada tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Canada — Complete History Canada tornado history with notable events, statistics, and preparedness. tornado in canada history"
-  },
-  {
     "title": "Tornado in a City vs Rural Area — What Changes",
     "path": "/tornado-in-city-vs-rural/",
     "description": "A tornado that hits a city has different dynamics — and consequences — than one in open country. Urban vs rural tornadoes compared: intensification, damage patterns, and safety.",
@@ -6055,32 +5307,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornado in a City vs Rural Area — What Changes A tornado that hits a city has different dynamics — and consequences — than one in open country. Urban vs rural tornadoes compared: intensification, damage patterns, and safety. tornado in city vs rural"
   },
   {
-    "title": "Tornadoes in Colorado — Complete History",
-    "path": "/tornado-in-colorado-history/",
-    "description": "Colorado tornado history with notable events, statistics, and preparedness. Average 53 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Colorado — Complete History Colorado tornado history with notable events, statistics, and preparedness. Average 53 tornadoes per year. tornado in colorado history"
-  },
-  {
-    "title": "Tornadoes in Connecticut — Complete History",
-    "path": "/tornado-in-connecticut-history/",
-    "description": "Connecticut tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Connecticut — Complete History Connecticut tornado history with notable events, statistics, and preparedness. tornado in connecticut history"
-  },
-  {
     "title": "Tornadoes in Dallas — History and Risk",
     "path": "/tornado-in-dallas/",
     "description": "Dallas, Texas tornado history: notable events, local risk factors, and how to prepare. The DFW metroplex is the largest urban area in Tornado Alley — 8 million people living where violent tornadoes have repeatedly struck.",
     "category": "Texas city",
     "keywords": "Tornadoes in Dallas — History and Risk Dallas, Texas tornado history: notable events, local risk factors, and how to prepare. The DFW metroplex is the largest urban area in Tornado Alley — 8 million people living where violent tornadoes have repeatedly struck. tornado in dallas"
-  },
-  {
-    "title": "Tornadoes in Delaware — Complete History",
-    "path": "/tornado-in-delaware-history/",
-    "description": "Delaware tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Delaware — Complete History Delaware tornado history with notable events, statistics, and preparedness. tornado in delaware history"
   },
   {
     "title": "Tornadoes in Edmonton — History and Risk",
@@ -6097,13 +5328,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadoes in Europe — More Common Than You Think Europe has 300+ tornadoes per year. Here is the country-by-country breakdown of European tornado activity, historic events, and current research. tornado in europe"
   },
   {
-    "title": "Tornadoes in Adult Fiction — Novels That Get It Right",
-    "path": "/tornado-in-fiction-analysis-books/",
-    "description": "Beyond the Wizard of Oz. Adult tornado fiction that captures the science, community, and terror of severe weather.",
-    "category": "Literary",
-    "keywords": "Tornadoes in Adult Fiction — Novels That Get It Right Beyond the Wizard of Oz. Adult tornado fiction that captures the science, community, and terror of severe weather. tornado in fiction analysis books"
-  },
-  {
     "title": "Tornadoes in Fiction — Books, Films, and Getting It Right",
     "path": "/tornado-in-fiction-analysis/",
     "description": "From the Wizard of Oz to Twisters (2024), tornadoes have been fiction fodder for a century. Here is a critical look at how accurate each has been and which fiction gets the science right.",
@@ -6118,55 +5342,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornado Podcasts and Audio Fiction — Every Audio Show About Storms Podcasts, audio drama, and radio about storms and storm chasers. From official NWS podcasts to audio thriller series featuring tornadoes. tornado in fiction radio podcasts"
   },
   {
-    "title": "Tornadoes in Florida — Complete History",
-    "path": "/tornado-in-florida-history/",
-    "description": "Florida tornado history with notable events, statistics, and preparedness. Average 55 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Florida — Complete History Florida tornado history with notable events, statistics, and preparedness. Average 55 tornadoes per year. tornado in florida history"
-  },
-  {
-    "title": "Tornadoes in Georgia — Complete History",
-    "path": "/tornado-in-georgia-history/",
-    "description": "Georgia tornado history with notable events, statistics, and preparedness. Average 31 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Georgia — Complete History Georgia tornado history with notable events, statistics, and preparedness. Average 31 tornadoes per year. tornado in georgia history"
-  },
-  {
-    "title": "Tornadoes in Hawaii — Complete History",
-    "path": "/tornado-in-hawaii-history/",
-    "description": "Hawaii tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Hawaii — Complete History Hawaii tornado history with notable events, statistics, and preparedness. tornado in hawaii history"
-  },
-  {
-    "title": "Tornadoes in Idaho — Complete History",
-    "path": "/tornado-in-idaho-history/",
-    "description": "Idaho tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Idaho — Complete History Idaho tornado history with notable events, statistics, and preparedness. tornado in idaho history"
-  },
-  {
-    "title": "Tornadoes in Illinois — Complete History",
-    "path": "/tornado-in-illinois-history/",
-    "description": "Illinois tornado history with notable events, statistics, and preparedness. Average 54 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Illinois — Complete History Illinois tornado history with notable events, statistics, and preparedness. Average 54 tornadoes per year. tornado in illinois history"
-  },
-  {
-    "title": "Tornadoes in Indiana — Complete History",
-    "path": "/tornado-in-indiana-history/",
-    "description": "Indiana tornado history with notable events, statistics, and preparedness. Average 22 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Indiana — Complete History Indiana tornado history with notable events, statistics, and preparedness. Average 22 tornadoes per year. tornado in indiana history"
-  },
-  {
-    "title": "Tornadoes in Iowa — Complete History",
-    "path": "/tornado-in-iowa-history/",
-    "description": "Iowa tornado history with notable events, statistics, and preparedness. Average 51 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Iowa — Complete History Iowa tornado history with notable events, statistics, and preparedness. Average 51 tornadoes per year. tornado in iowa history"
-  },
-  {
     "title": "Tornadoes in Kansas City — History and Risk",
     "path": "/tornado-in-kansas-city/",
     "description": "Kansas City, Missouri tornado history: notable events, local risk factors, and how to prepare. The Kansas City metro straddles two states and a century of significant tornado history — from Ruskin Heights 1957 to Linwood 2019.",
@@ -6174,95 +5349,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadoes in Kansas City — History and Risk Kansas City, Missouri tornado history: notable events, local risk factors, and how to prepare. The Kansas City metro straddles two states and a century of significant tornado history — from Ruskin Heights 1957 to Linwood 2019. tornado in kansas city"
   },
   {
-    "title": "Tornadoes in Kansas — Complete History",
-    "path": "/tornado-in-kansas-history/",
-    "description": "Kansas tornado history with notable events, statistics, and preparedness. Average 96 tornadoes per year.",
-    "category": "US history",
-    "keywords": "Tornadoes in Kansas — Complete History Kansas tornado history with notable events, statistics, and preparedness. Average 96 tornadoes per year. tornado in kansas history"
-  },
-  {
-    "title": "Tornadoes in Kentucky — Complete History",
-    "path": "/tornado-in-kentucky-history/",
-    "description": "Kentucky tornado history with notable events, statistics, and preparedness. Average 25 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Kentucky — Complete History Kentucky tornado history with notable events, statistics, and preparedness. Average 25 tornadoes per year. tornado in kentucky history"
-  },
-  {
     "title": "Teaching Tornadoes to Kids — A Science Curriculum Guide",
     "path": "/tornado-in-kids-education/",
     "description": "How to teach tornadoes to kids across ages. K-2 basics, 3-5 science, middle school forecasting, high school meteorology. Free resources included.",
     "category": "Education",
     "keywords": "Teaching Tornadoes to Kids — A Science Curriculum Guide How to teach tornadoes to kids across ages. K-2 basics, 3-5 science, middle school forecasting, high school meteorology. Free resources included. tornado in kids education"
-  },
-  {
-    "title": "Tornadoes in Louisiana — Complete History",
-    "path": "/tornado-in-louisiana-history/",
-    "description": "Louisiana tornado history with notable events, statistics, and preparedness. Average 38 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Louisiana — Complete History Louisiana tornado history with notable events, statistics, and preparedness. Average 38 tornadoes per year. tornado in louisiana history"
-  },
-  {
-    "title": "Tornadoes in Maine — Complete History",
-    "path": "/tornado-in-maine-history/",
-    "description": "Maine tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Maine — Complete History Maine tornado history with notable events, statistics, and preparedness. tornado in maine history"
-  },
-  {
-    "title": "Tornadoes in Manitoba — Complete History",
-    "path": "/tornado-in-manitoba-history/",
-    "description": "Manitoba tornado history with notable events, statistics, and preparedness. Average 8-12 tornadoes per year.",
-    "category": "Canada history",
-    "keywords": "Tornadoes in Manitoba — Complete History Manitoba tornado history with notable events, statistics, and preparedness. Average 8-12 tornadoes per year. tornado in manitoba history"
-  },
-  {
-    "title": "Tornadoes in Maryland — Complete History",
-    "path": "/tornado-in-maryland-history/",
-    "description": "Maryland tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Maryland — Complete History Maryland tornado history with notable events, statistics, and preparedness. tornado in maryland history"
-  },
-  {
-    "title": "Tornadoes in Massachusetts — Complete History",
-    "path": "/tornado-in-massachusetts-history/",
-    "description": "Massachusetts tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Massachusetts — Complete History Massachusetts tornado history with notable events, statistics, and preparedness. tornado in massachusetts history"
-  },
-  {
-    "title": "Tornadoes in Michigan — Complete History",
-    "path": "/tornado-in-michigan-history/",
-    "description": "Michigan tornado history with notable events, statistics, and preparedness. Average 15 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Michigan — Complete History Michigan tornado history with notable events, statistics, and preparedness. Average 15 tornadoes per year. tornado in michigan history"
-  },
-  {
-    "title": "Tornadoes in Minnesota — Complete History",
-    "path": "/tornado-in-minnesota-history/",
-    "description": "Minnesota tornado history with notable events, statistics, and preparedness. Average 30 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Minnesota — Complete History Minnesota tornado history with notable events, statistics, and preparedness. Average 30 tornadoes per year. tornado in minnesota history"
-  },
-  {
-    "title": "Tornadoes in Mississippi — Complete History",
-    "path": "/tornado-in-mississippi-history/",
-    "description": "Mississippi tornado history with notable events, statistics, and preparedness. Average 43 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Mississippi — Complete History Mississippi tornado history with notable events, statistics, and preparedness. Average 43 tornadoes per year. tornado in mississippi history"
-  },
-  {
-    "title": "Tornadoes in Missouri — Complete History",
-    "path": "/tornado-in-missouri-history/",
-    "description": "Missouri tornado history with notable events, statistics, and preparedness. Average 42 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Missouri — Complete History Missouri tornado history with notable events, statistics, and preparedness. Average 42 tornadoes per year. tornado in missouri history"
-  },
-  {
-    "title": "Tornadoes in Montana — Complete History",
-    "path": "/tornado-in-montana-history/",
-    "description": "Montana tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Montana — Complete History Montana tornado history with notable events, statistics, and preparedness. tornado in montana history"
   },
   {
     "title": "Tornadoes in Montreal — History and Risk",
@@ -6279,95 +5370,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadoes in Nashville — History and Risk Nashville, Tennessee tornado history: notable events, local risk factors, and how to prepare. Nashville is the most tornado-struck major city in Dixie Alley — downtown has taken direct hits in 1933, 1998, and 2020. tornado in nashville"
   },
   {
-    "title": "Tornadoes in Nebraska — Complete History",
-    "path": "/tornado-in-nebraska-history/",
-    "description": "Nebraska tornado history with notable events, statistics, and preparedness. Average 57 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Nebraska — Complete History Nebraska tornado history with notable events, statistics, and preparedness. Average 57 tornadoes per year. tornado in nebraska history"
-  },
-  {
-    "title": "Tornadoes in Nevada — Complete History",
-    "path": "/tornado-in-nevada-history/",
-    "description": "Nevada tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Nevada — Complete History Nevada tornado history with notable events, statistics, and preparedness. tornado in nevada history"
-  },
-  {
-    "title": "Tornadoes in New Hampshire — Complete History",
-    "path": "/tornado-in-new-hampshire-history/",
-    "description": "New Hampshire tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in New Hampshire — Complete History New Hampshire tornado history with notable events, statistics, and preparedness. tornado in new hampshire history"
-  },
-  {
-    "title": "Tornadoes in New Jersey — Complete History",
-    "path": "/tornado-in-new-jersey-history/",
-    "description": "New Jersey tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in New Jersey — Complete History New Jersey tornado history with notable events, statistics, and preparedness. tornado in new jersey history"
-  },
-  {
-    "title": "Tornadoes in New Mexico — Complete History",
-    "path": "/tornado-in-new-mexico-history/",
-    "description": "New Mexico tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in New Mexico — Complete History New Mexico tornado history with notable events, statistics, and preparedness. tornado in new mexico history"
-  },
-  {
-    "title": "Tornadoes in New York — Complete History",
-    "path": "/tornado-in-new-york-history/",
-    "description": "New York tornado history with notable events, statistics, and preparedness. Average 10 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in New York — Complete History New York tornado history with notable events, statistics, and preparedness. Average 10 tornadoes per year. tornado in new york history"
-  },
-  {
-    "title": "Tornadoes in North Carolina — Complete History",
-    "path": "/tornado-in-north-carolina-history/",
-    "description": "North Carolina tornado history with notable events, statistics, and preparedness. Average 31 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in North Carolina — Complete History North Carolina tornado history with notable events, statistics, and preparedness. Average 31 tornadoes per year. tornado in north carolina history"
-  },
-  {
-    "title": "Tornadoes in North Dakota — Complete History",
-    "path": "/tornado-in-north-dakota-history/",
-    "description": "North Dakota tornado history with notable events, statistics, and preparedness. Average 25 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in North Dakota — Complete History North Dakota tornado history with notable events, statistics, and preparedness. Average 25 tornadoes per year. tornado in north dakota history"
-  },
-  {
-    "title": "Tornadoes in Ohio — Complete History",
-    "path": "/tornado-in-ohio-history/",
-    "description": "Ohio tornado history with notable events, statistics, and preparedness. Average 19 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Ohio — Complete History Ohio tornado history with notable events, statistics, and preparedness. Average 19 tornadoes per year. tornado in ohio history"
-  },
-  {
     "title": "Tornadoes in Oklahoma City — History and Risk",
     "path": "/tornado-in-oklahoma-city/",
     "description": "Oklahoma City, Oklahoma tornado history: notable events, local risk factors, and how to prepare. The OKC metro has the highest per-capita significant-tornado risk of any major city on Earth — two F5/EF5s have struck Moore alone since 1999.",
     "category": "Oklahoma city",
     "keywords": "Tornadoes in Oklahoma City — History and Risk Oklahoma City, Oklahoma tornado history: notable events, local risk factors, and how to prepare. The OKC metro has the highest per-capita significant-tornado risk of any major city on Earth — two F5/EF5s have struck Moore alone since 1999. tornado in oklahoma city"
-  },
-  {
-    "title": "Tornadoes in Oklahoma — Complete History",
-    "path": "/tornado-in-oklahoma-history/",
-    "description": "Oklahoma tornado history with notable events, statistics, and preparedness. Average 68 tornadoes per year.",
-    "category": "US history",
-    "keywords": "Tornadoes in Oklahoma — Complete History Oklahoma tornado history with notable events, statistics, and preparedness. Average 68 tornadoes per year. tornado in oklahoma history"
-  },
-  {
-    "title": "Tornadoes in Ontario — Complete History",
-    "path": "/tornado-in-ontario-history/",
-    "description": "Ontario tornado history with notable events, statistics, and preparedness. Average 12-18 tornadoes per year.",
-    "category": "Canada history",
-    "keywords": "Tornadoes in Ontario — Complete History Ontario tornado history with notable events, statistics, and preparedness. Average 12-18 tornadoes per year. tornado in ontario history"
-  },
-  {
-    "title": "Tornadoes in Oregon — Complete History",
-    "path": "/tornado-in-oregon-history/",
-    "description": "Oregon tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Oregon — Complete History Oregon tornado history with notable events, statistics, and preparedness. tornado in oregon history"
   },
   {
     "title": "Tornadoes in Ottawa — History and Risk",
@@ -6377,46 +5384,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadoes in Ottawa — History and Risk Ottawa, Ontario tornado history: notable events, local risk factors, and how to prepare. Ottawa proved in 2018 that the capital region can take multiple strong tornadoes in a single evening. tornado in ottawa"
   },
   {
-    "title": "Tornadoes in Pennsylvania — Complete History",
-    "path": "/tornado-in-pennsylvania-history/",
-    "description": "Pennsylvania tornado history with notable events, statistics, and preparedness. Average 16 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Pennsylvania — Complete History Pennsylvania tornado history with notable events, statistics, and preparedness. Average 16 tornadoes per year. tornado in pennsylvania history"
-  },
-  {
-    "title": "Tornadoes in Puerto Rico — Complete History",
-    "path": "/tornado-in-puerto-rico-history/",
-    "description": "Puerto Rico tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Puerto Rico — Complete History Puerto Rico tornado history with notable events, statistics, and preparedness. tornado in puerto rico history"
-  },
-  {
-    "title": "Tornadoes in Quebec — Complete History",
-    "path": "/tornado-in-quebec-history/",
-    "description": "Quebec tornado history with notable events, statistics, and preparedness. Average 4-8 tornadoes per year.",
-    "category": "Canada history",
-    "keywords": "Tornadoes in Quebec — Complete History Quebec tornado history with notable events, statistics, and preparedness. Average 4-8 tornadoes per year. tornado in quebec history"
-  },
-  {
     "title": "Tornadoes in Regina — History and Risk",
     "path": "/tornado-in-regina/",
     "description": "Regina, Saskatchewan tornado history: notable events, local risk factors, and how to prepare. Regina holds the grimmest record in Canadian weather — the 1912 Cyclone killed 28 people downtown, still the country's deadliest tornado.",
     "category": "Saskatchewan municipality",
     "keywords": "Tornadoes in Regina — History and Risk Regina, Saskatchewan tornado history: notable events, local risk factors, and how to prepare. Regina holds the grimmest record in Canadian weather — the 1912 Cyclone killed 28 people downtown, still the country's deadliest tornado. tornado in regina"
-  },
-  {
-    "title": "Tornadoes in Rhode Island — Complete History",
-    "path": "/tornado-in-rhode-island-history/",
-    "description": "Rhode Island tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Rhode Island — Complete History Rhode Island tornado history with notable events, statistics, and preparedness. tornado in rhode island history"
-  },
-  {
-    "title": "Tornadoes in Saskatchewan — Complete History",
-    "path": "/tornado-in-saskatchewan-history/",
-    "description": "Saskatchewan tornado history with notable events, statistics, and preparedness. Average 12-15 tornadoes per year.",
-    "category": "Canada history",
-    "keywords": "Tornadoes in Saskatchewan — Complete History Saskatchewan tornado history with notable events, statistics, and preparedness. Average 12-15 tornadoes per year. tornado in saskatchewan history"
   },
   {
     "title": "Tornadoes in Saskatoon — History and Risk",
@@ -6426,74 +5398,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornadoes in Saskatoon — History and Risk Saskatoon, Saskatchewan tornado history: notable events, local risk factors, and how to prepare. Saskatoon sits in the northern half of Saskatchewan's tornado corridor — fewer events than Regina, but strong prairie supercells still track nearby. tornado in saskatoon"
   },
   {
-    "title": "Tornadoes in South Carolina — Complete History",
-    "path": "/tornado-in-south-carolina-history/",
-    "description": "South Carolina tornado history with notable events, statistics, and preparedness. Average 15 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in South Carolina — Complete History South Carolina tornado history with notable events, statistics, and preparedness. Average 15 tornadoes per year. tornado in south carolina history"
-  },
-  {
-    "title": "Tornadoes in South Dakota — Complete History",
-    "path": "/tornado-in-south-dakota-history/",
-    "description": "South Dakota tornado history with notable events, statistics, and preparedness. Average 30 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in South Dakota — Complete History South Dakota tornado history with notable events, statistics, and preparedness. Average 30 tornadoes per year. tornado in south dakota history"
-  },
-  {
-    "title": "Tornadoes in Tennessee — Complete History",
-    "path": "/tornado-in-tennessee-history/",
-    "description": "Tennessee tornado history with notable events, statistics, and preparedness. Average 30 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Tennessee — Complete History Tennessee tornado history with notable events, statistics, and preparedness. Average 30 tornadoes per year. tornado in tennessee history"
-  },
-  {
-    "title": "Tornadoes in Texas — Complete History",
-    "path": "/tornado-in-texas-history/",
-    "description": "Texas tornado history with notable events, statistics, and preparedness. Average 155 tornadoes per year.",
-    "category": "US history",
-    "keywords": "Tornadoes in Texas — Complete History Texas tornado history with notable events, statistics, and preparedness. Average 155 tornadoes per year. tornado in texas history"
-  },
-  {
     "title": "Tornadoes in Toronto — History and Risk",
     "path": "/tornado-in-toronto/",
     "description": "Toronto, Ontario tornado history: notable events, local risk factors, and how to prepare. The GTA sees a tornado threat a few days each summer, with confirmed touchdowns in the outer suburbs roughly every few years.",
     "category": "Ontario municipality",
     "keywords": "Tornadoes in Toronto — History and Risk Toronto, Ontario tornado history: notable events, local risk factors, and how to prepare. The GTA sees a tornado threat a few days each summer, with confirmed touchdowns in the outer suburbs roughly every few years. tornado in toronto"
-  },
-  {
-    "title": "Tornadoes in Utah — Complete History",
-    "path": "/tornado-in-utah-history/",
-    "description": "Utah tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Utah — Complete History Utah tornado history with notable events, statistics, and preparedness. tornado in utah history"
-  },
-  {
-    "title": "Tornadoes in Vermont — Complete History",
-    "path": "/tornado-in-vermont-history/",
-    "description": "Vermont tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Vermont — Complete History Vermont tornado history with notable events, statistics, and preparedness. tornado in vermont history"
-  },
-  {
-    "title": "Tornadoes in Virginia — Complete History",
-    "path": "/tornado-in-virginia-history/",
-    "description": "Virginia tornado history with notable events, statistics, and preparedness. Average 19 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Virginia — Complete History Virginia tornado history with notable events, statistics, and preparedness. Average 19 tornadoes per year. tornado in virginia history"
-  },
-  {
-    "title": "Tornadoes in Washington — Complete History",
-    "path": "/tornado-in-washington-history/",
-    "description": "Washington tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Washington — Complete History Washington tornado history with notable events, statistics, and preparedness. tornado in washington history"
-  },
-  {
-    "title": "Tornadoes in West Virginia — Complete History",
-    "path": "/tornado-in-west-virginia-history/",
-    "description": "West Virginia tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in West Virginia — Complete History West Virginia tornado history with notable events, statistics, and preparedness. tornado in west virginia history"
   },
   {
     "title": "Tornadoes in Wichita — History and Risk",
@@ -6508,20 +5417,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Winnipeg, Manitoba tornado history: notable events, local risk factors, and how to prepare. Winnipeg sits in Canada's Prairie tornado corridor — the only Canadian F5 struck 40 km west of the city.",
     "category": "Manitoba municipality",
     "keywords": "Tornadoes in Winnipeg — History and Risk Winnipeg, Manitoba tornado history: notable events, local risk factors, and how to prepare. Winnipeg sits in Canada's Prairie tornado corridor — the only Canadian F5 struck 40 km west of the city. tornado in winnipeg"
-  },
-  {
-    "title": "Tornadoes in Wisconsin — Complete History",
-    "path": "/tornado-in-wisconsin-history/",
-    "description": "Wisconsin tornado history with notable events, statistics, and preparedness. Average 25 tornadoes per year.",
-    "category": "State history",
-    "keywords": "Tornadoes in Wisconsin — Complete History Wisconsin tornado history with notable events, statistics, and preparedness. Average 25 tornadoes per year. tornado in wisconsin history"
-  },
-  {
-    "title": "Tornadoes in Wyoming — Complete History",
-    "path": "/tornado-in-wyoming-history/",
-    "description": "Wyoming tornado history with notable events, statistics, and preparedness.",
-    "category": "State history",
-    "keywords": "Tornadoes in Wyoming — Complete History Wyoming tornado history with notable events, statistics, and preparedness. tornado in wyoming history"
   },
   {
     "title": "Tornado in Your Town - Local Preparation and Response Guide",
@@ -6629,13 +5524,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Every Major US Tornado Outbreak Since 2000 A chronological list of every US tornado outbreak since 2000 that produced 20+ tornadoes or 20+ fatalities. Dates, counts, and impacts. tornado outbreak list modern"
   },
   {
-    "title": "Historic Tornado Outbreak Timeline — 1925 to Present",
-    "path": "/tornado-outbreak-timeline/",
-    "description": "An interactive vertical timeline of every major US tornado outbreak from the 1925 Tri-State Tornado to the 2011 Super Outbreak. Filter by decade and fatality count, click any outbreak for details.",
-    "category": "📅 Interactive history",
-    "keywords": "Historic Tornado Outbreak Timeline — 1925 to Present An interactive vertical timeline of every major US tornado outbreak from the 1925 Tri-State Tornado to the 2011 Super Outbreak. Filter by decade and fatality count, click any outbreak for details. tornado outbreak timeline"
-  },
-  {
     "title": "What Is a Tornado Outbreak? Definition, Types, and Examples",
     "path": "/tornado-outbreak/",
     "description": "A tornado outbreak is 6+ tornadoes from a single weather system in 24 hours. Learn the definition, types (outbreak vs sequence), and history of the largest US outbreaks.",
@@ -6648,13 +5536,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Tornado safety outdoors: never shelter under trees, overpasses, or in vehicles. Find a ditch, lie flat, cover your head. Escape distance and last-resort actions.",
     "category": "Guide",
     "keywords": "Tornado Safety Outdoors - What to Do If Caught Outside Tornado safety outdoors: never shelter under trees, overpasses, or in vehicles. Find a ditch, lie flat, cover your head. Escape distance and last-resort actions. tornado outdoors"
-  },
-  {
-    "title": "Tornado Photography Composition — Advanced Techniques",
-    "path": "/tornado-photography-composition/",
-    "description": "Beyond rule of thirds. Advanced composition techniques for tornado and storm photography — from leading lines to negative space to layered depth.",
-    "category": "Photography craft",
-    "keywords": "Tornado Photography Composition — Advanced Techniques Beyond rule of thirds. Advanced composition techniques for tornado and storm photography — from leading lines to negative space to layered depth. tornado photography composition"
   },
   {
     "title": "Tornado Photography Guide — Settings, Composition, Safety",
@@ -6711,13 +5592,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Free interactive tornado quiz for kids. Twelve friendly multiple-choice questions about tornadoes — what they are, how they form, safety rules, and cool facts. Perfect for grades 2-6, classroom use, or curious kids at home. Big buttons, colorful design, instant feedback, and a printable certificate at the end.",
     "category": "Guide",
     "keywords": "Tornado Quiz for Kids — Free Fun Weather Quiz (Grades 2-6) Free interactive tornado quiz for kids. Twelve friendly multiple-choice questions about tornadoes — what they are, how they form, safety rules, and cool facts. Perfect for grades 2-6, classroom use, or curious kids at home. Big buttons, colorful design, instant feedback, and a printable certificate at the end. tornado quiz for kids"
-  },
-  {
-    "title": "Tornado Records Explained: Width, Path Length, Wind, Deaths, and Damage",
-    "path": "/tornado-records-explained/",
-    "description": "How tornado records are defined, why some are uncertain, and what width, path length, EF rating, death toll, and cost really mean.",
-    "category": "Tornado Records",
-    "keywords": "Tornado Records Explained: Width, Path Length, Wind, Deaths, and Damage How tornado records are defined, why some are uncertain, and what width, path length, EF rating, death toll, and cost really mean. tornado records explained"
   },
   {
     "title": "Tornado Records — Widest, Longest, Fastest, Deadliest",
@@ -7336,13 +6210,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tri-State Tornado of 1925 — Deadliest US Tornado in History The Tri-State tornado of March 18, 1925 killed 695 people across Missouri, Illinois, and Indiana over a 219-mile path — the deadliest single tornado in US history. tri state 1925"
   },
   {
-    "title": "Tri-State Tornado Legacy Guide: Why the 1925 Tornado Still Matters",
-    "path": "/tri-state-tornado-legacy-guide/",
-    "description": "Why the 1925 Tri-State Tornado remains central to tornado history, including path length, speed, deaths, warning limitations, and modern lessons.",
-    "category": "Tornado History",
-    "keywords": "Tri-State Tornado Legacy Guide: Why the 1925 Tornado Still Matters Why the 1925 Tri-State Tornado remains central to tornado history, including path length, speed, deaths, warning limitations, and modern lessons. tri state tornado legacy guide"
-  },
-  {
     "title": "Tropical Storm Watch vs Warning: What Each Alert Means",
     "path": "/tropical-storm-watch-vs-warning/",
     "description": "The difference between a tropical storm watch and warning, what actions to take, and how these alerts relate to hurricane watches and warnings.",
@@ -7357,13 +6224,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tupelo, Mississippi Tornado of 1936 — F5, 216 Killed The Tupelo, Mississippi tornado of April 5, 1936 was an F5 that killed 216 people — the 4th deadliest US tornado ever. Struck at night, destroyed 48 city blocks. A young Elvis Presley survived it at 15 months old. tupelo 1936"
   },
   {
-    "title": "Turku Archipelago Wind, Ice, and Sea Weather Guide",
-    "path": "/turku-archipelago-wind-ice-guide/",
-    "description": "A Turku archipelago guide for wind, waves, sea ice, ferry travel, visibility, thunderstorms, winter roads, and Baltic Sea weather decisions.",
-    "category": "Finland Local Weather",
-    "keywords": "Turku Archipelago Wind, Ice, and Sea Weather Guide A Turku archipelago guide for wind, waves, sea ice, ferry travel, visibility, thunderstorms, winter roads, and Baltic Sea weather decisions. turku archipelago wind ice guide"
-  },
-  {
     "title": "Tuscaloosa–Birmingham Tornado of 2011 — EF4, 80-Mile Path",
     "path": "/tuscaloosa-2011/",
     "description": "The Tuscaloosa–Birmingham tornado of April 27, 2011 was an EF4 with 190 mph winds that killed 64 people across an 80-mile path during the historic Super Outbreak.",
@@ -7376,13 +6236,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Types of tornadoes: rope, cone, stovepipe, wedge, multi-vortex, satellite, landspout, waterspout. Each type explained with characteristics and typical intensity.",
     "category": "Guide",
     "keywords": "Types of Tornadoes - Rope, Cone, Wedge, Multi-Vortex, and More Types of tornadoes: rope, cone, stovepipe, wedge, multi-vortex, satellite, landspout, waterspout. Each type explained with characteristics and typical intensity. types of tornadoes"
-  },
-  {
-    "title": "Typhoon Records Explained: Western Pacific Super Typhoons, Pressure, Wind, and Rainfall",
-    "path": "/typhoon-records-explained/",
-    "description": "How typhoon records are tracked, why the western Pacific can produce intense storms, and what super typhoon means.",
-    "category": "Tropical Records",
-    "keywords": "Typhoon Records Explained: Western Pacific Super Typhoons, Pressure, Wind, and Rainfall How typhoon records are tracked, why the western Pacific can produce intense storms, and what super typhoon means. typhoon records explained"
   },
   {
     "title": "Udall Tornado (May 25, 1955) — F5, 80 Dead, Deadliest in Kansas History",
@@ -7404,13 +6257,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "A beginner guide to upper-air weather maps, including jet streams, troughs, ridges, vorticity, and why weather starts above the surface.",
     "category": "Weather Maps",
     "keywords": "Upper-Air Weather Map Guide: Jet Streams, Troughs, Ridges, and Storm Energy A beginner guide to upper-air weather maps, including jet streams, troughs, ridges, vorticity, and why weather starts above the surface. upper air weather map guide"
-  },
-  {
-    "title": "Uppsala Thunderstorm, Wind, and Heavy Rain Guide",
-    "path": "/uppsala-thunderstorm-wind-guide/",
-    "description": "An Uppsala and eastern Sweden weather guide for thunderstorms, heavy rain, wind gusts, lightning, trees, commuting, and SMHI warning decisions.",
-    "category": "Sweden Local Weather",
-    "keywords": "Uppsala Thunderstorm, Wind, and Heavy Rain Guide An Uppsala and eastern Sweden weather guide for thunderstorms, heavy rain, wind gusts, lightning, trees, commuting, and SMHI warning decisions. uppsala thunderstorm wind guide"
   },
   {
     "title": "Upslope Snow Explained: Why Wind Against Terrain Makes Snow Heavier",
@@ -7763,13 +6609,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Weather in Famous Paintings — What Artists Got Right (and Wrong) Weather in famous paintings is often meteorologically accurate — Turner, Constable, Monet all painted the skies with an artist's eye and a scientist's attention. Here are ten famous paintings analyzed for meteorological realism. weather in famous paintings"
   },
   {
-    "title": "Weather in Poetry — Poems That Understand Storms",
-    "path": "/weather-in-poetry/",
-    "description": "A curated collection of the greatest weather-themed poetry. From Emily Dickinson to Ted Kooser to modern voices, poems that capture what storms feel like.",
-    "category": "Literary anthology",
-    "keywords": "Weather in Poetry — Poems That Understand Storms A curated collection of the greatest weather-themed poetry. From Emily Dickinson to Ted Kooser to modern voices, poems that capture what storms feel like. weather in poetry"
-  },
-  {
     "title": "Weather Instrument Guides: Rain Gauges, Anemometers, Home Stations, and Local Climate",
     "path": "/weather-instrument-guides/",
     "description": "A hub for home weather measurement and local climate context, including rain gauges, wind sensors, weather stations, normals, records, and app radar delays.",
@@ -7915,13 +6754,6 @@ window.TORNADO_CONTENT_INDEX = [
     "description": "Compare NOAA weather radio, Wireless Emergency Alerts, weather apps, sirens, and local media for tornadoes, floods, hurricanes, and severe storms.",
     "category": "Weather Alerts",
     "keywords": "Weather Radio vs Phone Alerts: Why Redundant Warning Systems Matter Compare NOAA weather radio, Wireless Emergency Alerts, weather apps, sirens, and local media for tornadoes, floods, hurricanes, and severe storms. weather radio vs phone alerts"
-  },
-  {
-    "title": "Weather Records Explained: How Extreme Weather Records Are Measured and Verified",
-    "path": "/weather-records-explained/",
-    "description": "How weather records are measured, checked, and compared, including temperature, rainfall, snow, wind, hail, and pressure records.",
-    "category": "Weather Records",
-    "keywords": "Weather Records Explained: How Extreme Weather Records Are Measured and Verified How weather records are measured, checked, and compared, including temperature, rainfall, snow, wind, hail, and pressure records. weather records explained"
   },
   {
     "title": "Weather Safety for Coaches: Lightning, Heat, Air Quality, and Field Conditions",
@@ -8603,1413 +7435,6 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "A History of Tornadoes in Toronto Ontario tornado history geography notable tornadoes"
   },
   {
-    "title": "Tornadoes in New York",
-    "path": "/tornadoes-in-new-york/",
-    "description": "A researched guide to the tornado history of New York, New York, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "New York New York tornado history tornadoes city rank 1"
-  },
-  {
-    "title": "A History of Tornadoes in New York",
-    "path": "/history-of-tornadoes-in-new-york/",
-    "description": "How New York, New York's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "New York New York tornado history tornadoes city rank 1"
-  },
-  {
-    "title": "Tornadoes in Los Angeles",
-    "path": "/tornadoes-in-los-angeles/",
-    "description": "A researched guide to the tornado history of Los Angeles, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Los Angeles California tornado history tornadoes city rank 2"
-  },
-  {
-    "title": "A History of Tornadoes in Los Angeles",
-    "path": "/history-of-tornadoes-in-los-angeles/",
-    "description": "How Los Angeles, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Los Angeles California tornado history tornadoes city rank 2"
-  },
-  {
-    "title": "Tornadoes in Chicago",
-    "path": "/tornadoes-in-chicago/",
-    "description": "A researched guide to the tornado history of Chicago, Illinois, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chicago Illinois tornado history tornadoes city rank 3"
-  },
-  {
-    "title": "A History of Tornadoes in Chicago",
-    "path": "/history-of-tornadoes-in-chicago/",
-    "description": "How Chicago, Illinois's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chicago Illinois tornado history tornadoes city rank 3"
-  },
-  {
-    "title": "Tornadoes in Houston",
-    "path": "/tornadoes-in-houston/",
-    "description": "A researched guide to the tornado history of Houston, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Houston Texas tornado history tornadoes city rank 4"
-  },
-  {
-    "title": "A History of Tornadoes in Houston",
-    "path": "/history-of-tornadoes-in-houston/",
-    "description": "How Houston, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Houston Texas tornado history tornadoes city rank 4"
-  },
-  {
-    "title": "Tornadoes in Phoenix",
-    "path": "/tornadoes-in-phoenix/",
-    "description": "A researched guide to the tornado history of Phoenix, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Phoenix Arizona tornado history tornadoes city rank 5"
-  },
-  {
-    "title": "A History of Tornadoes in Phoenix",
-    "path": "/history-of-tornadoes-in-phoenix/",
-    "description": "How Phoenix, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Phoenix Arizona tornado history tornadoes city rank 5"
-  },
-  {
-    "title": "Tornadoes in Philadelphia",
-    "path": "/tornadoes-in-philadelphia/",
-    "description": "A researched guide to the tornado history of Philadelphia, Pennsylvania, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Philadelphia Pennsylvania tornado history tornadoes city rank 6"
-  },
-  {
-    "title": "A History of Tornadoes in Philadelphia",
-    "path": "/history-of-tornadoes-in-philadelphia/",
-    "description": "How Philadelphia, Pennsylvania's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Philadelphia Pennsylvania tornado history tornadoes city rank 6"
-  },
-  {
-    "title": "Tornadoes in San Antonio",
-    "path": "/tornadoes-in-san-antonio/",
-    "description": "A researched guide to the tornado history of San Antonio, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Antonio Texas tornado history tornadoes city rank 7"
-  },
-  {
-    "title": "A History of Tornadoes in San Antonio",
-    "path": "/history-of-tornadoes-in-san-antonio/",
-    "description": "How San Antonio, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Antonio Texas tornado history tornadoes city rank 7"
-  },
-  {
-    "title": "Tornadoes in San Diego",
-    "path": "/tornadoes-in-san-diego/",
-    "description": "A researched guide to the tornado history of San Diego, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Diego California tornado history tornadoes city rank 8"
-  },
-  {
-    "title": "A History of Tornadoes in San Diego",
-    "path": "/history-of-tornadoes-in-san-diego/",
-    "description": "How San Diego, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Diego California tornado history tornadoes city rank 8"
-  },
-  {
-    "title": "Tornadoes in Dallas",
-    "path": "/tornadoes-in-dallas/",
-    "description": "A researched guide to the tornado history of Dallas, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Dallas Texas tornado history tornadoes city rank 9"
-  },
-  {
-    "title": "A History of Tornadoes in Dallas",
-    "path": "/history-of-tornadoes-in-dallas/",
-    "description": "How Dallas, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Dallas Texas tornado history tornadoes city rank 9"
-  },
-  {
-    "title": "Tornadoes in Fort Worth",
-    "path": "/tornadoes-in-fort-worth/",
-    "description": "A researched guide to the tornado history of Fort Worth, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Fort Worth Texas tornado history tornadoes city rank 10"
-  },
-  {
-    "title": "A History of Tornadoes in Fort Worth",
-    "path": "/history-of-tornadoes-in-fort-worth/",
-    "description": "How Fort Worth, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Fort Worth Texas tornado history tornadoes city rank 10"
-  },
-  {
-    "title": "Tornadoes in Jacksonville",
-    "path": "/tornadoes-in-jacksonville/",
-    "description": "A researched guide to the tornado history of Jacksonville, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Jacksonville Florida tornado history tornadoes city rank 11"
-  },
-  {
-    "title": "A History of Tornadoes in Jacksonville",
-    "path": "/history-of-tornadoes-in-jacksonville/",
-    "description": "How Jacksonville, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Jacksonville Florida tornado history tornadoes city rank 11"
-  },
-  {
-    "title": "Tornadoes in Austin",
-    "path": "/tornadoes-in-austin/",
-    "description": "A researched guide to the tornado history of Austin, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Austin Texas tornado history tornadoes city rank 12"
-  },
-  {
-    "title": "A History of Tornadoes in Austin",
-    "path": "/history-of-tornadoes-in-austin/",
-    "description": "How Austin, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Austin Texas tornado history tornadoes city rank 12"
-  },
-  {
-    "title": "Tornadoes in San Jose",
-    "path": "/tornadoes-in-san-jose/",
-    "description": "A researched guide to the tornado history of San Jose, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Jose California tornado history tornadoes city rank 13"
-  },
-  {
-    "title": "A History of Tornadoes in San Jose",
-    "path": "/history-of-tornadoes-in-san-jose/",
-    "description": "How San Jose, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Jose California tornado history tornadoes city rank 13"
-  },
-  {
-    "title": "Tornadoes in Charlotte",
-    "path": "/tornadoes-in-charlotte/",
-    "description": "A researched guide to the tornado history of Charlotte, North Carolina, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Charlotte North Carolina tornado history tornadoes city rank 14"
-  },
-  {
-    "title": "A History of Tornadoes in Charlotte",
-    "path": "/history-of-tornadoes-in-charlotte/",
-    "description": "How Charlotte, North Carolina's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Charlotte North Carolina tornado history tornadoes city rank 14"
-  },
-  {
-    "title": "Tornadoes in Columbus",
-    "path": "/tornadoes-in-columbus/",
-    "description": "A researched guide to the tornado history of Columbus, Ohio, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Columbus Ohio tornado history tornadoes city rank 15"
-  },
-  {
-    "title": "A History of Tornadoes in Columbus",
-    "path": "/history-of-tornadoes-in-columbus/",
-    "description": "How Columbus, Ohio's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Columbus Ohio tornado history tornadoes city rank 15"
-  },
-  {
-    "title": "Tornadoes in Indianapolis",
-    "path": "/tornadoes-in-indianapolis/",
-    "description": "A researched guide to the tornado history of Indianapolis, Indiana, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Indianapolis Indiana tornado history tornadoes city rank 16"
-  },
-  {
-    "title": "A History of Tornadoes in Indianapolis",
-    "path": "/history-of-tornadoes-in-indianapolis/",
-    "description": "How Indianapolis, Indiana's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Indianapolis Indiana tornado history tornadoes city rank 16"
-  },
-  {
-    "title": "Tornadoes in San Francisco",
-    "path": "/tornadoes-in-san-francisco/",
-    "description": "A researched guide to the tornado history of San Francisco, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Francisco California tornado history tornadoes city rank 17"
-  },
-  {
-    "title": "A History of Tornadoes in San Francisco",
-    "path": "/history-of-tornadoes-in-san-francisco/",
-    "description": "How San Francisco, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "San Francisco California tornado history tornadoes city rank 17"
-  },
-  {
-    "title": "Tornadoes in Seattle",
-    "path": "/tornadoes-in-seattle/",
-    "description": "A researched guide to the tornado history of Seattle, Washington, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Seattle Washington tornado history tornadoes city rank 18"
-  },
-  {
-    "title": "A History of Tornadoes in Seattle",
-    "path": "/history-of-tornadoes-in-seattle/",
-    "description": "How Seattle, Washington's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Seattle Washington tornado history tornadoes city rank 18"
-  },
-  {
-    "title": "Tornadoes in Denver",
-    "path": "/tornadoes-in-denver/",
-    "description": "A researched guide to the tornado history of Denver, Colorado, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Denver Colorado tornado history tornadoes city rank 19"
-  },
-  {
-    "title": "A History of Tornadoes in Denver",
-    "path": "/history-of-tornadoes-in-denver/",
-    "description": "How Denver, Colorado's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Denver Colorado tornado history tornadoes city rank 19"
-  },
-  {
-    "title": "Tornadoes in Nashville",
-    "path": "/tornadoes-in-nashville/",
-    "description": "A researched guide to the tornado history of Nashville, Tennessee, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Nashville Tennessee tornado history tornadoes city rank 20"
-  },
-  {
-    "title": "A History of Tornadoes in Nashville",
-    "path": "/history-of-tornadoes-in-nashville/",
-    "description": "How Nashville, Tennessee's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Nashville Tennessee tornado history tornadoes city rank 20"
-  },
-  {
-    "title": "Tornadoes in Oklahoma City",
-    "path": "/tornadoes-in-oklahoma-city/",
-    "description": "A researched guide to the tornado history of Oklahoma City, Oklahoma, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Oklahoma City Oklahoma tornado history tornadoes city rank 21"
-  },
-  {
-    "title": "A History of Tornadoes in Oklahoma City",
-    "path": "/history-of-tornadoes-in-oklahoma-city/",
-    "description": "How Oklahoma City, Oklahoma's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Oklahoma City Oklahoma tornado history tornadoes city rank 21"
-  },
-  {
-    "title": "Tornadoes in Washington",
-    "path": "/tornadoes-in-washington/",
-    "description": "A researched guide to the tornado history of Washington, District of Columbia, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Washington District of Columbia tornado history tornadoes city rank 22"
-  },
-  {
-    "title": "A History of Tornadoes in Washington",
-    "path": "/history-of-tornadoes-in-washington/",
-    "description": "How Washington, District of Columbia's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Washington District of Columbia tornado history tornadoes city rank 22"
-  },
-  {
-    "title": "Tornadoes in El Paso",
-    "path": "/tornadoes-in-el-paso/",
-    "description": "A researched guide to the tornado history of El Paso, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "El Paso Texas tornado history tornadoes city rank 23"
-  },
-  {
-    "title": "A History of Tornadoes in El Paso",
-    "path": "/history-of-tornadoes-in-el-paso/",
-    "description": "How El Paso, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "El Paso Texas tornado history tornadoes city rank 23"
-  },
-  {
-    "title": "Tornadoes in Las Vegas",
-    "path": "/tornadoes-in-las-vegas/",
-    "description": "A researched guide to the tornado history of Las Vegas, Nevada, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Las Vegas Nevada tornado history tornadoes city rank 24"
-  },
-  {
-    "title": "A History of Tornadoes in Las Vegas",
-    "path": "/history-of-tornadoes-in-las-vegas/",
-    "description": "How Las Vegas, Nevada's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Las Vegas Nevada tornado history tornadoes city rank 24"
-  },
-  {
-    "title": "Tornadoes in Boston",
-    "path": "/tornadoes-in-boston/",
-    "description": "A researched guide to the tornado history of Boston, Massachusetts, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Boston Massachusetts tornado history tornadoes city rank 25"
-  },
-  {
-    "title": "A History of Tornadoes in Boston",
-    "path": "/history-of-tornadoes-in-boston/",
-    "description": "How Boston, Massachusetts's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Boston Massachusetts tornado history tornadoes city rank 25"
-  },
-  {
-    "title": "Tornadoes in Detroit",
-    "path": "/tornadoes-in-detroit/",
-    "description": "A researched guide to the tornado history of Detroit, Michigan, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Detroit Michigan tornado history tornadoes city rank 26"
-  },
-  {
-    "title": "A History of Tornadoes in Detroit",
-    "path": "/history-of-tornadoes-in-detroit/",
-    "description": "How Detroit, Michigan's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Detroit Michigan tornado history tornadoes city rank 26"
-  },
-  {
-    "title": "Tornadoes in Louisville",
-    "path": "/tornadoes-in-louisville/",
-    "description": "A researched guide to the tornado history of Louisville, Kentucky, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Louisville Kentucky tornado history tornadoes city rank 27"
-  },
-  {
-    "title": "A History of Tornadoes in Louisville",
-    "path": "/history-of-tornadoes-in-louisville/",
-    "description": "How Louisville, Kentucky's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Louisville Kentucky tornado history tornadoes city rank 27"
-  },
-  {
-    "title": "Tornadoes in Portland",
-    "path": "/tornadoes-in-portland/",
-    "description": "A researched guide to the tornado history of Portland, Oregon, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Portland Oregon tornado history tornadoes city rank 28"
-  },
-  {
-    "title": "A History of Tornadoes in Portland",
-    "path": "/history-of-tornadoes-in-portland/",
-    "description": "How Portland, Oregon's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Portland Oregon tornado history tornadoes city rank 28"
-  },
-  {
-    "title": "Tornadoes in Memphis",
-    "path": "/tornadoes-in-memphis/",
-    "description": "A researched guide to the tornado history of Memphis, Tennessee, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Memphis Tennessee tornado history tornadoes city rank 29"
-  },
-  {
-    "title": "A History of Tornadoes in Memphis",
-    "path": "/history-of-tornadoes-in-memphis/",
-    "description": "How Memphis, Tennessee's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Memphis Tennessee tornado history tornadoes city rank 29"
-  },
-  {
-    "title": "Tornadoes in Baltimore",
-    "path": "/tornadoes-in-baltimore/",
-    "description": "A researched guide to the tornado history of Baltimore, Maryland, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Baltimore Maryland tornado history tornadoes city rank 30"
-  },
-  {
-    "title": "A History of Tornadoes in Baltimore",
-    "path": "/history-of-tornadoes-in-baltimore/",
-    "description": "How Baltimore, Maryland's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Baltimore Maryland tornado history tornadoes city rank 30"
-  },
-  {
-    "title": "Tornadoes in Milwaukee",
-    "path": "/tornadoes-in-milwaukee/",
-    "description": "A researched guide to the tornado history of Milwaukee, Wisconsin, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Milwaukee Wisconsin tornado history tornadoes city rank 31"
-  },
-  {
-    "title": "A History of Tornadoes in Milwaukee",
-    "path": "/history-of-tornadoes-in-milwaukee/",
-    "description": "How Milwaukee, Wisconsin's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Milwaukee Wisconsin tornado history tornadoes city rank 31"
-  },
-  {
-    "title": "Tornadoes in Albuquerque",
-    "path": "/tornadoes-in-albuquerque/",
-    "description": "A researched guide to the tornado history of Albuquerque, New Mexico, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Albuquerque New Mexico tornado history tornadoes city rank 32"
-  },
-  {
-    "title": "A History of Tornadoes in Albuquerque",
-    "path": "/history-of-tornadoes-in-albuquerque/",
-    "description": "How Albuquerque, New Mexico's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Albuquerque New Mexico tornado history tornadoes city rank 32"
-  },
-  {
-    "title": "Tornadoes in Fresno",
-    "path": "/tornadoes-in-fresno/",
-    "description": "A researched guide to the tornado history of Fresno, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Fresno California tornado history tornadoes city rank 33"
-  },
-  {
-    "title": "A History of Tornadoes in Fresno",
-    "path": "/history-of-tornadoes-in-fresno/",
-    "description": "How Fresno, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Fresno California tornado history tornadoes city rank 33"
-  },
-  {
-    "title": "Tornadoes in Tucson",
-    "path": "/tornadoes-in-tucson/",
-    "description": "A researched guide to the tornado history of Tucson, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Tucson Arizona tornado history tornadoes city rank 34"
-  },
-  {
-    "title": "A History of Tornadoes in Tucson",
-    "path": "/history-of-tornadoes-in-tucson/",
-    "description": "How Tucson, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Tucson Arizona tornado history tornadoes city rank 34"
-  },
-  {
-    "title": "Tornadoes in Sacramento",
-    "path": "/tornadoes-in-sacramento/",
-    "description": "A researched guide to the tornado history of Sacramento, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Sacramento California tornado history tornadoes city rank 35"
-  },
-  {
-    "title": "A History of Tornadoes in Sacramento",
-    "path": "/history-of-tornadoes-in-sacramento/",
-    "description": "How Sacramento, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Sacramento California tornado history tornadoes city rank 35"
-  },
-  {
-    "title": "Tornadoes in Atlanta",
-    "path": "/tornadoes-in-atlanta/",
-    "description": "A researched guide to the tornado history of Atlanta, Georgia, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Atlanta Georgia tornado history tornadoes city rank 36"
-  },
-  {
-    "title": "A History of Tornadoes in Atlanta",
-    "path": "/history-of-tornadoes-in-atlanta/",
-    "description": "How Atlanta, Georgia's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Atlanta Georgia tornado history tornadoes city rank 36"
-  },
-  {
-    "title": "Tornadoes in Kansas City",
-    "path": "/tornadoes-in-kansas-city/",
-    "description": "A researched guide to the tornado history of Kansas City, Missouri, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Kansas City Missouri tornado history tornadoes city rank 37"
-  },
-  {
-    "title": "A History of Tornadoes in Kansas City",
-    "path": "/history-of-tornadoes-in-kansas-city/",
-    "description": "How Kansas City, Missouri's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Kansas City Missouri tornado history tornadoes city rank 37"
-  },
-  {
-    "title": "Tornadoes in Mesa",
-    "path": "/tornadoes-in-mesa/",
-    "description": "A researched guide to the tornado history of Mesa, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Mesa Arizona tornado history tornadoes city rank 38"
-  },
-  {
-    "title": "A History of Tornadoes in Mesa",
-    "path": "/history-of-tornadoes-in-mesa/",
-    "description": "How Mesa, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Mesa Arizona tornado history tornadoes city rank 38"
-  },
-  {
-    "title": "Tornadoes in Raleigh",
-    "path": "/tornadoes-in-raleigh/",
-    "description": "A researched guide to the tornado history of Raleigh, North Carolina, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Raleigh North Carolina tornado history tornadoes city rank 39"
-  },
-  {
-    "title": "A History of Tornadoes in Raleigh",
-    "path": "/history-of-tornadoes-in-raleigh/",
-    "description": "How Raleigh, North Carolina's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Raleigh North Carolina tornado history tornadoes city rank 39"
-  },
-  {
-    "title": "Tornadoes in Colorado Springs",
-    "path": "/tornadoes-in-colorado-springs/",
-    "description": "A researched guide to the tornado history of Colorado Springs, Colorado, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Colorado Springs Colorado tornado history tornadoes city rank 40"
-  },
-  {
-    "title": "A History of Tornadoes in Colorado Springs",
-    "path": "/history-of-tornadoes-in-colorado-springs/",
-    "description": "How Colorado Springs, Colorado's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Colorado Springs Colorado tornado history tornadoes city rank 40"
-  },
-  {
-    "title": "Tornadoes in Miami",
-    "path": "/tornadoes-in-miami/",
-    "description": "A researched guide to the tornado history of Miami, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Miami Florida tornado history tornadoes city rank 41"
-  },
-  {
-    "title": "A History of Tornadoes in Miami",
-    "path": "/history-of-tornadoes-in-miami/",
-    "description": "How Miami, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Miami Florida tornado history tornadoes city rank 41"
-  },
-  {
-    "title": "Tornadoes in Omaha",
-    "path": "/tornadoes-in-omaha/",
-    "description": "A researched guide to the tornado history of Omaha, Nebraska, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Omaha Nebraska tornado history tornadoes city rank 42"
-  },
-  {
-    "title": "A History of Tornadoes in Omaha",
-    "path": "/history-of-tornadoes-in-omaha/",
-    "description": "How Omaha, Nebraska's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Omaha Nebraska tornado history tornadoes city rank 42"
-  },
-  {
-    "title": "Tornadoes in Virginia Beach",
-    "path": "/tornadoes-in-virginia-beach/",
-    "description": "A researched guide to the tornado history of Virginia Beach, Virginia, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Virginia Beach Virginia tornado history tornadoes city rank 43"
-  },
-  {
-    "title": "A History of Tornadoes in Virginia Beach",
-    "path": "/history-of-tornadoes-in-virginia-beach/",
-    "description": "How Virginia Beach, Virginia's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Virginia Beach Virginia tornado history tornadoes city rank 43"
-  },
-  {
-    "title": "Tornadoes in Long Beach",
-    "path": "/tornadoes-in-long-beach/",
-    "description": "A researched guide to the tornado history of Long Beach, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Long Beach California tornado history tornadoes city rank 44"
-  },
-  {
-    "title": "A History of Tornadoes in Long Beach",
-    "path": "/history-of-tornadoes-in-long-beach/",
-    "description": "How Long Beach, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Long Beach California tornado history tornadoes city rank 44"
-  },
-  {
-    "title": "Tornadoes in Oakland",
-    "path": "/tornadoes-in-oakland/",
-    "description": "A researched guide to the tornado history of Oakland, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Oakland California tornado history tornadoes city rank 45"
-  },
-  {
-    "title": "A History of Tornadoes in Oakland",
-    "path": "/history-of-tornadoes-in-oakland/",
-    "description": "How Oakland, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Oakland California tornado history tornadoes city rank 45"
-  },
-  {
-    "title": "Tornadoes in Minneapolis",
-    "path": "/tornadoes-in-minneapolis/",
-    "description": "A researched guide to the tornado history of Minneapolis, Minnesota, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Minneapolis Minnesota tornado history tornadoes city rank 46"
-  },
-  {
-    "title": "A History of Tornadoes in Minneapolis",
-    "path": "/history-of-tornadoes-in-minneapolis/",
-    "description": "How Minneapolis, Minnesota's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Minneapolis Minnesota tornado history tornadoes city rank 46"
-  },
-  {
-    "title": "Tornadoes in Bakersfield",
-    "path": "/tornadoes-in-bakersfield/",
-    "description": "A researched guide to the tornado history of Bakersfield, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Bakersfield California tornado history tornadoes city rank 47"
-  },
-  {
-    "title": "A History of Tornadoes in Bakersfield",
-    "path": "/history-of-tornadoes-in-bakersfield/",
-    "description": "How Bakersfield, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Bakersfield California tornado history tornadoes city rank 47"
-  },
-  {
-    "title": "Tornadoes in Tulsa",
-    "path": "/tornadoes-in-tulsa/",
-    "description": "A researched guide to the tornado history of Tulsa, Oklahoma, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Tulsa Oklahoma tornado history tornadoes city rank 48"
-  },
-  {
-    "title": "A History of Tornadoes in Tulsa",
-    "path": "/history-of-tornadoes-in-tulsa/",
-    "description": "How Tulsa, Oklahoma's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Tulsa Oklahoma tornado history tornadoes city rank 48"
-  },
-  {
-    "title": "Tornadoes in Tampa",
-    "path": "/tornadoes-in-tampa/",
-    "description": "A researched guide to the tornado history of Tampa, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Tampa Florida tornado history tornadoes city rank 49"
-  },
-  {
-    "title": "A History of Tornadoes in Tampa",
-    "path": "/history-of-tornadoes-in-tampa/",
-    "description": "How Tampa, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Tampa Florida tornado history tornadoes city rank 49"
-  },
-  {
-    "title": "Tornadoes in Aurora",
-    "path": "/tornadoes-in-aurora/",
-    "description": "A researched guide to the tornado history of Aurora, Colorado, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Aurora Colorado tornado history tornadoes city rank 50"
-  },
-  {
-    "title": "A History of Tornadoes in Aurora",
-    "path": "/history-of-tornadoes-in-aurora/",
-    "description": "How Aurora, Colorado's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Aurora Colorado tornado history tornadoes city rank 50"
-  },
-  {
-    "title": "Tornadoes in Arlington",
-    "path": "/tornadoes-in-arlington/",
-    "description": "A researched guide to the tornado history of Arlington, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Arlington Texas tornado history tornadoes city rank 51"
-  },
-  {
-    "title": "A History of Tornadoes in Arlington",
-    "path": "/history-of-tornadoes-in-arlington/",
-    "description": "How Arlington, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Arlington Texas tornado history tornadoes city rank 51"
-  },
-  {
-    "title": "Tornadoes in Wichita",
-    "path": "/tornadoes-in-wichita/",
-    "description": "A researched guide to the tornado history of Wichita, Kansas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Wichita Kansas tornado history tornadoes city rank 52"
-  },
-  {
-    "title": "A History of Tornadoes in Wichita",
-    "path": "/history-of-tornadoes-in-wichita/",
-    "description": "How Wichita, Kansas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Wichita Kansas tornado history tornadoes city rank 52"
-  },
-  {
-    "title": "Tornadoes in Cleveland",
-    "path": "/tornadoes-in-cleveland/",
-    "description": "A researched guide to the tornado history of Cleveland, Ohio, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Cleveland Ohio tornado history tornadoes city rank 53"
-  },
-  {
-    "title": "A History of Tornadoes in Cleveland",
-    "path": "/history-of-tornadoes-in-cleveland/",
-    "description": "How Cleveland, Ohio's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Cleveland Ohio tornado history tornadoes city rank 53"
-  },
-  {
-    "title": "Tornadoes in New Orleans",
-    "path": "/tornadoes-in-new-orleans/",
-    "description": "A researched guide to the tornado history of New Orleans, Louisiana, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "New Orleans Louisiana tornado history tornadoes city rank 54"
-  },
-  {
-    "title": "A History of Tornadoes in New Orleans",
-    "path": "/history-of-tornadoes-in-new-orleans/",
-    "description": "How New Orleans, Louisiana's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "New Orleans Louisiana tornado history tornadoes city rank 54"
-  },
-  {
-    "title": "Tornadoes in Henderson",
-    "path": "/tornadoes-in-henderson/",
-    "description": "A researched guide to the tornado history of Henderson, Nevada, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Henderson Nevada tornado history tornadoes city rank 55"
-  },
-  {
-    "title": "A History of Tornadoes in Henderson",
-    "path": "/history-of-tornadoes-in-henderson/",
-    "description": "How Henderson, Nevada's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Henderson Nevada tornado history tornadoes city rank 55"
-  },
-  {
-    "title": "Tornadoes in Anaheim",
-    "path": "/tornadoes-in-anaheim/",
-    "description": "A researched guide to the tornado history of Anaheim, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Anaheim California tornado history tornadoes city rank 56"
-  },
-  {
-    "title": "A History of Tornadoes in Anaheim",
-    "path": "/history-of-tornadoes-in-anaheim/",
-    "description": "How Anaheim, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Anaheim California tornado history tornadoes city rank 56"
-  },
-  {
-    "title": "Tornadoes in Orlando",
-    "path": "/tornadoes-in-orlando/",
-    "description": "A researched guide to the tornado history of Orlando, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Orlando Florida tornado history tornadoes city rank 57"
-  },
-  {
-    "title": "A History of Tornadoes in Orlando",
-    "path": "/history-of-tornadoes-in-orlando/",
-    "description": "How Orlando, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Orlando Florida tornado history tornadoes city rank 57"
-  },
-  {
-    "title": "Tornadoes in Lexington",
-    "path": "/tornadoes-in-lexington/",
-    "description": "A researched guide to the tornado history of Lexington, Kentucky, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Lexington Kentucky tornado history tornadoes city rank 58"
-  },
-  {
-    "title": "A History of Tornadoes in Lexington",
-    "path": "/history-of-tornadoes-in-lexington/",
-    "description": "How Lexington, Kentucky's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Lexington Kentucky tornado history tornadoes city rank 58"
-  },
-  {
-    "title": "Tornadoes in Stockton",
-    "path": "/tornadoes-in-stockton/",
-    "description": "A researched guide to the tornado history of Stockton, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Stockton California tornado history tornadoes city rank 59"
-  },
-  {
-    "title": "A History of Tornadoes in Stockton",
-    "path": "/history-of-tornadoes-in-stockton/",
-    "description": "How Stockton, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Stockton California tornado history tornadoes city rank 59"
-  },
-  {
-    "title": "Tornadoes in Newark",
-    "path": "/tornadoes-in-newark/",
-    "description": "A researched guide to the tornado history of Newark, New Jersey, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Newark New Jersey tornado history tornadoes city rank 60"
-  },
-  {
-    "title": "A History of Tornadoes in Newark",
-    "path": "/history-of-tornadoes-in-newark/",
-    "description": "How Newark, New Jersey's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Newark New Jersey tornado history tornadoes city rank 60"
-  },
-  {
-    "title": "Tornadoes in Riverside",
-    "path": "/tornadoes-in-riverside/",
-    "description": "A researched guide to the tornado history of Riverside, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Riverside California tornado history tornadoes city rank 61"
-  },
-  {
-    "title": "A History of Tornadoes in Riverside",
-    "path": "/history-of-tornadoes-in-riverside/",
-    "description": "How Riverside, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Riverside California tornado history tornadoes city rank 61"
-  },
-  {
-    "title": "Tornadoes in Irvine",
-    "path": "/tornadoes-in-irvine/",
-    "description": "A researched guide to the tornado history of Irvine, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Irvine California tornado history tornadoes city rank 62"
-  },
-  {
-    "title": "A History of Tornadoes in Irvine",
-    "path": "/history-of-tornadoes-in-irvine/",
-    "description": "How Irvine, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Irvine California tornado history tornadoes city rank 62"
-  },
-  {
-    "title": "Tornadoes in Corpus Christi",
-    "path": "/tornadoes-in-corpus-christi/",
-    "description": "A researched guide to the tornado history of Corpus Christi, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Corpus Christi Texas tornado history tornadoes city rank 63"
-  },
-  {
-    "title": "A History of Tornadoes in Corpus Christi",
-    "path": "/history-of-tornadoes-in-corpus-christi/",
-    "description": "How Corpus Christi, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Corpus Christi Texas tornado history tornadoes city rank 63"
-  },
-  {
-    "title": "Tornadoes in Santa Ana",
-    "path": "/tornadoes-in-santa-ana/",
-    "description": "A researched guide to the tornado history of Santa Ana, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Santa Ana California tornado history tornadoes city rank 64"
-  },
-  {
-    "title": "A History of Tornadoes in Santa Ana",
-    "path": "/history-of-tornadoes-in-santa-ana/",
-    "description": "How Santa Ana, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Santa Ana California tornado history tornadoes city rank 64"
-  },
-  {
-    "title": "Tornadoes in Cincinnati",
-    "path": "/tornadoes-in-cincinnati/",
-    "description": "A researched guide to the tornado history of Cincinnati, Ohio, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Cincinnati Ohio tornado history tornadoes city rank 65"
-  },
-  {
-    "title": "A History of Tornadoes in Cincinnati",
-    "path": "/history-of-tornadoes-in-cincinnati/",
-    "description": "How Cincinnati, Ohio's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Cincinnati Ohio tornado history tornadoes city rank 65"
-  },
-  {
-    "title": "Tornadoes in Greensboro",
-    "path": "/tornadoes-in-greensboro/",
-    "description": "A researched guide to the tornado history of Greensboro, North Carolina, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Greensboro North Carolina tornado history tornadoes city rank 66"
-  },
-  {
-    "title": "A History of Tornadoes in Greensboro",
-    "path": "/history-of-tornadoes-in-greensboro/",
-    "description": "How Greensboro, North Carolina's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Greensboro North Carolina tornado history tornadoes city rank 66"
-  },
-  {
-    "title": "Tornadoes in Pittsburgh",
-    "path": "/tornadoes-in-pittsburgh/",
-    "description": "A researched guide to the tornado history of Pittsburgh, Pennsylvania, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Pittsburgh Pennsylvania tornado history tornadoes city rank 67"
-  },
-  {
-    "title": "A History of Tornadoes in Pittsburgh",
-    "path": "/history-of-tornadoes-in-pittsburgh/",
-    "description": "How Pittsburgh, Pennsylvania's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Pittsburgh Pennsylvania tornado history tornadoes city rank 67"
-  },
-  {
-    "title": "Tornadoes in St. Paul",
-    "path": "/tornadoes-in-st-paul/",
-    "description": "A researched guide to the tornado history of St. Paul, Minnesota, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "St. Paul Minnesota tornado history tornadoes city rank 68"
-  },
-  {
-    "title": "A History of Tornadoes in St. Paul",
-    "path": "/history-of-tornadoes-in-st-paul/",
-    "description": "How St. Paul, Minnesota's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "St. Paul Minnesota tornado history tornadoes city rank 68"
-  },
-  {
-    "title": "Tornadoes in Durham",
-    "path": "/tornadoes-in-durham/",
-    "description": "A researched guide to the tornado history of Durham, North Carolina, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Durham North Carolina tornado history tornadoes city rank 69"
-  },
-  {
-    "title": "A History of Tornadoes in Durham",
-    "path": "/history-of-tornadoes-in-durham/",
-    "description": "How Durham, North Carolina's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Durham North Carolina tornado history tornadoes city rank 69"
-  },
-  {
-    "title": "Tornadoes in Jersey City",
-    "path": "/tornadoes-in-jersey-city/",
-    "description": "A researched guide to the tornado history of Jersey City, New Jersey, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Jersey City New Jersey tornado history tornadoes city rank 70"
-  },
-  {
-    "title": "A History of Tornadoes in Jersey City",
-    "path": "/history-of-tornadoes-in-jersey-city/",
-    "description": "How Jersey City, New Jersey's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Jersey City New Jersey tornado history tornadoes city rank 70"
-  },
-  {
-    "title": "Tornadoes in Lincoln",
-    "path": "/tornadoes-in-lincoln/",
-    "description": "A researched guide to the tornado history of Lincoln, Nebraska, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Lincoln Nebraska tornado history tornadoes city rank 71"
-  },
-  {
-    "title": "A History of Tornadoes in Lincoln",
-    "path": "/history-of-tornadoes-in-lincoln/",
-    "description": "How Lincoln, Nebraska's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Lincoln Nebraska tornado history tornadoes city rank 71"
-  },
-  {
-    "title": "Tornadoes in North Las Vegas",
-    "path": "/tornadoes-in-north-las-vegas/",
-    "description": "A researched guide to the tornado history of North Las Vegas, Nevada, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "North Las Vegas Nevada tornado history tornadoes city rank 72"
-  },
-  {
-    "title": "A History of Tornadoes in North Las Vegas",
-    "path": "/history-of-tornadoes-in-north-las-vegas/",
-    "description": "How North Las Vegas, Nevada's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "North Las Vegas Nevada tornado history tornadoes city rank 72"
-  },
-  {
-    "title": "Tornadoes in Plano",
-    "path": "/tornadoes-in-plano/",
-    "description": "A researched guide to the tornado history of Plano, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Plano Texas tornado history tornadoes city rank 73"
-  },
-  {
-    "title": "A History of Tornadoes in Plano",
-    "path": "/history-of-tornadoes-in-plano/",
-    "description": "How Plano, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Plano Texas tornado history tornadoes city rank 73"
-  },
-  {
-    "title": "Tornadoes in Gilbert",
-    "path": "/tornadoes-in-gilbert/",
-    "description": "A researched guide to the tornado history of Gilbert, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Gilbert Arizona tornado history tornadoes city rank 74"
-  },
-  {
-    "title": "A History of Tornadoes in Gilbert",
-    "path": "/history-of-tornadoes-in-gilbert/",
-    "description": "How Gilbert, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Gilbert Arizona tornado history tornadoes city rank 74"
-  },
-  {
-    "title": "Tornadoes in Anchorage",
-    "path": "/tornadoes-in-anchorage/",
-    "description": "A researched guide to the tornado history of Anchorage, Alaska, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Anchorage Alaska tornado history tornadoes city rank 75"
-  },
-  {
-    "title": "A History of Tornadoes in Anchorage",
-    "path": "/history-of-tornadoes-in-anchorage/",
-    "description": "How Anchorage, Alaska's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Anchorage Alaska tornado history tornadoes city rank 75"
-  },
-  {
-    "title": "Tornadoes in Madison",
-    "path": "/tornadoes-in-madison/",
-    "description": "A researched guide to the tornado history of Madison, Wisconsin, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Madison Wisconsin tornado history tornadoes city rank 76"
-  },
-  {
-    "title": "A History of Tornadoes in Madison",
-    "path": "/history-of-tornadoes-in-madison/",
-    "description": "How Madison, Wisconsin's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Madison Wisconsin tornado history tornadoes city rank 76"
-  },
-  {
-    "title": "Tornadoes in Reno",
-    "path": "/tornadoes-in-reno/",
-    "description": "A researched guide to the tornado history of Reno, Nevada, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Reno Nevada tornado history tornadoes city rank 77"
-  },
-  {
-    "title": "A History of Tornadoes in Reno",
-    "path": "/history-of-tornadoes-in-reno/",
-    "description": "How Reno, Nevada's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Reno Nevada tornado history tornadoes city rank 77"
-  },
-  {
-    "title": "Tornadoes in Chandler",
-    "path": "/tornadoes-in-chandler/",
-    "description": "A researched guide to the tornado history of Chandler, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chandler Arizona tornado history tornadoes city rank 78"
-  },
-  {
-    "title": "A History of Tornadoes in Chandler",
-    "path": "/history-of-tornadoes-in-chandler/",
-    "description": "How Chandler, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chandler Arizona tornado history tornadoes city rank 78"
-  },
-  {
-    "title": "Tornadoes in St. Louis",
-    "path": "/tornadoes-in-st-louis/",
-    "description": "A researched guide to the tornado history of St. Louis, Missouri, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "St. Louis Missouri tornado history tornadoes city rank 79"
-  },
-  {
-    "title": "A History of Tornadoes in St. Louis",
-    "path": "/history-of-tornadoes-in-st-louis/",
-    "description": "How St. Louis, Missouri's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "St. Louis Missouri tornado history tornadoes city rank 79"
-  },
-  {
-    "title": "Tornadoes in Chula Vista",
-    "path": "/tornadoes-in-chula-vista/",
-    "description": "A researched guide to the tornado history of Chula Vista, California, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chula Vista California tornado history tornadoes city rank 80"
-  },
-  {
-    "title": "A History of Tornadoes in Chula Vista",
-    "path": "/history-of-tornadoes-in-chula-vista/",
-    "description": "How Chula Vista, California's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chula Vista California tornado history tornadoes city rank 80"
-  },
-  {
-    "title": "Tornadoes in Fort Wayne",
-    "path": "/tornadoes-in-fort-wayne/",
-    "description": "A researched guide to the tornado history of Fort Wayne, Indiana, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Fort Wayne Indiana tornado history tornadoes city rank 81"
-  },
-  {
-    "title": "A History of Tornadoes in Fort Wayne",
-    "path": "/history-of-tornadoes-in-fort-wayne/",
-    "description": "How Fort Wayne, Indiana's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Fort Wayne Indiana tornado history tornadoes city rank 81"
-  },
-  {
-    "title": "Tornadoes in Buffalo",
-    "path": "/tornadoes-in-buffalo/",
-    "description": "A researched guide to the tornado history of Buffalo, New York, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Buffalo New York tornado history tornadoes city rank 82"
-  },
-  {
-    "title": "A History of Tornadoes in Buffalo",
-    "path": "/history-of-tornadoes-in-buffalo/",
-    "description": "How Buffalo, New York's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Buffalo New York tornado history tornadoes city rank 82"
-  },
-  {
-    "title": "Tornadoes in Lubbock",
-    "path": "/tornadoes-in-lubbock/",
-    "description": "A researched guide to the tornado history of Lubbock, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Lubbock Texas tornado history tornadoes city rank 83"
-  },
-  {
-    "title": "A History of Tornadoes in Lubbock",
-    "path": "/history-of-tornadoes-in-lubbock/",
-    "description": "How Lubbock, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Lubbock Texas tornado history tornadoes city rank 83"
-  },
-  {
-    "title": "Tornadoes in Laredo",
-    "path": "/tornadoes-in-laredo/",
-    "description": "A researched guide to the tornado history of Laredo, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Laredo Texas tornado history tornadoes city rank 84"
-  },
-  {
-    "title": "A History of Tornadoes in Laredo",
-    "path": "/history-of-tornadoes-in-laredo/",
-    "description": "How Laredo, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Laredo Texas tornado history tornadoes city rank 84"
-  },
-  {
-    "title": "Tornadoes in Port St. Lucie",
-    "path": "/tornadoes-in-port-st-lucie/",
-    "description": "A researched guide to the tornado history of Port St. Lucie, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Port St. Lucie Florida tornado history tornadoes city rank 85"
-  },
-  {
-    "title": "A History of Tornadoes in Port St. Lucie",
-    "path": "/history-of-tornadoes-in-port-st-lucie/",
-    "description": "How Port St. Lucie, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Port St. Lucie Florida tornado history tornadoes city rank 85"
-  },
-  {
-    "title": "Tornadoes in St. Petersburg",
-    "path": "/tornadoes-in-st-petersburg/",
-    "description": "A researched guide to the tornado history of St. Petersburg, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "St. Petersburg Florida tornado history tornadoes city rank 86"
-  },
-  {
-    "title": "A History of Tornadoes in St. Petersburg",
-    "path": "/history-of-tornadoes-in-st-petersburg/",
-    "description": "How St. Petersburg, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "St. Petersburg Florida tornado history tornadoes city rank 86"
-  },
-  {
-    "title": "Tornadoes in Toledo",
-    "path": "/tornadoes-in-toledo/",
-    "description": "A researched guide to the tornado history of Toledo, Ohio, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Toledo Ohio tornado history tornadoes city rank 87"
-  },
-  {
-    "title": "A History of Tornadoes in Toledo",
-    "path": "/history-of-tornadoes-in-toledo/",
-    "description": "How Toledo, Ohio's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Toledo Ohio tornado history tornadoes city rank 87"
-  },
-  {
-    "title": "Tornadoes in Glendale",
-    "path": "/tornadoes-in-glendale/",
-    "description": "A researched guide to the tornado history of Glendale, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Glendale Arizona tornado history tornadoes city rank 88"
-  },
-  {
-    "title": "A History of Tornadoes in Glendale",
-    "path": "/history-of-tornadoes-in-glendale/",
-    "description": "How Glendale, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Glendale Arizona tornado history tornadoes city rank 88"
-  },
-  {
-    "title": "Tornadoes in Winston-Salem",
-    "path": "/tornadoes-in-winston-salem/",
-    "description": "A researched guide to the tornado history of Winston-Salem, North Carolina, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Winston-Salem North Carolina tornado history tornadoes city rank 89"
-  },
-  {
-    "title": "A History of Tornadoes in Winston-Salem",
-    "path": "/history-of-tornadoes-in-winston-salem/",
-    "description": "How Winston-Salem, North Carolina's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Winston-Salem North Carolina tornado history tornadoes city rank 89"
-  },
-  {
-    "title": "Tornadoes in Irving",
-    "path": "/tornadoes-in-irving/",
-    "description": "A researched guide to the tornado history of Irving, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Irving Texas tornado history tornadoes city rank 90"
-  },
-  {
-    "title": "A History of Tornadoes in Irving",
-    "path": "/history-of-tornadoes-in-irving/",
-    "description": "How Irving, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Irving Texas tornado history tornadoes city rank 90"
-  },
-  {
-    "title": "Tornadoes in Chesapeake",
-    "path": "/tornadoes-in-chesapeake/",
-    "description": "A researched guide to the tornado history of Chesapeake, Virginia, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chesapeake Virginia tornado history tornadoes city rank 91"
-  },
-  {
-    "title": "A History of Tornadoes in Chesapeake",
-    "path": "/history-of-tornadoes-in-chesapeake/",
-    "description": "How Chesapeake, Virginia's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Chesapeake Virginia tornado history tornadoes city rank 91"
-  },
-  {
-    "title": "Tornadoes in Garland",
-    "path": "/tornadoes-in-garland/",
-    "description": "A researched guide to the tornado history of Garland, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Garland Texas tornado history tornadoes city rank 92"
-  },
-  {
-    "title": "A History of Tornadoes in Garland",
-    "path": "/history-of-tornadoes-in-garland/",
-    "description": "How Garland, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Garland Texas tornado history tornadoes city rank 92"
-  },
-  {
-    "title": "Tornadoes in Scottsdale",
-    "path": "/tornadoes-in-scottsdale/",
-    "description": "A researched guide to the tornado history of Scottsdale, Arizona, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Scottsdale Arizona tornado history tornadoes city rank 93"
-  },
-  {
-    "title": "A History of Tornadoes in Scottsdale",
-    "path": "/history-of-tornadoes-in-scottsdale/",
-    "description": "How Scottsdale, Arizona's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Scottsdale Arizona tornado history tornadoes city rank 93"
-  },
-  {
-    "title": "Tornadoes in Boise",
-    "path": "/tornadoes-in-boise/",
-    "description": "A researched guide to the tornado history of Boise, Idaho, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Boise Idaho tornado history tornadoes city rank 94"
-  },
-  {
-    "title": "A History of Tornadoes in Boise",
-    "path": "/history-of-tornadoes-in-boise/",
-    "description": "How Boise, Idaho's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Boise Idaho tornado history tornadoes city rank 94"
-  },
-  {
-    "title": "Tornadoes in Richmond",
-    "path": "/tornadoes-in-richmond/",
-    "description": "A researched guide to the tornado history of Richmond, Virginia, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Richmond Virginia tornado history tornadoes city rank 95"
-  },
-  {
-    "title": "A History of Tornadoes in Richmond",
-    "path": "/history-of-tornadoes-in-richmond/",
-    "description": "How Richmond, Virginia's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Richmond Virginia tornado history tornadoes city rank 95"
-  },
-  {
-    "title": "Tornadoes in Frisco",
-    "path": "/tornadoes-in-frisco/",
-    "description": "A researched guide to the tornado history of Frisco, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Frisco Texas tornado history tornadoes city rank 96"
-  },
-  {
-    "title": "A History of Tornadoes in Frisco",
-    "path": "/history-of-tornadoes-in-frisco/",
-    "description": "How Frisco, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Frisco Texas tornado history tornadoes city rank 96"
-  },
-  {
-    "title": "Tornadoes in Cape Coral",
-    "path": "/tornadoes-in-cape-coral/",
-    "description": "A researched guide to the tornado history of Cape Coral, Florida, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Cape Coral Florida tornado history tornadoes city rank 97"
-  },
-  {
-    "title": "A History of Tornadoes in Cape Coral",
-    "path": "/history-of-tornadoes-in-cape-coral/",
-    "description": "How Cape Coral, Florida's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Cape Coral Florida tornado history tornadoes city rank 97"
-  },
-  {
-    "title": "Tornadoes in McKinney",
-    "path": "/tornadoes-in-mckinney/",
-    "description": "A researched guide to the tornado history of McKinney, Texas, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "McKinney Texas tornado history tornadoes city rank 98"
-  },
-  {
-    "title": "A History of Tornadoes in McKinney",
-    "path": "/history-of-tornadoes-in-mckinney/",
-    "description": "How McKinney, Texas's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "McKinney Texas tornado history tornadoes city rank 98"
-  },
-  {
-    "title": "Tornadoes in Huntsville",
-    "path": "/tornadoes-in-huntsville/",
-    "description": "A researched guide to the tornado history of Huntsville, Alabama, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Huntsville Alabama tornado history tornadoes city rank 99"
-  },
-  {
-    "title": "A History of Tornadoes in Huntsville",
-    "path": "/history-of-tornadoes-in-huntsville/",
-    "description": "How Huntsville, Alabama's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Huntsville Alabama tornado history tornadoes city rank 99"
-  },
-  {
-    "title": "Tornadoes in Norfolk",
-    "path": "/tornadoes-in-norfolk/",
-    "description": "A researched guide to the tornado history of Norfolk, Virginia, with reporting context and official records.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Norfolk Virginia tornado history tornadoes city rank 100"
-  },
-  {
-    "title": "A History of Tornadoes in Norfolk",
-    "path": "/history-of-tornadoes-in-norfolk/",
-    "description": "How Norfolk, Virginia's geography shapes tornado risk, with important city and regional events.",
-    "category": "Top 100 U.S. City Tornado Guide",
-    "keywords": "Norfolk Virginia tornado history tornadoes city rank 100"
-  },
-  {
-    "title": "Tornado Guides for the 100 Largest U.S. Cities",
-    "path": "/top-100-us-city-tornado-guides/",
-    "description": "Two tornado guides for every city in the Census Bureau Vintage 2025 top 100.",
-    "category": "City Tornado Directory",
-    "keywords": "top 100 US cities tornado history guides"
-  },
-  {
     "title": "How Many Tornadoes Have Hit Your Area?",
     "path": "/how-many-tornadoes-have-hit-your-area/",
     "description": "Enter a U.S. address to find documented tornado paths within 5, 10, 25 or 50 km from 1950 through 2024.",
@@ -10122,1096 +7547,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornado Safety in a Hotel: What to Ask and Where to Go How to find tornado shelter in a hotel, what rooms to avoid, and how travelers can prepare before severe weather arrives."
   },
   {
-    "title": "Does Alabama Get Tornadoes?",
-    "path": "/does-alabama-get-tornadoes/",
-    "description": "Alabama tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Alabama Get Tornadoes? Alabama tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Alabama?",
-    "path": "/when-is-tornado-season-in-alabama/",
-    "description": "Alabama tornado season by month, based on 2,597 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Alabama? Alabama tornado season by month, based on 2,597 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Alabama Tornadoes by Month",
-    "path": "/alabama-tornadoes-by-month/",
-    "description": "Monthly Alabama tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Alabama Tornadoes by Month Monthly Alabama tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Alabama",
-    "path": "/strongest-tornadoes-in-alabama/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Alabama’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Alabama The highest tornado rating, longest recorded path, casualties, and rating caveats in Alabama’s SPC historical archive."
-  },
-  {
-    "title": "Does Alaska Get Tornadoes?",
-    "path": "/does-alaska-get-tornadoes/",
-    "description": "Alaska tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Alaska Get Tornadoes? Alaska tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Alaska?",
-    "path": "/when-is-tornado-season-in-alaska/",
-    "description": "Alaska tornado season by month, based on 5 SPC records from 1959 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Alaska? Alaska tornado season by month, based on 5 SPC records from 1959 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Alaska Tornadoes by Month",
-    "path": "/alaska-tornadoes-by-month/",
-    "description": "Monthly Alaska tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Alaska Tornadoes by Month Monthly Alaska tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Alaska",
-    "path": "/strongest-tornadoes-in-alaska/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Alaska’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Alaska The highest tornado rating, longest recorded path, casualties, and rating caveats in Alaska’s SPC historical archive."
-  },
-  {
-    "title": "Does Arizona Get Tornadoes?",
-    "path": "/does-arizona-get-tornadoes/",
-    "description": "Arizona tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Arizona Get Tornadoes? Arizona tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Arizona?",
-    "path": "/when-is-tornado-season-in-arizona/",
-    "description": "Arizona tornado season by month, based on 291 SPC records from 1952 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Arizona? Arizona tornado season by month, based on 291 SPC records from 1952 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Arizona Tornadoes by Month",
-    "path": "/arizona-tornadoes-by-month/",
-    "description": "Monthly Arizona tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Arizona Tornadoes by Month Monthly Arizona tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Arizona",
-    "path": "/strongest-tornadoes-in-arizona/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Arizona’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Arizona The highest tornado rating, longest recorded path, casualties, and rating caveats in Arizona’s SPC historical archive."
-  },
-  {
-    "title": "Does Arkansas Get Tornadoes?",
-    "path": "/does-arkansas-get-tornadoes/",
-    "description": "Arkansas tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Arkansas Get Tornadoes? Arkansas tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Arkansas?",
-    "path": "/when-is-tornado-season-in-arkansas/",
-    "description": "Arkansas tornado season by month, based on 2,028 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Arkansas? Arkansas tornado season by month, based on 2,028 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Arkansas Tornadoes by Month",
-    "path": "/arkansas-tornadoes-by-month/",
-    "description": "Monthly Arkansas tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Arkansas Tornadoes by Month Monthly Arkansas tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Arkansas",
-    "path": "/strongest-tornadoes-in-arkansas/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Arkansas’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Arkansas The highest tornado rating, longest recorded path, casualties, and rating caveats in Arkansas’s SPC historical archive."
-  },
-  {
-    "title": "Does California Get Tornadoes?",
-    "path": "/does-california-get-tornadoes/",
-    "description": "California tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does California Get Tornadoes? California tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in California?",
-    "path": "/when-is-tornado-season-in-california/",
-    "description": "California tornado season by month, based on 480 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in California? California tornado season by month, based on 480 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "California Tornadoes by Month",
-    "path": "/california-tornadoes-by-month/",
-    "description": "Monthly California tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "California Tornadoes by Month Monthly California tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in California",
-    "path": "/strongest-tornadoes-in-california/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in California’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in California The highest tornado rating, longest recorded path, casualties, and rating caveats in California’s SPC historical archive."
-  },
-  {
-    "title": "Does Colorado Get Tornadoes?",
-    "path": "/does-colorado-get-tornadoes/",
-    "description": "Colorado tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Colorado Get Tornadoes? Colorado tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Colorado?",
-    "path": "/when-is-tornado-season-in-colorado/",
-    "description": "Colorado tornado season by month, based on 2,445 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Colorado? Colorado tornado season by month, based on 2,445 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Colorado Tornadoes by Month",
-    "path": "/colorado-tornadoes-by-month/",
-    "description": "Monthly Colorado tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Colorado Tornadoes by Month Monthly Colorado tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Colorado",
-    "path": "/strongest-tornadoes-in-colorado/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Colorado’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Colorado The highest tornado rating, longest recorded path, casualties, and rating caveats in Colorado’s SPC historical archive."
-  },
-  {
-    "title": "Does Connecticut Get Tornadoes?",
-    "path": "/does-connecticut-get-tornadoes/",
-    "description": "Connecticut tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Connecticut Get Tornadoes? Connecticut tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Connecticut?",
-    "path": "/when-is-tornado-season-in-connecticut/",
-    "description": "Connecticut tornado season by month, based on 125 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Connecticut? Connecticut tornado season by month, based on 125 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Connecticut Tornadoes by Month",
-    "path": "/connecticut-tornadoes-by-month/",
-    "description": "Monthly Connecticut tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Connecticut Tornadoes by Month Monthly Connecticut tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Connecticut",
-    "path": "/strongest-tornadoes-in-connecticut/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Connecticut’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Connecticut The highest tornado rating, longest recorded path, casualties, and rating caveats in Connecticut’s SPC historical archive."
-  },
-  {
-    "title": "Does Delaware Get Tornadoes?",
-    "path": "/does-delaware-get-tornadoes/",
-    "description": "Delaware tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Delaware Get Tornadoes? Delaware tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Delaware?",
-    "path": "/when-is-tornado-season-in-delaware/",
-    "description": "Delaware tornado season by month, based on 73 SPC records from 1954 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Delaware? Delaware tornado season by month, based on 73 SPC records from 1954 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Delaware Tornadoes by Month",
-    "path": "/delaware-tornadoes-by-month/",
-    "description": "Monthly Delaware tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Delaware Tornadoes by Month Monthly Delaware tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Delaware",
-    "path": "/strongest-tornadoes-in-delaware/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Delaware’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Delaware The highest tornado rating, longest recorded path, casualties, and rating caveats in Delaware’s SPC historical archive."
-  },
-  {
-    "title": "Does Florida Get Tornadoes?",
-    "path": "/does-florida-get-tornadoes/",
-    "description": "Florida tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Florida Get Tornadoes? Florida tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Florida?",
-    "path": "/when-is-tornado-season-in-florida/",
-    "description": "Florida tornado season by month, based on 3,733 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Florida? Florida tornado season by month, based on 3,733 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Florida Tornadoes by Month",
-    "path": "/florida-tornadoes-by-month/",
-    "description": "Monthly Florida tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Florida Tornadoes by Month Monthly Florida tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Florida",
-    "path": "/strongest-tornadoes-in-florida/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Florida’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Florida The highest tornado rating, longest recorded path, casualties, and rating caveats in Florida’s SPC historical archive."
-  },
-  {
-    "title": "Does Georgia Get Tornadoes?",
-    "path": "/does-georgia-get-tornadoes/",
-    "description": "Georgia tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Georgia Get Tornadoes? Georgia tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Georgia?",
-    "path": "/when-is-tornado-season-in-georgia/",
-    "description": "Georgia tornado season by month, based on 1,929 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Georgia? Georgia tornado season by month, based on 1,929 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Georgia Tornadoes by Month",
-    "path": "/georgia-tornadoes-by-month/",
-    "description": "Monthly Georgia tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Georgia Tornadoes by Month Monthly Georgia tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Georgia",
-    "path": "/strongest-tornadoes-in-georgia/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Georgia’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Georgia The highest tornado rating, longest recorded path, casualties, and rating caveats in Georgia’s SPC historical archive."
-  },
-  {
-    "title": "Does Hawaii Get Tornadoes?",
-    "path": "/does-hawaii-get-tornadoes/",
-    "description": "Hawaii tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Hawaii Get Tornadoes? Hawaii tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Hawaii?",
-    "path": "/when-is-tornado-season-in-hawaii/",
-    "description": "Hawaii tornado season by month, based on 41 SPC records from 1955 through 2015. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Hawaii? Hawaii tornado season by month, based on 41 SPC records from 1955 through 2015. See the peak and year-round safety context."
-  },
-  {
-    "title": "Hawaii Tornadoes by Month",
-    "path": "/hawaii-tornadoes-by-month/",
-    "description": "Monthly Hawaii tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Hawaii Tornadoes by Month Monthly Hawaii tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Hawaii",
-    "path": "/strongest-tornadoes-in-hawaii/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Hawaii’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Hawaii The highest tornado rating, longest recorded path, casualties, and rating caveats in Hawaii’s SPC historical archive."
-  },
-  {
-    "title": "Does Idaho Get Tornadoes?",
-    "path": "/does-idaho-get-tornadoes/",
-    "description": "Idaho tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Idaho Get Tornadoes? Idaho tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Idaho?",
-    "path": "/when-is-tornado-season-in-idaho/",
-    "description": "Idaho tornado season by month, based on 224 SPC records from 1954 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Idaho? Idaho tornado season by month, based on 224 SPC records from 1954 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Idaho Tornadoes by Month",
-    "path": "/idaho-tornadoes-by-month/",
-    "description": "Monthly Idaho tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Idaho Tornadoes by Month Monthly Idaho tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Idaho",
-    "path": "/strongest-tornadoes-in-idaho/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Idaho’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Idaho The highest tornado rating, longest recorded path, casualties, and rating caveats in Idaho’s SPC historical archive."
-  },
-  {
     "title": "Does Illinois Get Tornadoes?",
     "path": "/does-illinois-get-tornadoes/",
     "description": "Illinois tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
     "category": "State tornado data",
     "keywords": "Does Illinois Get Tornadoes? Illinois tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Illinois?",
-    "path": "/when-is-tornado-season-in-illinois/",
-    "description": "Illinois tornado season by month, based on 2,974 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Illinois? Illinois tornado season by month, based on 2,974 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Illinois Tornadoes by Month",
-    "path": "/illinois-tornadoes-by-month/",
-    "description": "Monthly Illinois tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Illinois Tornadoes by Month Monthly Illinois tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Illinois",
-    "path": "/strongest-tornadoes-in-illinois/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Illinois’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Illinois The highest tornado rating, longest recorded path, casualties, and rating caveats in Illinois’s SPC historical archive."
-  },
-  {
-    "title": "Does Indiana Get Tornadoes?",
-    "path": "/does-indiana-get-tornadoes/",
-    "description": "Indiana tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Indiana Get Tornadoes? Indiana tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Indiana?",
-    "path": "/when-is-tornado-season-in-indiana/",
-    "description": "Indiana tornado season by month, based on 1,662 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Indiana? Indiana tornado season by month, based on 1,662 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Indiana Tornadoes by Month",
-    "path": "/indiana-tornadoes-by-month/",
-    "description": "Monthly Indiana tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Indiana Tornadoes by Month Monthly Indiana tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Indiana",
-    "path": "/strongest-tornadoes-in-indiana/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Indiana’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Indiana The highest tornado rating, longest recorded path, casualties, and rating caveats in Indiana’s SPC historical archive."
-  },
-  {
-    "title": "Does Iowa Get Tornadoes?",
-    "path": "/does-iowa-get-tornadoes/",
-    "description": "Iowa tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Iowa Get Tornadoes? Iowa tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Iowa?",
-    "path": "/when-is-tornado-season-in-iowa/",
-    "description": "Iowa tornado season by month, based on 3,011 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Iowa? Iowa tornado season by month, based on 3,011 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Iowa Tornadoes by Month",
-    "path": "/iowa-tornadoes-by-month/",
-    "description": "Monthly Iowa tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Iowa Tornadoes by Month Monthly Iowa tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Iowa",
-    "path": "/strongest-tornadoes-in-iowa/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Iowa’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Iowa The highest tornado rating, longest recorded path, casualties, and rating caveats in Iowa’s SPC historical archive."
-  },
-  {
-    "title": "Does Kansas Get Tornadoes?",
-    "path": "/does-kansas-get-tornadoes/",
-    "description": "Kansas tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Kansas Get Tornadoes? Kansas tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Kansas?",
-    "path": "/when-is-tornado-season-in-kansas/",
-    "description": "Kansas tornado season by month, based on 4,545 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Kansas? Kansas tornado season by month, based on 4,545 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Kansas Tornadoes by Month",
-    "path": "/kansas-tornadoes-by-month/",
-    "description": "Monthly Kansas tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Kansas Tornadoes by Month Monthly Kansas tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Kansas",
-    "path": "/strongest-tornadoes-in-kansas/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Kansas’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Kansas The highest tornado rating, longest recorded path, casualties, and rating caveats in Kansas’s SPC historical archive."
-  },
-  {
-    "title": "Does Kentucky Get Tornadoes?",
-    "path": "/does-kentucky-get-tornadoes/",
-    "description": "Kentucky tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Kentucky Get Tornadoes? Kentucky tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Kentucky?",
-    "path": "/when-is-tornado-season-in-kentucky/",
-    "description": "Kentucky tornado season by month, based on 1,181 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Kentucky? Kentucky tornado season by month, based on 1,181 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Kentucky Tornadoes by Month",
-    "path": "/kentucky-tornadoes-by-month/",
-    "description": "Monthly Kentucky tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Kentucky Tornadoes by Month Monthly Kentucky tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Kentucky",
-    "path": "/strongest-tornadoes-in-kentucky/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Kentucky’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Kentucky The highest tornado rating, longest recorded path, casualties, and rating caveats in Kentucky’s SPC historical archive."
-  },
-  {
-    "title": "Does Louisiana Get Tornadoes?",
-    "path": "/does-louisiana-get-tornadoes/",
-    "description": "Louisiana tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Louisiana Get Tornadoes? Louisiana tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Louisiana?",
-    "path": "/when-is-tornado-season-in-louisiana/",
-    "description": "Louisiana tornado season by month, based on 2,400 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Louisiana? Louisiana tornado season by month, based on 2,400 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Louisiana Tornadoes by Month",
-    "path": "/louisiana-tornadoes-by-month/",
-    "description": "Monthly Louisiana tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Louisiana Tornadoes by Month Monthly Louisiana tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Louisiana",
-    "path": "/strongest-tornadoes-in-louisiana/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Louisiana’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Louisiana The highest tornado rating, longest recorded path, casualties, and rating caveats in Louisiana’s SPC historical archive."
-  },
-  {
-    "title": "Does Maine Get Tornadoes?",
-    "path": "/does-maine-get-tornadoes/",
-    "description": "Maine tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Maine Get Tornadoes? Maine tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Maine?",
-    "path": "/when-is-tornado-season-in-maine/",
-    "description": "Maine tornado season by month, based on 134 SPC records from 1953 through 2020. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Maine? Maine tornado season by month, based on 134 SPC records from 1953 through 2020. See the peak and year-round safety context."
-  },
-  {
-    "title": "Maine Tornadoes by Month",
-    "path": "/maine-tornadoes-by-month/",
-    "description": "Monthly Maine tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Maine Tornadoes by Month Monthly Maine tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Maine",
-    "path": "/strongest-tornadoes-in-maine/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Maine’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Maine The highest tornado rating, longest recorded path, casualties, and rating caveats in Maine’s SPC historical archive."
-  },
-  {
-    "title": "Does Maryland Get Tornadoes?",
-    "path": "/does-maryland-get-tornadoes/",
-    "description": "Maryland tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Maryland Get Tornadoes? Maryland tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Maryland?",
-    "path": "/when-is-tornado-season-in-maryland/",
-    "description": "Maryland tornado season by month, based on 409 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Maryland? Maryland tornado season by month, based on 409 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Maryland Tornadoes by Month",
-    "path": "/maryland-tornadoes-by-month/",
-    "description": "Monthly Maryland tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Maryland Tornadoes by Month Monthly Maryland tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Maryland",
-    "path": "/strongest-tornadoes-in-maryland/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Maryland’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Maryland The highest tornado rating, longest recorded path, casualties, and rating caveats in Maryland’s SPC historical archive."
-  },
-  {
-    "title": "Does Massachusetts Get Tornadoes?",
-    "path": "/does-massachusetts-get-tornadoes/",
-    "description": "Massachusetts tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Massachusetts Get Tornadoes? Massachusetts tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Massachusetts?",
-    "path": "/when-is-tornado-season-in-massachusetts/",
-    "description": "Massachusetts tornado season by month, based on 187 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Massachusetts? Massachusetts tornado season by month, based on 187 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Massachusetts Tornadoes by Month",
-    "path": "/massachusetts-tornadoes-by-month/",
-    "description": "Monthly Massachusetts tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Massachusetts Tornadoes by Month Monthly Massachusetts tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Massachusetts",
-    "path": "/strongest-tornadoes-in-massachusetts/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Massachusetts’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Massachusetts The highest tornado rating, longest recorded path, casualties, and rating caveats in Massachusetts’s SPC historical archive."
-  },
-  {
-    "title": "Does Michigan Get Tornadoes?",
-    "path": "/does-michigan-get-tornadoes/",
-    "description": "Michigan tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Michigan Get Tornadoes? Michigan tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Michigan?",
-    "path": "/when-is-tornado-season-in-michigan/",
-    "description": "Michigan tornado season by month, based on 1,106 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Michigan? Michigan tornado season by month, based on 1,106 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Michigan Tornadoes by Month",
-    "path": "/michigan-tornadoes-by-month/",
-    "description": "Monthly Michigan tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Michigan Tornadoes by Month Monthly Michigan tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Michigan",
-    "path": "/strongest-tornadoes-in-michigan/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Michigan’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Michigan The highest tornado rating, longest recorded path, casualties, and rating caveats in Michigan’s SPC historical archive."
-  },
-  {
-    "title": "Does Minnesota Get Tornadoes?",
-    "path": "/does-minnesota-get-tornadoes/",
-    "description": "Minnesota tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Minnesota Get Tornadoes? Minnesota tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Minnesota?",
-    "path": "/when-is-tornado-season-in-minnesota/",
-    "description": "Minnesota tornado season by month, based on 2,148 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Minnesota? Minnesota tornado season by month, based on 2,148 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Minnesota Tornadoes by Month",
-    "path": "/minnesota-tornadoes-by-month/",
-    "description": "Monthly Minnesota tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Minnesota Tornadoes by Month Monthly Minnesota tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Minnesota",
-    "path": "/strongest-tornadoes-in-minnesota/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Minnesota’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Minnesota The highest tornado rating, longest recorded path, casualties, and rating caveats in Minnesota’s SPC historical archive."
-  },
-  {
-    "title": "Does Mississippi Get Tornadoes?",
-    "path": "/does-mississippi-get-tornadoes/",
-    "description": "Mississippi tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Mississippi Get Tornadoes? Mississippi tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Mississippi?",
-    "path": "/when-is-tornado-season-in-mississippi/",
-    "description": "Mississippi tornado season by month, based on 2,731 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Mississippi? Mississippi tornado season by month, based on 2,731 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Mississippi Tornadoes by Month",
-    "path": "/mississippi-tornadoes-by-month/",
-    "description": "Monthly Mississippi tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Mississippi Tornadoes by Month Monthly Mississippi tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Mississippi",
-    "path": "/strongest-tornadoes-in-mississippi/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Mississippi’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Mississippi The highest tornado rating, longest recorded path, casualties, and rating caveats in Mississippi’s SPC historical archive."
-  },
-  {
-    "title": "Does Missouri Get Tornadoes?",
-    "path": "/does-missouri-get-tornadoes/",
-    "description": "Missouri tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Missouri Get Tornadoes? Missouri tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Missouri?",
-    "path": "/when-is-tornado-season-in-missouri/",
-    "description": "Missouri tornado season by month, based on 2,555 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Missouri? Missouri tornado season by month, based on 2,555 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Missouri Tornadoes by Month",
-    "path": "/missouri-tornadoes-by-month/",
-    "description": "Monthly Missouri tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Missouri Tornadoes by Month Monthly Missouri tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Missouri",
-    "path": "/strongest-tornadoes-in-missouri/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Missouri’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Missouri The highest tornado rating, longest recorded path, casualties, and rating caveats in Missouri’s SPC historical archive."
-  },
-  {
-    "title": "Does Montana Get Tornadoes?",
-    "path": "/does-montana-get-tornadoes/",
-    "description": "Montana tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Montana Get Tornadoes? Montana tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Montana?",
-    "path": "/when-is-tornado-season-in-montana/",
-    "description": "Montana tornado season by month, based on 444 SPC records from 1952 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Montana? Montana tornado season by month, based on 444 SPC records from 1952 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Montana Tornadoes by Month",
-    "path": "/montana-tornadoes-by-month/",
-    "description": "Monthly Montana tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Montana Tornadoes by Month Monthly Montana tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Montana",
-    "path": "/strongest-tornadoes-in-montana/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Montana’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Montana The highest tornado rating, longest recorded path, casualties, and rating caveats in Montana’s SPC historical archive."
-  },
-  {
-    "title": "Does Nebraska Get Tornadoes?",
-    "path": "/does-nebraska-get-tornadoes/",
-    "description": "Nebraska tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Nebraska Get Tornadoes? Nebraska tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Nebraska?",
-    "path": "/when-is-tornado-season-in-nebraska/",
-    "description": "Nebraska tornado season by month, based on 3,155 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Nebraska? Nebraska tornado season by month, based on 3,155 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Nebraska Tornadoes by Month",
-    "path": "/nebraska-tornadoes-by-month/",
-    "description": "Monthly Nebraska tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Nebraska Tornadoes by Month Monthly Nebraska tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Nebraska",
-    "path": "/strongest-tornadoes-in-nebraska/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Nebraska’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Nebraska The highest tornado rating, longest recorded path, casualties, and rating caveats in Nebraska’s SPC historical archive."
-  },
-  {
-    "title": "Does Nevada Get Tornadoes?",
-    "path": "/does-nevada-get-tornadoes/",
-    "description": "Nevada tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Nevada Get Tornadoes? Nevada tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Nevada?",
-    "path": "/when-is-tornado-season-in-nevada/",
-    "description": "Nevada tornado season by month, based on 96 SPC records from 1962 through 2023. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Nevada? Nevada tornado season by month, based on 96 SPC records from 1962 through 2023. See the peak and year-round safety context."
-  },
-  {
-    "title": "Nevada Tornadoes by Month",
-    "path": "/nevada-tornadoes-by-month/",
-    "description": "Monthly Nevada tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Nevada Tornadoes by Month Monthly Nevada tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Nevada",
-    "path": "/strongest-tornadoes-in-nevada/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Nevada’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Nevada The highest tornado rating, longest recorded path, casualties, and rating caveats in Nevada’s SPC historical archive."
-  },
-  {
-    "title": "Does New Hampshire Get Tornadoes?",
-    "path": "/does-new-hampshire-get-tornadoes/",
-    "description": "New Hampshire tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does New Hampshire Get Tornadoes? New Hampshire tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in New Hampshire?",
-    "path": "/when-is-tornado-season-in-new-hampshire/",
-    "description": "New Hampshire tornado season by month, based on 99 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in New Hampshire? New Hampshire tornado season by month, based on 99 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "New Hampshire Tornadoes by Month",
-    "path": "/new-hampshire-tornadoes-by-month/",
-    "description": "Monthly New Hampshire tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "New Hampshire Tornadoes by Month Monthly New Hampshire tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in New Hampshire",
-    "path": "/strongest-tornadoes-in-new-hampshire/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in New Hampshire’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in New Hampshire The highest tornado rating, longest recorded path, casualties, and rating caveats in New Hampshire’s SPC historical archive."
-  },
-  {
-    "title": "Does New Jersey Get Tornadoes?",
-    "path": "/does-new-jersey-get-tornadoes/",
-    "description": "New Jersey tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does New Jersey Get Tornadoes? New Jersey tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in New Jersey?",
-    "path": "/when-is-tornado-season-in-new-jersey/",
-    "description": "New Jersey tornado season by month, based on 186 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in New Jersey? New Jersey tornado season by month, based on 186 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "New Jersey Tornadoes by Month",
-    "path": "/new-jersey-tornadoes-by-month/",
-    "description": "Monthly New Jersey tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "New Jersey Tornadoes by Month Monthly New Jersey tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in New Jersey",
-    "path": "/strongest-tornadoes-in-new-jersey/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in New Jersey’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in New Jersey The highest tornado rating, longest recorded path, casualties, and rating caveats in New Jersey’s SPC historical archive."
-  },
-  {
-    "title": "Does New Mexico Get Tornadoes?",
-    "path": "/does-new-mexico-get-tornadoes/",
-    "description": "New Mexico tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does New Mexico Get Tornadoes? New Mexico tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in New Mexico?",
-    "path": "/when-is-tornado-season-in-new-mexico/",
-    "description": "New Mexico tornado season by month, based on 661 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in New Mexico? New Mexico tornado season by month, based on 661 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "New Mexico Tornadoes by Month",
-    "path": "/new-mexico-tornadoes-by-month/",
-    "description": "Monthly New Mexico tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "New Mexico Tornadoes by Month Monthly New Mexico tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in New Mexico",
-    "path": "/strongest-tornadoes-in-new-mexico/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in New Mexico’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in New Mexico The highest tornado rating, longest recorded path, casualties, and rating caveats in New Mexico’s SPC historical archive."
-  },
-  {
-    "title": "Does New York Get Tornadoes?",
-    "path": "/does-new-york-get-tornadoes/",
-    "description": "New York tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does New York Get Tornadoes? New York tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in New York?",
-    "path": "/when-is-tornado-season-in-new-york/",
-    "description": "New York tornado season by month, based on 525 SPC records from 1952 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in New York? New York tornado season by month, based on 525 SPC records from 1952 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "New York Tornadoes by Month",
-    "path": "/new-york-tornadoes-by-month/",
-    "description": "Monthly New York tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "New York Tornadoes by Month Monthly New York tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in New York",
-    "path": "/strongest-tornadoes-in-new-york/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in New York’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in New York The highest tornado rating, longest recorded path, casualties, and rating caveats in New York’s SPC historical archive."
-  },
-  {
-    "title": "Does North Carolina Get Tornadoes?",
-    "path": "/does-north-carolina-get-tornadoes/",
-    "description": "North Carolina tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does North Carolina Get Tornadoes? North Carolina tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in North Carolina?",
-    "path": "/when-is-tornado-season-in-north-carolina/",
-    "description": "North Carolina tornado season by month, based on 1,515 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in North Carolina? North Carolina tornado season by month, based on 1,515 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "North Carolina Tornadoes by Month",
-    "path": "/north-carolina-tornadoes-by-month/",
-    "description": "Monthly North Carolina tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "North Carolina Tornadoes by Month Monthly North Carolina tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in North Carolina",
-    "path": "/strongest-tornadoes-in-north-carolina/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in North Carolina’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in North Carolina The highest tornado rating, longest recorded path, casualties, and rating caveats in North Carolina’s SPC historical archive."
-  },
-  {
-    "title": "Does North Dakota Get Tornadoes?",
-    "path": "/does-north-dakota-get-tornadoes/",
-    "description": "North Dakota tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does North Dakota Get Tornadoes? North Dakota tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in North Dakota?",
-    "path": "/when-is-tornado-season-in-north-dakota/",
-    "description": "North Dakota tornado season by month, based on 1,654 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in North Dakota? North Dakota tornado season by month, based on 1,654 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "North Dakota Tornadoes by Month",
-    "path": "/north-dakota-tornadoes-by-month/",
-    "description": "Monthly North Dakota tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "North Dakota Tornadoes by Month Monthly North Dakota tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in North Dakota",
-    "path": "/strongest-tornadoes-in-north-dakota/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in North Dakota’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in North Dakota The highest tornado rating, longest recorded path, casualties, and rating caveats in North Dakota’s SPC historical archive."
-  },
-  {
-    "title": "Does Ohio Get Tornadoes?",
-    "path": "/does-ohio-get-tornadoes/",
-    "description": "Ohio tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Ohio Get Tornadoes? Ohio tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Ohio?",
-    "path": "/when-is-tornado-season-in-ohio/",
-    "description": "Ohio tornado season by month, based on 1,352 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Ohio? Ohio tornado season by month, based on 1,352 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Ohio Tornadoes by Month",
-    "path": "/ohio-tornadoes-by-month/",
-    "description": "Monthly Ohio tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Ohio Tornadoes by Month Monthly Ohio tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Ohio",
-    "path": "/strongest-tornadoes-in-ohio/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Ohio’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Ohio The highest tornado rating, longest recorded path, casualties, and rating caveats in Ohio’s SPC historical archive."
-  },
-  {
-    "title": "Does Oklahoma Get Tornadoes?",
-    "path": "/does-oklahoma-get-tornadoes/",
-    "description": "Oklahoma tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Oklahoma Get Tornadoes? Oklahoma tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Oklahoma?",
-    "path": "/when-is-tornado-season-in-oklahoma/",
-    "description": "Oklahoma tornado season by month, based on 4,372 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Oklahoma? Oklahoma tornado season by month, based on 4,372 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Oklahoma Tornadoes by Month",
-    "path": "/oklahoma-tornadoes-by-month/",
-    "description": "Monthly Oklahoma tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Oklahoma Tornadoes by Month Monthly Oklahoma tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Oklahoma",
-    "path": "/strongest-tornadoes-in-oklahoma/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Oklahoma’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Oklahoma The highest tornado rating, longest recorded path, casualties, and rating caveats in Oklahoma’s SPC historical archive."
-  },
-  {
-    "title": "Does Oregon Get Tornadoes?",
-    "path": "/does-oregon-get-tornadoes/",
-    "description": "Oregon tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Oregon Get Tornadoes? Oregon tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Oregon?",
-    "path": "/when-is-tornado-season-in-oregon/",
-    "description": "Oregon tornado season by month, based on 132 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Oregon? Oregon tornado season by month, based on 132 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Oregon Tornadoes by Month",
-    "path": "/oregon-tornadoes-by-month/",
-    "description": "Monthly Oregon tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Oregon Tornadoes by Month Monthly Oregon tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Oregon",
-    "path": "/strongest-tornadoes-in-oregon/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Oregon’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Oregon The highest tornado rating, longest recorded path, casualties, and rating caveats in Oregon’s SPC historical archive."
-  },
-  {
-    "title": "Does Pennsylvania Get Tornadoes?",
-    "path": "/does-pennsylvania-get-tornadoes/",
-    "description": "Pennsylvania tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Pennsylvania Get Tornadoes? Pennsylvania tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Pennsylvania?",
-    "path": "/when-is-tornado-season-in-pennsylvania/",
-    "description": "Pennsylvania tornado season by month, based on 956 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Pennsylvania? Pennsylvania tornado season by month, based on 956 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Pennsylvania Tornadoes by Month",
-    "path": "/pennsylvania-tornadoes-by-month/",
-    "description": "Monthly Pennsylvania tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Pennsylvania Tornadoes by Month Monthly Pennsylvania tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Pennsylvania",
-    "path": "/strongest-tornadoes-in-pennsylvania/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Pennsylvania’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Pennsylvania The highest tornado rating, longest recorded path, casualties, and rating caveats in Pennsylvania’s SPC historical archive."
-  },
-  {
-    "title": "Does Rhode Island Get Tornadoes?",
-    "path": "/does-rhode-island-get-tornadoes/",
-    "description": "Rhode Island tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Rhode Island Get Tornadoes? Rhode Island tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Rhode Island?",
-    "path": "/when-is-tornado-season-in-rhode-island/",
-    "description": "Rhode Island tornado season by month, based on 17 SPC records from 1972 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Rhode Island? Rhode Island tornado season by month, based on 17 SPC records from 1972 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Rhode Island Tornadoes by Month",
-    "path": "/rhode-island-tornadoes-by-month/",
-    "description": "Monthly Rhode Island tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Rhode Island Tornadoes by Month Monthly Rhode Island tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Rhode Island",
-    "path": "/strongest-tornadoes-in-rhode-island/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Rhode Island’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Rhode Island The highest tornado rating, longest recorded path, casualties, and rating caveats in Rhode Island’s SPC historical archive."
   },
   {
     "title": "Does South Carolina Get Tornadoes?",
@@ -11221,305 +7561,11 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Does South Carolina Get Tornadoes? South Carolina tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
   },
   {
-    "title": "When Is Tornado Season in South Carolina?",
-    "path": "/when-is-tornado-season-in-south-carolina/",
-    "description": "South Carolina tornado season by month, based on 1,206 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in South Carolina? South Carolina tornado season by month, based on 1,206 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "South Carolina Tornadoes by Month",
-    "path": "/south-carolina-tornadoes-by-month/",
-    "description": "Monthly South Carolina tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "South Carolina Tornadoes by Month Monthly South Carolina tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in South Carolina",
-    "path": "/strongest-tornadoes-in-south-carolina/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in South Carolina’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in South Carolina The highest tornado rating, longest recorded path, casualties, and rating caveats in South Carolina’s SPC historical archive."
-  },
-  {
-    "title": "Does South Dakota Get Tornadoes?",
-    "path": "/does-south-dakota-get-tornadoes/",
-    "description": "South Dakota tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does South Dakota Get Tornadoes? South Dakota tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in South Dakota?",
-    "path": "/when-is-tornado-season-in-south-dakota/",
-    "description": "South Dakota tornado season by month, based on 1,924 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in South Dakota? South Dakota tornado season by month, based on 1,924 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "South Dakota Tornadoes by Month",
-    "path": "/south-dakota-tornadoes-by-month/",
-    "description": "Monthly South Dakota tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "South Dakota Tornadoes by Month Monthly South Dakota tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in South Dakota",
-    "path": "/strongest-tornadoes-in-south-dakota/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in South Dakota’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in South Dakota The highest tornado rating, longest recorded path, casualties, and rating caveats in South Dakota’s SPC historical archive."
-  },
-  {
-    "title": "Does Tennessee Get Tornadoes?",
-    "path": "/does-tennessee-get-tornadoes/",
-    "description": "Tennessee tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Tennessee Get Tornadoes? Tennessee tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Tennessee?",
-    "path": "/when-is-tornado-season-in-tennessee/",
-    "description": "Tennessee tornado season by month, based on 1,392 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Tennessee? Tennessee tornado season by month, based on 1,392 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Tennessee Tornadoes by Month",
-    "path": "/tennessee-tornadoes-by-month/",
-    "description": "Monthly Tennessee tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Tennessee Tornadoes by Month Monthly Tennessee tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Tennessee",
-    "path": "/strongest-tornadoes-in-tennessee/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Tennessee’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Tennessee The highest tornado rating, longest recorded path, casualties, and rating caveats in Tennessee’s SPC historical archive."
-  },
-  {
-    "title": "Does Texas Get Tornadoes?",
-    "path": "/does-texas-get-tornadoes/",
-    "description": "Texas tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Texas Get Tornadoes? Texas tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Texas?",
-    "path": "/when-is-tornado-season-in-texas/",
-    "description": "Texas tornado season by month, based on 9,476 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Texas? Texas tornado season by month, based on 9,476 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Texas Tornadoes by Month",
-    "path": "/texas-tornadoes-by-month/",
-    "description": "Monthly Texas tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Texas Tornadoes by Month Monthly Texas tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Texas",
-    "path": "/strongest-tornadoes-in-texas/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Texas’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Texas The highest tornado rating, longest recorded path, casualties, and rating caveats in Texas’s SPC historical archive."
-  },
-  {
-    "title": "Does Utah Get Tornadoes?",
-    "path": "/does-utah-get-tornadoes/",
-    "description": "Utah tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Utah Get Tornadoes? Utah tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Utah?",
-    "path": "/when-is-tornado-season-in-utah/",
-    "description": "Utah tornado season by month, based on 137 SPC records from 1953 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Utah? Utah tornado season by month, based on 137 SPC records from 1953 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Utah Tornadoes by Month",
-    "path": "/utah-tornadoes-by-month/",
-    "description": "Monthly Utah tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Utah Tornadoes by Month Monthly Utah tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Utah",
-    "path": "/strongest-tornadoes-in-utah/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Utah’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Utah The highest tornado rating, longest recorded path, casualties, and rating caveats in Utah’s SPC historical archive."
-  },
-  {
-    "title": "Does Vermont Get Tornadoes?",
-    "path": "/does-vermont-get-tornadoes/",
-    "description": "Vermont tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Vermont Get Tornadoes? Vermont tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Vermont?",
-    "path": "/when-is-tornado-season-in-vermont/",
-    "description": "Vermont tornado season by month, based on 49 SPC records from 1953 through 2023. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Vermont? Vermont tornado season by month, based on 49 SPC records from 1953 through 2023. See the peak and year-round safety context."
-  },
-  {
-    "title": "Vermont Tornadoes by Month",
-    "path": "/vermont-tornadoes-by-month/",
-    "description": "Monthly Vermont tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Vermont Tornadoes by Month Monthly Vermont tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Vermont",
-    "path": "/strongest-tornadoes-in-vermont/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Vermont’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Vermont The highest tornado rating, longest recorded path, casualties, and rating caveats in Vermont’s SPC historical archive."
-  },
-  {
-    "title": "Does Virginia Get Tornadoes?",
-    "path": "/does-virginia-get-tornadoes/",
-    "description": "Virginia tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Virginia Get Tornadoes? Virginia tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Virginia?",
-    "path": "/when-is-tornado-season-in-virginia/",
-    "description": "Virginia tornado season by month, based on 821 SPC records from 1951 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Virginia? Virginia tornado season by month, based on 821 SPC records from 1951 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Virginia Tornadoes by Month",
-    "path": "/virginia-tornadoes-by-month/",
-    "description": "Monthly Virginia tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Virginia Tornadoes by Month Monthly Virginia tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Virginia",
-    "path": "/strongest-tornadoes-in-virginia/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Virginia’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Virginia The highest tornado rating, longest recorded path, casualties, and rating caveats in Virginia’s SPC historical archive."
-  },
-  {
     "title": "Does Washington Get Tornadoes?",
     "path": "/does-washington-get-tornadoes/",
     "description": "Washington tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
     "category": "State tornado data",
     "keywords": "Does Washington Get Tornadoes? Washington tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Washington?",
-    "path": "/when-is-tornado-season-in-washington/",
-    "description": "Washington tornado season by month, based on 134 SPC records from 1954 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Washington? Washington tornado season by month, based on 134 SPC records from 1954 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Washington Tornadoes by Month",
-    "path": "/washington-tornadoes-by-month/",
-    "description": "Monthly Washington tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Washington Tornadoes by Month Monthly Washington tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Washington",
-    "path": "/strongest-tornadoes-in-washington/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Washington’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Washington The highest tornado rating, longest recorded path, casualties, and rating caveats in Washington’s SPC historical archive."
-  },
-  {
-    "title": "Does West Virginia Get Tornadoes?",
-    "path": "/does-west-virginia-get-tornadoes/",
-    "description": "West Virginia tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does West Virginia Get Tornadoes? West Virginia tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in West Virginia?",
-    "path": "/when-is-tornado-season-in-west-virginia/",
-    "description": "West Virginia tornado season by month, based on 164 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in West Virginia? West Virginia tornado season by month, based on 164 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "West Virginia Tornadoes by Month",
-    "path": "/west-virginia-tornadoes-by-month/",
-    "description": "Monthly West Virginia tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "West Virginia Tornadoes by Month Monthly West Virginia tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in West Virginia",
-    "path": "/strongest-tornadoes-in-west-virginia/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in West Virginia’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in West Virginia The highest tornado rating, longest recorded path, casualties, and rating caveats in West Virginia’s SPC historical archive."
-  },
-  {
-    "title": "Does Wisconsin Get Tornadoes?",
-    "path": "/does-wisconsin-get-tornadoes/",
-    "description": "Wisconsin tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Wisconsin Get Tornadoes? Wisconsin tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Wisconsin?",
-    "path": "/when-is-tornado-season-in-wisconsin/",
-    "description": "Wisconsin tornado season by month, based on 1,557 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Wisconsin? Wisconsin tornado season by month, based on 1,557 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Wisconsin Tornadoes by Month",
-    "path": "/wisconsin-tornadoes-by-month/",
-    "description": "Monthly Wisconsin tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Wisconsin Tornadoes by Month Monthly Wisconsin tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Wisconsin",
-    "path": "/strongest-tornadoes-in-wisconsin/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Wisconsin’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Wisconsin The highest tornado rating, longest recorded path, casualties, and rating caveats in Wisconsin’s SPC historical archive."
-  },
-  {
-    "title": "Does Wyoming Get Tornadoes?",
-    "path": "/does-wyoming-get-tornadoes/",
-    "description": "Wyoming tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive.",
-    "category": "State tornado data",
-    "keywords": "Does Wyoming Get Tornadoes? Wyoming tornado frequency, peak month, strongest recorded rating, and historical totals from the official SPC archive."
-  },
-  {
-    "title": "When Is Tornado Season in Wyoming?",
-    "path": "/when-is-tornado-season-in-wyoming/",
-    "description": "Wyoming tornado season by month, based on 739 SPC records from 1950 through 2024. See the peak and year-round safety context.",
-    "category": "State tornado data",
-    "keywords": "When Is Tornado Season in Wyoming? Wyoming tornado season by month, based on 739 SPC records from 1950 through 2024. See the peak and year-round safety context."
-  },
-  {
-    "title": "Wyoming Tornadoes by Month",
-    "path": "/wyoming-tornadoes-by-month/",
-    "description": "Monthly Wyoming tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes.",
-    "category": "State tornado data",
-    "keywords": "Wyoming Tornadoes by Month Monthly Wyoming tornado counts from the SPC historical archive, with a chart, peak month, quietest month, and interpretation notes."
-  },
-  {
-    "title": "Strongest Tornadoes Recorded in Wyoming",
-    "path": "/strongest-tornadoes-in-wyoming/",
-    "description": "The highest tornado rating, longest recorded path, casualties, and rating caveats in Wyoming’s SPC historical archive.",
-    "category": "State tornado data",
-    "keywords": "Strongest Tornadoes Recorded in Wyoming The highest tornado rating, longest recorded path, casualties, and rating caveats in Wyoming’s SPC historical archive."
   },
   {
     "title": "Tornado Data for Every U.S. State",
@@ -11528,193 +7574,1327 @@ window.TORNADO_CONTENT_INDEX = [
     "category": "State tornado data",
     "keywords": "Tornado Data for Every U.S. State Explore 200 state tornado guides built from the official NOAA/SPC historical archive: frequency, seasonality, monthly counts, and strongest recorded ratings."
   },
-  {"title": "Winter 2026–27 U.S. Outlook: What NOAA Is Forecasting", "path": "/winter-2026-27-us-outlook/", "description": "A regional reading of NOAA's October 2026 winter outlook, including El Niño, temperature and precipitation odds, drought, and forecast limits.", "category": "Winter 2026–27 outlook", "keywords": "Winter 2026–27 U.S. Outlook: What NOAA Is Forecasting A regional reading of NOAA's October 2026 winter outlook, including El Niño, temperature and precipitation odds, drought, and forecast limits. winter weather forecast 2026 2027"},
-  {"title": "November 2026: The Run-Up to an El Niño Winter", "path": "/winter-2026-27-november-transition/", "description": "How to interpret the November-to-January outlook before meteorological winter begins, without mistaking it for a day-by-day November forecast.", "category": "Winter 2026–27 outlook", "keywords": "November 2026: The Run-Up to an El Niño Winter How to interpret the November-to-January outlook before meteorological winter begins, without mistaking it for a day-by-day November forecast. winter weather forecast 2026 2027"},
-  {"title": "December 2026 Winter Pattern: Where the Season Starts", "path": "/winter-2026-27-december-pattern/", "description": "December 2026 planning guide for the start of the 2026–27 winter outlook: southern storm track, northern warmth odds, and forecast uncertainty.", "category": "Winter 2026–27 outlook", "keywords": "December 2026 Winter Pattern: Where the Season Starts December 2026 planning guide for the start of the 2026–27 winter outlook: southern storm track, northern warmth odds, and forecast uncertainty. winter weather forecast 2026 2027"},
-  {"title": "January 2027: Cold Snaps Inside a Warm-Leaning Winter", "path": "/winter-2026-27-january-pattern/", "description": "Why a warm seasonal temperature outlook can still allow January cold waves, ice storms, and local snow during winter 2026–27.", "category": "Winter 2026–27 outlook", "keywords": "January 2027: Cold Snaps Inside a Warm-Leaning Winter Why a warm seasonal temperature outlook can still allow January cold waves, ice storms, and local snow during winter 2026–27. winter weather forecast 2026 2027"},
-  {"title": "February 2027 and the Late-Winter Pattern", "path": "/winter-2026-27-february-late-season/", "description": "How to read the late part of NOAA's 2026–27 winter outlook and watch for shifts before the February 2027 forecast becomes clearer.", "category": "Winter 2026–27 outlook", "keywords": "February 2027 and the Late-Winter Pattern How to read the late part of NOAA's 2026–27 winter outlook and watch for shifts before the February 2027 forecast becomes clearer. winter weather forecast 2026 2027"},
-  {"title": "Pacific Northwest Winter 2026–27: Warm Odds, Dry Pockets", "path": "/winter-2026-27-pacific-northwest/", "description": "NOAA's winter 2026–27 signals for Washington, Oregon, and the Northwest: warmer seasonal odds, drought concerns, and mountain snow uncertainty.", "category": "Winter 2026–27 outlook", "keywords": "Pacific Northwest Winter 2026–27: Warm Odds, Dry Pockets NOAA's winter 2026–27 signals for Washington, Oregon, and the Northwest: warmer seasonal odds, drought concerns, and mountain snow uncertainty. winter weather forecast 2026 2027"},
-  {"title": "California Winter 2026–27: Storm Track and Flood Questions", "path": "/winter-2026-27-california/", "description": "California's 2026–27 winter outlook explained: a southern wet tilt, northern warmth, mountain snow limits, and flood planning.", "category": "Winter 2026–27 outlook", "keywords": "California Winter 2026–27: Storm Track and Flood Questions California's 2026–27 winter outlook explained: a southern wet tilt, northern warmth, mountain snow limits, and flood planning. winter weather forecast 2026 2027"},
-  {"title": "Southwest Winter 2026–27: Wet Odds and Drought Relief", "path": "/winter-2026-27-southwest/", "description": "What NOAA's winter 2026–27 outlook means for Arizona, New Mexico, and the interior Southwest: wetter odds, drought, elevation, and flash floods.", "category": "Winter 2026–27 outlook", "keywords": "Southwest Winter 2026–27: Wet Odds and Drought Relief What NOAA's winter 2026–27 outlook means for Arizona, New Mexico, and the interior Southwest: wetter odds, drought, elevation, and flash floods. winter weather forecast 2026 2027"},
-  {"title": "Southern Plains Winter 2026–27: Rain, Drought, and Ice", "path": "/winter-2026-27-southern-plains/", "description": "The 2026–27 winter pattern for Texas, Oklahoma, and the southern Plains: NOAA wet odds, drought improvement, and event-scale icing risks.", "category": "Winter 2026–27 outlook", "keywords": "Southern Plains Winter 2026–27: Rain, Drought, and Ice The 2026–27 winter pattern for Texas, Oklahoma, and the southern Plains: NOAA wet odds, drought improvement, and event-scale icing risks. winter weather forecast 2026 2027"},
-  {"title": "Gulf Coast and Southeast Winter 2026–27: Wet Signal", "path": "/winter-2026-27-gulf-southeast/", "description": "NOAA's 2026–27 winter outlook for the Gulf Coast and Southeast, from wetter odds and flood exposure to uncertain cold and severe-weather events.", "category": "Winter 2026–27 outlook", "keywords": "Gulf Coast and Southeast Winter 2026–27: Wet Signal NOAA's 2026–27 winter outlook for the Gulf Coast and Southeast, from wetter odds and flood exposure to uncertain cold and severe-weather events. winter weather forecast 2026 2027"},
-  {"title": "Mid-Atlantic Winter 2026–27: Wet Odds, Snow Uncertain", "path": "/winter-2026-27-mid-atlantic/", "description": "NOAA's winter 2026–27 outlook for the Mid-Atlantic: warmer and wetter seasonal odds, coastal storms, and why snowfall remains uncertain.", "category": "Winter 2026–27 outlook", "keywords": "Mid-Atlantic Winter 2026–27: Wet Odds, Snow Uncertain NOAA's winter 2026–27 outlook for the Mid-Atlantic: warmer and wetter seasonal odds, coastal storms, and why snowfall remains uncertain. winter weather forecast 2026 2027"},
-  {"title": "Northeast Winter 2026–27: Coast, Interior, and Storm Track", "path": "/winter-2026-27-northeast/", "description": "A Northeast reading of NOAA's winter 2026–27 outlook, with East Coast wet odds, warm seasonal means, and uncertain rain–snow boundaries.", "category": "Winter 2026–27 outlook", "keywords": "Northeast Winter 2026–27: Coast, Interior, and Storm Track A Northeast reading of NOAA's winter 2026–27 outlook, with East Coast wet odds, warm seasonal means, and uncertain rain–snow boundaries. winter weather forecast 2026 2027"},
-  {"title": "Great Lakes Winter 2026–27: Warm Tilt, Local Snow", "path": "/winter-2026-27-great-lakes/", "description": "What NOAA's 2026–27 winter outlook suggests for the Great Lakes, and why a warm, sometimes dry regional signal cannot rule out lake-effect snow.", "category": "Winter 2026–27 outlook", "keywords": "Great Lakes Winter 2026–27: Warm Tilt, Local Snow What NOAA's 2026–27 winter outlook suggests for the Great Lakes, and why a warm, sometimes dry regional signal cannot rule out lake-effect snow. winter weather forecast 2026 2027"},
-  {"title": "Northern Rockies and Plains Winter 2026–27: Dry Signals", "path": "/winter-2026-27-northern-rockies-plains/", "description": "NOAA's northern Rockies and Plains winter 2026–27 outlook: warmer odds, northern mountain dryness, drought risk, and local forecast limits.", "category": "Winter 2026–27 outlook", "keywords": "Northern Rockies and Plains Winter 2026–27: Dry Signals NOAA's northern Rockies and Plains winter 2026–27 outlook: warmer odds, northern mountain dryness, drought risk, and local forecast limits. winter weather forecast 2026 2027"},
-  {"title": "Alaska Winter 2026–27: Warm Odds and Regional Dryness", "path": "/winter-2026-27-alaska/", "description": "An Alaska-focused reading of NOAA's 2026–27 winter outlook: warmer seasonal odds, drier areas, and why local hazards still vary widely.", "category": "Winter 2026–27 outlook", "keywords": "Alaska Winter 2026–27: Warm Odds and Regional Dryness An Alaska-focused reading of NOAA's 2026–27 winter outlook: warmer seasonal odds, drier areas, and why local hazards still vary widely. winter weather forecast 2026 2027"},
-  {"path":"/supercell-shear-stp-experiment/","title":"Why does 45 knots give an STP of 1.93?","description":"Follow the four factors in the supercell simulator and see what changes when the cloud base rises.","category":"Simulator experiments","keywords":"Why does 45 knots give an STP of 1.93?"},
-  {"path":"/ideal-supercell-updraft-speed/","title":"How fast can an ideal updraft rise?","description":"Compare three CAPE values and follow the square-root relationship behind ideal parcel speed.","category":"Simulator experiments","keywords":"How fast can an ideal updraft rise?"},
-  {"path":"/tornado-path-retracing-area/","title":"How much land does a retracing tornado path cover?","description":"Draw an out-and-back tornado path and compare the two passes with the land they share.","category":"Simulator experiments","keywords":"How much land does a retracing tornado path cover?"},
-  {"path":"/supercell-updraft-cross-section/","title":"Can you find the updraft in a supercell cross-section?","description":"Trace three arrows through an illustrated storm and identify which one carries air upward.","category":"Simulator experiments","keywords":"Can you find the updraft in a supercell cross-section?"},
-  {"path":"/supercell-simulation-stage-vs-time/","title":"Why can two storm illustrations look different at minute 30?","description":"Align two version 1 timelines by illustrated elapsed time and then by life-cycle stage.","category":"Simulator experiments","keywords":"Why can two storm illustrations look different at minute 30?"},
-  {"path":"/supercell-simulator-archived-sounding/","title":"How much of an archived sounding fits in six sliders?","description":"Use the May 20, 2013 Norman sounding to test which observed inputs can be transferred into the version 1 simulator.","category":"Simulator experiments","keywords":"How much of an archived sounding fits in six sliders?"},
-  {"path":"/where-do-supercells-form/","title":"Where Do Supercells Form?","description":"Find out why the Great Plains are known for supercells and how rotating thunderstorms also form in the Southeast, Canada and Australia.","category":"Supercells","keywords":"Where Do Supercells Form supercell storms"},
-  {"path":"/why-do-supercells-form/","title":"Why Do Supercells Form?","description":"Follow the four ingredients behind a supercell and see how a rising updraft turns wind shear into persistent rotation.","category":"Supercells","keywords":"Why Do Supercells Form supercell storms"},
-  {"path":"/supercells-in-southern-ontario/","title":"Supercells in Southern Ontario","description":"Yes, supercells form in Southern Ontario. See how Great Lakes breezes influence storm development, with documented cases from Toronto, Barrie and Thedford.","category":"Supercells","keywords":"Supercells in Southern Ontario supercell storms"},
-  {"path":"/do-all-supercells-produce-tornadoes/","title":"Do All Supercells Produce Tornadoes?","description":"Learn the difference between a mesocyclone and a tornado, how non-tornadic supercells cause damage, and what a hook echo can tell you.","category":"Supercells","keywords":"Do All Supercells Produce Tornadoes supercell storms"},
-  {"path":"/how-long-do-supercells-last/","title":"How Long Do Supercells Last?","description":"Some supercells last several hours. Learn what sustains them and why the lifetime of the thunderstorm differs from how long it affects your town.","category":"Supercells","keywords":"How Long Do Supercells Last supercell storms"},
-  {"path":"/noreasters/miller-a-vs-miller-b/","title":"Miller A vs. Miller B nor’easters: where does the second low come from?","description":"Follow where the first low forms and when a coastal low takes over in a Miller A or Miller B snowstorm.","category":"Nor’easters","keywords":"Miller A vs. Miller B nor’easters: where does the second low come from"},
-  {"path":"/noreasters/bombogenesis/","title":"When does a nor’easter qualify as a bomb cyclone?","description":"Calculate the latitude-adjusted pressure drop for bombogenesis and compare it with the verified February 2026 Northeast blizzard.","category":"Nor’easters","keywords":"When does a nor’easter qualify as a bomb cyclone"},
-  {"path":"/noreasters/snowfall-exceedance-probability/","title":"What does a 30% chance of six inches of nor’easter snow mean?","description":"Interpret a probabilistic snowfall threshold, compare two thresholds at one point and keep the forecast time window straight.","category":"Nor’easters","keywords":"What does a 30% chance of six inches of nor’easter snow mean"},
-  {"path":"/noreasters/ground-blizzard/","title":"When does a nor’easter become a ground blizzard?","description":"Read a blizzard observation timeline and learn how blowing snow can continue after the snowfall ends.","category":"Nor’easters","keywords":"When does a nor’easter become a ground blizzard"},
-  {"path":"/noreasters/local-impact-2026/","title":"Will a nor’easter affect me in 2026? A local forecast walkthrough","description":"Find the official hourly forecast and winter alerts for your town in the US or Canada, then check when wind, snow or coastal flooding could affect you.","category":"Nor’easters","keywords":"Will a nor’easter affect me in 2026 A local forecast walkthrough"},
-  {"path":"/noreasters/el-nino-and-snowfall/","title":"Does El Niño mean more nor’easters or more snow?","description":"See what NOAA snowfall composites show about El Niño in the Mid-Atlantic and northern New England, and how to interpret them for nor’easters.","category":"Nor’easters","keywords":"Does El Niño mean more nor’easters or more snow"},
-  {"path":"/noreasters/rhode-island-blizzard-2026/","title":"What snowfall record did the February 2026 Rhode Island blizzard set?","description":"Trace the certified 37.9-inch Rhode Island snowfall record to the T. F. Green airport observer and compare it with local blizzard observations.","category":"Nor’easters","keywords":"What snowfall record did the February 2026 Rhode Island blizzard set"},
-  {"path":"/atmospheric-science/cape-integration-problems/","title":"CAPE integration practice with a three-level sounding","description":"Calculate CAPE by integrating a piecewise-linear buoyancy profile. Work six problems with hints and step-by-step solutions.","category":"Atmospheric Science","keywords":"CAPE integration practice with a three-level sounding"},
-  {"path":"/atmospheric-science/parcel-buoyancy/","title":"How do you calculate parcel buoyancy using virtual temperature?","description":"Use the parcel and environment virtual temperatures to calculate buoyant acceleration with units and a sign convention.","category":"Atmospheric Science","keywords":"How do you calculate parcel buoyancy using virtual temperature"},
-  {"path":"/atmospheric-science/inverse-cape-problems/","title":"How much CAPE would an ideal parcel need for a target updraft?","description":"Invert the ideal parcel speed equation to calculate how much CAPE corresponds to a target vertical speed, then practice with six problems.","category":"Atmospheric Science","keywords":"How much CAPE would an ideal parcel need for a target updraft"},
-  {"path":"/atmospheric-science/cape-updraft-sensitivity/","title":"How sensitive is ideal updraft speed to a small CAPE error?","description":"Measure how ideal updraft speed changes with CAPE, verify the derivative against the simulator, and solve three transfer problems.","category":"Atmospheric Science","keywords":"How sensitive is ideal updraft speed to a small CAPE error"},
-  {"path":"/atmospheric-science/storm-contingency-table-problems/","title":"How do you build a contingency table for a supercell forecast?","description":"Build the four cells of a supercell forecast contingency table, then practice matching forecast windows, observations and event thresholds.","category":"Atmospheric Science","keywords":"How do you build a contingency table for a supercell forecast"},
-  {"path":"/atmospheric-science/","title":"Atmospheric science practice and storm physics","description":"Work through meteorology calculations, simulator experiments and forecast verification with step-by-step exercises.","category":"Atmospheric Science","keywords":"Atmospheric science practice and storm physics"},
-  {"path":"/noreasters/east-coast-formation/","title":"Why do nor’easters form off the East Coast?","description":"Nor’easters often form near the East Coast because cold continental air sits close to much warmer Atlantic air.","category":"Nor’easters","keywords":"Why do nor’easters form off the East Coast"},
-  {"path":"/noreasters/hurricane-vs-noreaster/","title":"How is a nor’easter different from a hurricane on a weather map?","description":"A nor’easter typically has fronts and feeds on horizontal temperature contrasts.","category":"Nor’easters","keywords":"How is a nor’easter different from a hurricane on a weather map"},
-  {"path":"/noreasters/rain-only-storms/","title":"Can a nor’easter bring only rain?","description":"Yes.","category":"Nor’easters","keywords":"Can a nor’easter bring only rain"},
-  {"path":"/noreasters/low-and-high-snowfall/","title":"How do I read low-end and high-end nor’easter snow forecasts?","description":"Low- and high-end maps show amounts near the lower and upper tails of the snowfall distribution.","category":"Nor’easters","keywords":"How do I read low-end and high-end nor’easter snow forecasts"},
-  {"path":"/noreasters/rain-to-snow-timing/","title":"When will rain turn to snow during a nor’easter?","description":"Rain can turn to snow when the melting layer becomes too shallow or cool to melt flakes completely on their way down.","category":"Nor’easters","keywords":"When will rain turn to snow during a nor’easter"},
-  {"path":"/noreasters/winter-storm-severity-index/","title":"How do I read the Winter Storm Severity Index during a nor’easter?","description":"Use the Winter Storm Severity Index to see where a forecast storm could cause disruption and which ingredient drives it.","category":"Nor’easters","keywords":"How do I read the Winter Storm Severity Index during a nor’easter"},
-  {"path":"/atmospheric-science/cin-integration-problems/","title":"How do you calculate convective inhibition from negative buoyancy?","description":"Calculate signed CIN by integrating negative buoyancy along the parcel ascent below its level of free convection.","category":"Atmospheric Science","keywords":"How do you calculate convective inhibition from negative buoyancy"},
-  {"path":"/atmospheric-science/lfc-el-interpolation/","title":"How do you locate an LFC or equilibrium level between sounding levels?","description":"An LFC candidate lies where parcel buoyancy changes from negative to positive.","category":"Atmospheric Science","keywords":"How do you locate an LFC or equilibrium level between sounding levels"},
-  {"path":"/atmospheric-science/elevated-vs-surface-cape/","title":"Why do surface-based and elevated CAPE disagree on the same sounding?","description":"CAPE depends on which parcel you lift.","category":"Atmospheric Science","keywords":"Why do surface-based and elevated CAPE disagree on the same sounding"},
-  {"path":"/atmospheric-science/lcl-height-problems/","title":"Lifting condensation level height exercises with dewpoint spread","description":"For a near-surface parcel, estimate the lifted condensation level height above its starting level by multiplying the air temperature minus dewpoint by about 125 m per degree Celsius.","category":"Atmospheric Science","keywords":"Lifting condensation level height exercises with dewpoint spread"},
-  {"path":"/atmospheric-science/brunt-vaisala-frequency/","title":"What does the Brunt–Väisälä frequency tell you about a storm’s cap?","description":"The dry Brunt–Väisälä frequency describes how rapidly a displaced air parcel oscillates in a stably stratified layer.","category":"Atmospheric Science","keywords":"What does the Brunt–Väisälä frequency tell you about a storm’s cap"},
-  {"path":"/atmospheric-science/lifted-index-problems/","title":"Lifted Index practice problems using 500 hPa temperatures","description":"The Lifted Index subtracts the temperature of a lifted parcel at 500 hPa from the surrounding air temperature at 500 hPa.","category":"Atmospheric Science","keywords":"Lifted Index practice problems using 500 hPa temperatures"},
-  {"path":"/atmospheric-science/detection-false-alarm-problems/","title":"Probability of detection vs. false alarm ratio: storm exercises","description":"Probability of detection is the share of observed events you caught.","category":"Atmospheric Science","keywords":"Probability of detection vs. false alarm ratio: storm exercises"},
-  {"path":"/atmospheric-science/critical-success-index/","title":"How do you calculate the critical success index for rare storms?","description":"The critical success index measures how many forecast or observed storm events were matched hits.","category":"Atmospheric Science","keywords":"How do you calculate the critical success index for rare storms"},
-  {"path":"/atmospheric-science/brier-score-problems/","title":"Brier score practice for probabilistic supercell forecasts","description":"Calculate the Brier score by averaging the squared difference between the forecast probability and the binary observation.","category":"Atmospheric Science","keywords":"Brier score practice for probabilistic supercell forecasts"},
-  {"path":"/atmospheric-science/reliability-diagram-storms/","title":"How do you read a reliability diagram for storm probabilities?","description":"A reliability diagram plots the average forecast probability on the horizontal axis and the observed frequency on the vertical axis.","category":"Atmospheric Science","keywords":"How do you read a reliability diagram for storm probabilities"},
-  {"path":"/atmospheric-science/updraft-error-metrics-problems/","title":"Mean bias, MAE and RMSE practice with simulated updraft speeds","description":"Mean bias tells you the signed average error.","category":"Atmospheric Science","keywords":"Mean bias, MAE and RMSE practice with simulated updraft speeds"},
-  {"path":"/atmospheric-science/storm-fractions-skill-score/","title":"How does the fractions skill score credit a near-miss storm location?","description":"The fractions skill score compares the fraction of cells with an event around each grid point.","category":"Atmospheric Science","keywords":"How does the fractions skill score credit a near-miss storm location"},
-  {"path":"/atmospheric-science/brier-skill-problems/","title":"How do you calculate Brier skill relative to climatology?","description":"Brier skill score expresses the reduction in Brier score relative to a reference forecast.","category":"Atmospheric Science","keywords":"How do you calculate Brier skill relative to climatology"},
-  {"path":"/atmospheric-science/wind-components-problems/","title":"How do you convert meteorological wind direction into u and v?","description":"For wind speed S and meteorological direction θ, use u = −S sin θ and v = −S cos θ.","category":"Atmospheric Science","keywords":"How do you convert meteorological wind direction into u and v"},
-  {"path":"/atmospheric-science/bulk-shear-vector-problems/","title":"Bulk wind shear vector practice for a turning wind profile","description":"Compute bulk wind shear by subtracting the bottom wind vector from the top wind vector.","category":"Atmospheric Science","keywords":"Bulk wind shear vector practice for a turning wind profile"},
-  {"path":"/atmospheric-science/bulk-shear-vs-shear-rate/","title":"What is the difference between bulk shear and shear rate?","description":"Bulk shear describes the vector change across a layer in m/s.","category":"Atmospheric Science","keywords":"What is the difference between bulk shear and shear rate"},
-  {"path":"/atmospheric-science/storm-relative-inflow-problems/","title":"How do you calculate storm-relative inflow from ground-relative wind?","description":"Subtract the storm-motion vector from the ground-relative wind to see how air flows in the storm’s moving frame.","category":"Atmospheric Science","keywords":"How do you calculate storm-relative inflow from ground-relative wind"},
-  {"path":"/atmospheric-science/height-weighted-mean-wind/","title":"How do you calculate mean wind through an unevenly sampled layer?","description":"Estimate a height-mean wind by averaging each pair of adjacent wind measurements, multiplying by that interval’s thickness and dividing the sum by the total depth.","category":"Atmospheric Science","keywords":"How do you calculate mean wind through an unevenly sampled layer"},
-  {"path":"/atmospheric-science/bunkers-storm-motion/","title":"How does the Bunkers method estimate right-moving supercell motion?","description":"The Bunkers method places a right-moving supercell on the right side of the deep shear vector by adding a perpendicular offset to a deep-layer mean wind.","category":"Atmospheric Science","keywords":"How does the Bunkers method estimate right-moving supercell motion"},
-  {"path":"/atmospheric-science/radar-scan-displacement/","title":"How far will a moving supercell travel between two radar scans?","description":"Multiply storm velocity by time to estimate displacement between radar scans.","category":"Atmospheric Science","keywords":"How far will a moving supercell travel between two radar scans"},
-  {"path":"/atmospheric-science/storm-track-heading-error/","title":"How does storm-motion error shift a supercell track forecast?","description":"For equal travel distances and an angular track error, cross-track miss distance is the travel distance times the sine of the heading difference.","category":"Atmospheric Science","keywords":"How does storm-motion error shift a supercell track forecast"},
-  {"path":"/atmospheric-science/inflow-air-density/","title":"How do you calculate the density of a warm inflow parcel?","description":"Calculate dry-air density by dividing pressure in pascals by the dry-air gas constant times absolute temperature.","category":"Atmospheric Science","keywords":"How do you calculate the density of a warm inflow parcel"},
-  {"path":"/atmospheric-science/hydrostatic-pressure-problems/","title":"Hydrostatic pressure practice problems for a storm sounding","description":"In hydrostatic balance, pressure drops with height because each level supports the air above it.","category":"Atmospheric Science","keywords":"Hydrostatic pressure practice problems for a storm sounding"},
-  {"path":"/atmospheric-science/hypsometric-thickness/","title":"How do you find layer thickness with the hypsometric equation?","description":"The hypsometric equation estimates the vertical distance between two pressure surfaces from their pressure ratio and the layer’s mean virtual temperature.","category":"Atmospheric Science","keywords":"How do you find layer thickness with the hypsometric equation"},
-  {"path":"/atmospheric-science/potential-temperature-problems/","title":"Potential temperature practice problems with dry parcels","description":"Potential temperature is the temperature a parcel would attain if brought dry adiabatically to a reference pressure, usually 1,000 hPa.","category":"Atmospheric Science","keywords":"Potential temperature practice problems with dry parcels"},
-  {"path":"/atmospheric-science/virtual-temperature/","title":"How much does water vapor change a parcel’s virtual temperature?","description":"Virtual temperature is the dry-air temperature that gives the same density as moist air at the same pressure.","category":"Atmospheric Science","keywords":"How much does water vapor change a parcel’s virtual temperature"},
-  {"path":"/atmospheric-science/mixing-ratio-specific-humidity/","title":"Mixing ratio vs. specific humidity: conversion exercises","description":"Mixing ratio uses dry-air mass in the denominator.","category":"Atmospheric Science","keywords":"Mixing ratio vs. specific humidity: conversion exercises"},
-  {"path":"/atmospheric-science/relative-humidity-warming/","title":"Why does relative humidity change when a parcel warms?","description":"At fixed vapor pressure, warming increases the saturation vapor pressure and reduces relative humidity.","category":"Atmospheric Science","keywords":"Why does relative humidity change when a parcel warms"},
-  {"path":"/atmospheric-science/parcel-lapse-rate-problems/","title":"Dry vs. moist adiabatic lapse-rate practice problems","description":"Use the dry adiabatic rate up to saturation and a moist rate for the saturated part of ascent.","category":"Atmospheric Science","keywords":"Dry vs. moist adiabatic lapse-rate practice problems"},
-  {"path":"/atmospheric-science/horizontal-vorticity-from-shear/","title":"How does horizontal wind shear create horizontal vorticity?","description":"A wind that varies with height can have horizontal vorticity even in a horizontally uniform environment.","category":"Atmospheric Science","keywords":"How does horizontal wind shear create horizontal vorticity"},
-  {"path":"/atmospheric-science/vertical-vorticity-problems/","title":"Vertical vorticity from a wind grid: finite-difference exercises","description":"Estimate vertical vorticity on a wind grid by subtracting the northward derivative of eastward wind from the eastward derivative of northward wind.","category":"Atmospheric Science","keywords":"Vertical vorticity from a wind grid: finite-difference exercises"},
-  {"path":"/atmospheric-science/updraft-vorticity-tilting/","title":"How does a tilted updraft turn horizontal vorticity upward?","description":"Tilting changes vertical vorticity when horizontal vorticity crosses a horizontal gradient of updraft speed.","category":"Atmospheric Science","keywords":"How does a tilted updraft turn horizontal vorticity upward"},
-  {"path":"/atmospheric-science/vortex-stretching-problems/","title":"Vortex stretching practice using an updraft velocity gradient","description":"Stretching can amplify existing vertical vorticity when upward velocity increases with height.","category":"Atmospheric Science","keywords":"Vortex stretching practice using an updraft velocity gradient"},
-  {"path":"/atmospheric-science/circulation-around-updraft/","title":"How do you estimate circulation around a rotating updraft?","description":"Circulation is the line integral of velocity along a closed loop.","category":"Atmospheric Science","keywords":"How do you estimate circulation around a rotating updraft"},
-  {"path":"/atmospheric-science/streamwise-vorticity-problems/","title":"Streamwise vs. crosswise vorticity: vector projection problems","description":"Streamwise vorticity is the projection of horizontal vorticity onto the direction the air moves in the reference frame you choose.","category":"Atmospheric Science","keywords":"Streamwise vs. crosswise vorticity: vector projection problems"},
-  {"path":"/atmospheric-science/perturbation-pressure-acceleration/","title":"How does a pressure perturbation accelerate air inside a supercell?","description":"A perturbation pressure gradient accelerates air toward lower perturbation pressure.","category":"Atmospheric Science","keywords":"How does a pressure perturbation accelerate air inside a supercell"},
-  {"path":"/atmospheric-science/splitting-supercell-motion/","title":"Why can a splitting supercell move away from the mean wind?","description":"Supercell splits can diverge from the mean wind because the organized updrafts propagate relative to the ambient flow.","category":"Atmospheric Science","keywords":"Why can a splitting supercell move away from the mean wind"},
-  {"path":"/atmospheric-science/stp-lcl-sweep/","title":"How do LCL height limits change the fixed-layer STP in the simulator?","description":"In TornadoSim’s fixed-layer significant tornado parameter, the cloud-base factor decreases linearly between 1,000 and 2,000 m AGL.","category":"Atmospheric Science","keywords":"How do LCL height limits change the fixed-layer STP in the simulator"},
-  {"path":"/atmospheric-science/fixed-layer-stp-helicity-problems/","title":"Fixed-layer STP practice with low-level storm-relative helicity","description":"Hold the other fixed-layer STP factors at one and the index becomes the 0–1 km storm-relative helicity divided by 150 m²/s².","category":"Atmospheric Science","keywords":"Fixed-layer STP practice with low-level storm-relative helicity"},
-  {"path":"/atmospheric-science/stp-shear-cutoff-knots/","title":"What happens at the knot-to-metre-per-second STP shear cutoff?","description":"Use metres per second when comparing shear to the simulator’s 12.5 m/s lower threshold.","category":"Atmospheric Science","keywords":"What happens at the knot-to-metre-per-second STP shear cutoff"},
-  {"path":"/atmospheric-science/matched-stp-environments/","title":"Can two environments have the same STP and different ideal updraft speeds?","description":"Two environments can share a fixed-layer STP while having different CAPE.","category":"Atmospheric Science","keywords":"Can two environments have the same STP and different ideal updraft speeds"},
-  {"path":"/atmospheric-science/cape-shear-factorial-lab/","title":"How do you build a two-factor supercell simulation experiment?","description":"A two-factor experiment changes two inputs across matched levels.","category":"Atmospheric Science","keywords":"How do you build a two-factor supercell simulation experiment"},
-  {"path":"/atmospheric-science/missing-sounding-inputs/","title":"How do you reproduce a simulator result from a sounding with missing inputs?","description":"Reproducing a fixed-layer STP requires all four inputs and their layer definitions.","category":"Atmospheric Science","keywords":"How do you reproduce a simulator result from a sounding with missing inputs"},
-  {"path":"/atmospheric-science/latent-heat-condensation/","title":"How much latent heat is released as water condenses inside an updraft?","description":"Condensation releases approximately the condensate mass times the latent heat of vaporization.","category":"Atmospheric Science","keywords":"How much latent heat is released as water condenses inside an updraft"},
-  {"path":"/atmospheric-science/cloud-water-content-problems/","title":"Cloud liquid-water content practice from droplet size and number","description":"Cloud liquid-water content is the total mass of droplets per cubic metre of air.","category":"Atmospheric Science","keywords":"Cloud liquid-water content practice from droplet size and number"},
-  {"path":"/atmospheric-science/hailstone-suspension/","title":"When can an updraft suspend a falling hailstone?","description":"A hailstone is momentarily suspended relative to the ground when rising air exactly balances its fall speed relative to the air.","category":"Atmospheric Science","keywords":"When can an updraft suspend a falling hailstone"},
-  {"path":"/atmospheric-science/precipitation-loading-problems/","title":"How does precipitation loading change updraft acceleration?","description":"Suspended condensate adds weight to an ascending parcel.","category":"Atmospheric Science","keywords":"How does precipitation loading change updraft acceleration"},
-  {"path":"/atmospheric-science/evaporative-downdraft-cooling/","title":"How much cooling can evaporating rain produce in a downdraft?","description":"Evaporating rain takes energy from the surrounding air and can cool a downdraft.","category":"Atmospheric Science","keywords":"How much cooling can evaporating rain produce in a downdraft"},
-  {"path":"/atmospheric-science/rain-rate-integration-problems/","title":"How do you calculate radar-rain accumulation from uneven time steps?","description":"Convert each radar rainfall rate to accumulated depth by multiplying by the duration it represents.","category":"Atmospheric Science","keywords":"How do you calculate radar-rain accumulation from uneven time steps"},
-  {"path":"/atmospheric-science/precipitable-water-integral/","title":"How do you estimate precipitable water from a humidity profile?","description":"Precipitable water is the water-vapor mass in a column per unit area, expressed as the liquid depth if all of it condensed.","category":"Atmospheric Science","keywords":"How do you estimate precipitable water from a humidity profile"},
-  {"path":"/atmospheric-science/snowpack-density-problems/","title":"How do you convert snow water equivalent to snowpack density?","description":"Divide snow water equivalent by snow depth and multiply by liquid water density to find mean snowpack density.","category":"Atmospheric Science","keywords":"How do you convert snow water equivalent to snowpack density"},
-  {"path":"/atmospheric-science/dbz-to-linear-reflectivity/","title":"How do you convert radar reflectivity from dBZ to linear Z?","description":"A difference of 10 dBZ corresponds to a factor of ten in linear radar reflectivity Z.","category":"Atmospheric Science","keywords":"How do you convert radar reflectivity from dBZ to linear Z"},
-  {"path":"/atmospheric-science/radial-velocity-problems/","title":"Doppler radial velocity practice with a moving supercell","description":"Doppler radial velocity is the component of target motion along the line from the radar to the target.","category":"Atmospheric Science","keywords":"Doppler radial velocity practice with a moving supercell"},
-  {"path":"/atmospheric-science/velocity-folding-problems/","title":"Velocity folding exercises: how do you unwrap a Doppler measurement?","description":"A Doppler velocity outside the measurable interval wraps by multiples of twice the Nyquist velocity.","category":"Atmospheric Science","keywords":"Velocity folding exercises: how do you unwrap a Doppler measurement"},
-  {"path":"/atmospheric-science/radar-beam-width/","title":"How wide is a radar beam when it reaches a distant supercell?","description":"Radar beam width increases with range.","category":"Atmospheric Science","keywords":"How wide is a radar beam when it reaches a distant supercell"},
-  {"path":"/atmospheric-science/radar-beam-height-problems/","title":"How high is the radar beam above a storm at 100 km?","description":"Estimate the height of a low-elevation radar beam using both its elevation angle and the curvature of an effective Earth.","category":"Atmospheric Science","keywords":"How high is the radar beam above a storm at 100 km"},
-  {"path":"/atmospheric-science/velocity-couplet-rotation/","title":"How is supercell rotation estimated from an inbound–outbound velocity pair?","description":"Half the difference between paired outbound and inbound Doppler velocities provides a simple radial rotation proxy in a velocity couplet.","category":"Atmospheric Science","keywords":"How is supercell rotation estimated from an inbound–outbound velocity pair"},
-  {"path":"/atmospheric-science/differential-reflectivity-problems/","title":"Differential reflectivity practice: what does positive ZDR mean?","description":"Differential reflectivity ZDR compares horizontal and vertical linear radar reflectivity.","category":"Atmospheric Science","keywords":"Differential reflectivity practice: what does positive ZDR mean"},
-  {"path":"/atmospheric-science/averaging-reflectivity-lab/","title":"Why does averaging radar dBZ directly change the answer?","description":"To average physical radar reflectivities, convert dBZ to linear Z, average the linear values, then convert back.","category":"Atmospheric Science","keywords":"Why does averaging radar dBZ directly change the answer"},
-  {"path":"/noreasters/great-blizzard-1888/","title":"What did observers actually measure in the Great Blizzard of 1888?","description":"Albany’s National Weather Service office lists 46.7 inches of snowfall during the Blizzard of 1888.","category":"Nor’easters","keywords":"What did observers actually measure in the Great Blizzard of 1888"},
-  {"path":"/noreasters/ash-wednesday-1962/","title":"Why did the Ash Wednesday nor’easter of 1962 flood Delaware for days?","description":"Delaware flooded repeatedly because the Ash Wednesday storm lingered offshore through five high tides.","category":"Nor’easters","keywords":"Why did the Ash Wednesday nor’easter of 1962 flood Delaware for days"},
-  {"path":"/noreasters/boston-blizzard-1978/","title":"Why did the Blizzard of 1978 strand drivers around Boston?","description":"In February 1978, heavy snow and wind reduced visibility on Boston-area highways while many drivers were still on the road.","category":"Nor’easters","keywords":"Why did the Blizzard of 1978 strand drivers around Boston"},
-  {"path":"/noreasters/blizzard-1996/","title":"Where did the Blizzard of 1996 leave its heaviest snow?","description":"During the Blizzard of 1996, heavy bands crossed the central Appalachians and the Mid-Atlantic.","category":"Nor’easters","keywords":"Where did the Blizzard of 1996 leave its heaviest snow"},
-  {"path":"/noreasters/presidents-day-2003/","title":"Did the 2003 Presidents’ Day storm set a Baltimore snow record?","description":"The February 2003 Presidents’ Day storm set a then-record four-day snowfall total of 28.2 inches at Baltimore/Washington International Airport, according to the contemporaneous NWS report.","category":"Nor’easters","keywords":"Did the 2003 Presidents’ Day storm set a Baltimore snow record"},
-  {"path":"/noreasters/january-blizzard-2016/","title":"What made the January 2016 nor’easter so disruptive across the Mid-Atlantic?","description":"The January 2016 Northeast blizzard disrupted highways, airports and transit because heavy snow and high winds hit a densely traveled region.","category":"Nor’easters","keywords":"What made the January 2016 nor’easter so disruptive across the Mid-Atlantic"},
-  {"path":"/atmospheric-science/surface-sensible-heat-flux/","title":"How do you calculate sensible heat flux beneath a developing storm?","description":"The bulk sensible heat equation estimates the upward transfer from the surface to the air.","category":"Atmospheric Science","keywords":"How do you calculate sensible heat flux beneath a developing storm"},
-  {"path":"/atmospheric-science/latent-flux-evaporation-problems/","title":"How much evaporation does a given latent heat flux represent?","description":"Divide the time-integrated latent heat flux by the latent heat per kilogram of water to estimate how much water evaporated per unit area.","category":"Atmospheric Science","keywords":"How much evaporation does a given latent heat flux represent"},
-  {"path":"/atmospheric-science/mixed-layer-heating/","title":"How fast can surface heating warm a well-mixed boundary layer?","description":"A slab energy budget estimates how fast surface sensible heat would warm a well-mixed boundary layer of fixed depth.","category":"Atmospheric Science","keywords":"How fast can surface heating warm a well-mixed boundary layer"},
-  {"path":"/atmospheric-science/bowen-ratio-problems/","title":"What does a surface Bowen ratio tell you about storm inflow?","description":"The Bowen ratio is sensible heat flux divided by latent heat flux.","category":"Atmospheric Science","keywords":"What does a surface Bowen ratio tell you about storm inflow"},
-  {"path":"/atmospheric-science/surface-albedo-heating/","title":"How does reflectivity of the ground affect absorbed sunlight before convection?","description":"A surface with lower albedo absorbs more incoming sunlight when the incident shortwave flux is the same.","category":"Atmospheric Science","keywords":"How does reflectivity of the ground affect absorbed sunlight before convection"},
-  {"path":"/atmospheric-science/vapor-flux-problems/","title":"How do you estimate moisture flux through a storm inflow boundary?","description":"Estimate water-vapor transport through a storm inflow face by multiplying density, specific humidity, normal wind speed and face area.","category":"Atmospheric Science","keywords":"How do you estimate moisture flux through a storm inflow boundary"},
-  {"path":"/atmospheric-science/smoke-mixed-layer-dilution/","title":"How does turbulent mixing dilute smoke in a deepening mixed layer?","description":"Mixing a fixed smoke mass into a deeper layer lowers its mean concentration when the added air is clean.","category":"Atmospheric Science","keywords":"How does turbulent mixing dilute smoke in a deepening mixed layer"},
-  {"path":"/atmospheric-science/storm-runoff-volume-problems/","title":"How do you calculate runoff volume after supercell rainfall?","description":"Multiply rainfall depth by watershed area to find rain volume.","category":"Atmospheric Science","keywords":"How do you calculate runoff volume after supercell rainfall"},
-  {"path":"/atmospheric-science/pressure-gradient-acceleration/","title":"How do you calculate the horizontal pressure-gradient force per unit mass?","description":"Horizontal pressure-gradient acceleration points from higher toward lower pressure and is proportional to the pressure change per metre.","category":"Atmospheric Science","keywords":"How do you calculate the horizontal pressure-gradient force per unit mass"},
-  {"path":"/atmospheric-science/geostrophic-wind-problems/","title":"Geostrophic wind problems from a height contour map","description":"On a constant-pressure map, geostrophic wind blows parallel to height contours when Coriolis and the horizontal geopotential gradient are in balance.","category":"Atmospheric Science","keywords":"Geostrophic wind problems from a height contour map"},
-  {"path":"/atmospheric-science/storm-rossby-number/","title":"When can a storm-scale model neglect Earth’s rotation?","description":"The Rossby number compares inertial acceleration with Coriolis acceleration.","category":"Atmospheric Science","keywords":"When can a storm-scale model neglect Earth’s rotation"},
-  {"path":"/atmospheric-science/temperature-advection-problems/","title":"How do you calculate horizontal temperature advection?","description":"Horizontal temperature advection is the negative dot product of horizontal wind and the horizontal temperature gradient.","category":"Atmospheric Science","keywords":"How do you calculate horizontal temperature advection"},
-  {"path":"/atmospheric-science/convergence-and-ascent/","title":"What does the continuity equation predict above low-level convergence?","description":"In incompressible flow, horizontal convergence makes vertical velocity increase with height.","category":"Atmospheric Science","keywords":"What does the continuity equation predict above low-level convergence"},
-  {"path":"/atmospheric-science/density-current-speed-problems/","title":"How do you estimate a gust front’s density-current speed?","description":"An idealized cold-pool gust front can be scaled as c = Fr√(g′h).","category":"Atmospheric Science","keywords":"How do you estimate a gust front’s density-current speed"},
-  {"path":"/atmospheric-science/baroclinic-vorticity-generation/","title":"Why does baroclinicity generate vorticity along storm outflow?","description":"Baroclinic vorticity production occurs when pressure and density gradients point in different directions.","category":"Atmospheric Science","keywords":"Why does baroclinicity generate vorticity along storm outflow"},
-  {"path":"/atmospheric-science/gradient-richardson-number-problems/","title":"Gradient Richardson number practice for a sheared inflow layer","description":"The gradient Richardson number compares stabilizing stratification with vertical wind shear.","category":"Atmospheric Science","keywords":"Gradient Richardson number practice for a sheared inflow layer"},
-  {"path":"/atmospheric-science/courant-number-problems/","title":"CFL condition practice for one-dimensional storm advection","description":"For the explicit one-dimensional first-order upwind advection exercise, keep the Courant number ","category":"Atmospheric Science","keywords":"CFL condition practice for one-dimensional storm advection"},
-  {"path":"/atmospheric-science/upwind-moisture-advection/","title":"How does an upwind scheme move a moisture pulse?","description":"An explicit upwind step replaces part of a cell’s old value with the upstream cell’s value.","category":"Atmospheric Science","keywords":"How does an upwind scheme move a moisture pulse"},
-  {"path":"/atmospheric-science/pressure-gradient-stencil-problems/","title":"Central-difference practice using a storm pressure field","description":"A centered difference estimates the gradient at a grid point from samples on either side of that point.","category":"Atmospheric Science","keywords":"Central-difference practice using a storm pressure field"},
-  {"path":"/atmospheric-science/explicit-cloud-diffusion/","title":"How does an explicit diffusion step smooth a modeled cloud field?","description":"An explicit diffusion step moves a modeled scalar toward the average of its neighboring values.","category":"Atmospheric Science","keywords":"How does an explicit diffusion step smooth a modeled cloud field"},
-  {"path":"/atmospheric-science/euler-parcel-drag-problems/","title":"Euler time stepping for a rising parcel with drag: worksheet","description":"Explicit Euler integration updates parcel speed by adding the current acceleration times the time step.","category":"Atmospheric Science","keywords":"Euler time stepping for a rising parcel with drag: worksheet"},
-  {"path":"/atmospheric-science/midpoint-parcel-integration/","title":"Does a midpoint time step improve a parcel trajectory?","description":"A midpoint step samples acceleration halfway through the interval.","category":"Atmospheric Science","keywords":"Does a midpoint time step improve a parcel trajectory"},
-  {"path":"/atmospheric-science/wind-interpolation-problems/","title":"Linear interpolation exercises for wind on model levels","description":"Linear interpolation estimates wind between model levels by weighting the measured change according to the fraction of the height interval.","category":"Atmospheric Science","keywords":"Linear interpolation exercises for wind on model levels"},
-  {"path":"/atmospheric-science/grid-convergence-order/","title":"How do you measure numerical convergence in a storm simulation?","description":"Estimate convergence order by comparing a consistent error metric as grid spacing decreases.","category":"Atmospheric Science","keywords":"How do you measure numerical convergence in a storm simulation"},
-  {"path":"/atmospheric-science/warm-bubble-initialization/","title":"How do you initialize a warm bubble in an idealized supercell model?","description":"An idealized warm bubble initializes buoyancy by adding a smooth potential-temperature perturbation around a chosen centre.","category":"Atmospheric Science","keywords":"How do you initialize a warm bubble in an idealized supercell model"},
-  {"path":"/atmospheric-science/updraft-grid-resolution/","title":"How many grid cells resolve a simulated supercell updraft?","description":"Divide the physical width of an updraft by grid spacing to estimate how many nominal cells span it.","category":"Atmospheric Science","keywords":"How many grid cells resolve a simulated supercell updraft"},
-  {"path":"/atmospheric-science/supercell-grid-memory/","title":"How much memory does a three-dimensional supercell grid require?","description":"Raw grid memory equals the number of cells times the number of stored fields times bytes per field value.","category":"Atmospheric Science","keywords":"How much memory does a three-dimensional supercell grid require"},
-  {"path":"/atmospheric-science/storm-boundary-interaction/","title":"How soon can a supercell interact with a simulation boundary?","description":"A distance divided by storm speed gives a practical estimate of when a simulated storm reaches a boundary.","category":"Atmospheric Science","keywords":"How soon can a supercell interact with a simulation boundary"},
-  {"path":"/atmospheric-science/model-output-sampling/","title":"Why do saved output times change estimated storm peak intensity?","description":"Coarse output intervals can miss the strongest simulated updraft even when the model integrates every event internally.","category":"Atmospheric Science","keywords":"Why do saved output times change estimated storm peak intensity"},
-  {"path":"/atmospheric-science/updraft-centroid-tracking/","title":"How do you track an updraft centroid in model output?","description":"Find an updraft centroid by averaging the positions of cells assigned to the updraft.","category":"Atmospheric Science","keywords":"How do you track an updraft centroid in model output"},
-  {"path":"/atmospheric-science/model-water-budget/","title":"How do you check water-mass conservation in a cloud model?","description":"Check water conservation by comparing simulated final mass with initial mass plus gains minus losses.","category":"Atmospheric Science","keywords":"How do you check water-mass conservation in a cloud model"},
-  {"path":"/atmospheric-science/shear-sweep-storm-persistence/","title":"How does changing wind shear alter idealized storm organization at fixed buoyancy?","description":"To isolate wind shear in an idealized storm experiment, keep the buoyancy profile and other model choices fixed and change only the prescribed shear.","category":"Atmospheric Science","keywords":"How does changing wind shear alter idealized storm organization at fixed buoyancy"},
-  {"path":"/atmospheric-science/msl-agl-sounding-problems/","title":"How do you convert sounding heights from MSL to AGL?","description":"To convert an altitude referenced to mean sea level into height above the sounding station, subtract station elevation.","category":"Atmospheric Science","keywords":"How do you convert sounding heights from MSL to AGL"},
-  {"path":"/atmospheric-science/radiosonde-drift/","title":"How far downwind can a radiosonde drift while sampling a storm environment?","description":"A radiosonde drifts with the horizontal wind during ascent.","category":"Atmospheric Science","keywords":"How far downwind can a radiosonde drift while sampling a storm environment"},
-  {"path":"/atmospheric-science/station-pressure-code-problems/","title":"How do you decode sea-level pressure from a station plot?","description":"The common three-digit sea-level pressure code gives the last three digits of pressure in tenths of a hectopascal.","category":"Atmospheric Science","keywords":"How do you decode sea-level pressure from a station plot"},
-  {"path":"/atmospheric-science/infrared-cloud-top-height/","title":"What does an infrared brightness temperature tell you about a storm top?","description":"For an opaque infrared cloud, matching brightness temperature to an environmental temperature profile can give an approximate emission height.","category":"Atmospheric Science","keywords":"What does an infrared brightness temperature tell you about a storm top"},
-  {"path":"/atmospheric-science/optical-depth-transmission-problems/","title":"How do you estimate visible-light transmission through a cloud?","description":"The direct beam passing through a cloud is reduced by a factor e to the power of minus optical depth.","category":"Atmospheric Science","keywords":"How do you estimate visible-light transmission through a cloud"},
-  {"path":"/atmospheric-science/storm-top-parallax/","title":"How much does satellite viewing angle displace a tall storm top?","description":"A satellite viewing a cloud off nadir can place the cloud top away from its actual ground location.","category":"Atmospheric Science","keywords":"How much does satellite viewing angle displace a tall storm top"},
-  {"path":"/atmospheric-science/station-anomaly-problems/","title":"How do you compute a storm-time anomaly from station climate normals?","description":"A temperature anomaly is the observed value minus its climate normal for the same station and statistic.","category":"Atmospheric Science","keywords":"How do you compute a storm-time anomaly from station climate normals"},
-  {"path":"/atmospheric-science/gust-front-sensor-response/","title":"How can a slow temperature sensor smooth a gust-front passage?","description":"A first-order sensor approaches a sudden air temperature change exponentially.","category":"Atmospheric Science","keywords":"How can a slow temperature sensor smooth a gust-front passage"},
-  {"path":"/atmospheric-science/straight-hodograph-helicity-problems/","title":"How do you calculate storm-relative helicity from a straight hodograph segment?","description":"A straight hodograph segment contributes the signed cross product of its upper and lower storm-relative wind endpoints to the discrete storm-relative helicity sum.","category":"Atmospheric Science","keywords":"How do you calculate storm-relative helicity from a straight hodograph segment"},
-  {"path":"/atmospheric-science/storm-motion-helicity-sensitivity/","title":"How much does storm motion change helicity on the same wind profile?","description":"Changing storm motion changes the origin from which a hodograph’s signed area is measured.","category":"Atmospheric Science","keywords":"How much does storm motion change helicity on the same wind profile"},
-  {"path":"/atmospheric-science/signed-helicity-problems/","title":"How do you combine positive and negative helicity contributions?","description":"Add positive and negative storm-relative helicity contributions separately, then sum those two signed totals for net helicity.","category":"Atmospheric Science","keywords":"How do you combine positive and negative helicity contributions"},
-  {"path":"/atmospheric-science/srh-layer-bounds/","title":"How do layer bounds change 0–1 km and 0–3 km SRH?","description":"The depth of integration changes storm-relative helicity.","category":"Atmospheric Science","keywords":"How do layer bounds change 0–1 km and 0–3 km SRH"},
-  {"path":"/atmospheric-science/supercell-composite-problems/","title":"How do you calculate the supercell composite parameter with effective-layer inputs?","description":"The supercell composite parameter multiplies normalized most-unstable CAPE, effective storm-relative helicity and an effective bulk shear factor.","category":"Atmospheric Science","keywords":"How do you calculate the supercell composite parameter with effective-layer inputs"},
-  {"path":"/atmospheric-science/effective-vs-fixed-stp/","title":"Why do effective-layer and fixed-layer tornado parameters differ?","description":"Fixed-layer and effective-layer tornado parameters use different parcel and wind-layer definitions.","category":"Atmospheric Science","keywords":"Why do effective-layer and fixed-layer tornado parameters differ"},
-  {"path":"/atmospheric-science/convective-brn-problems/","title":"How do you compute the bulk Richardson number for convection?","description":"The bulk Richardson number for convection compares buoyancy energy with a bulk shear energy scale.","category":"Atmospheric Science","keywords":"How do you compute the bulk Richardson number for convection"},
-  {"path":"/atmospheric-science/model-updraft-helicity/","title":"How do you integrate updraft helicity on a model grid?","description":"Updraft helicity integrates the product of vertical velocity and vertical vorticity over a specified height layer in model output.","category":"Atmospheric Science","keywords":"How do you integrate updraft helicity on a model grid"},
-  {"path":"/noreasters/snow-band-formation/","title":"Why do narrow snow bands form in a nor’easter?","description":"Narrow nor’easter snow bands form where ascent concentrates moisture and ice growth into a strip.","category":"Nor’easters","keywords":"Why do narrow snow bands form in a nor’easter"},
-  {"path":"/noreasters/dry-slot/","title":"What does a dry slot mean for snow in a nor’easter?","description":"A dry slot is relatively dry air wrapping into a cyclone.","category":"Nor’easters","keywords":"What does a dry slot mean for snow in a nor’easter"},
-  {"path":"/noreasters/stalled-storms/","title":"Why can a nor’easter stall through several high tides?","description":"A nor’easter can stall when the steering pattern moves slowly or a blocking ridge impedes progression.","category":"Nor’easters","keywords":"Why can a nor’easter stall through several high tides"},
-  {"path":"/noreasters/model-track-disagreement/","title":"Why do two nor’easter forecast models move the storm differently?","description":"Forecast models can move a nor’easter differently because they initialize the atmosphere differently and approximate physical processes on different grids.","category":"Nor’easters","keywords":"Why do two nor’easter forecast models move the storm differently"},
-  {"path":"/noreasters/40n-70w-benchmark/","title":"What does the 40°N, 70°W benchmark mean for New England snow?","description":"The 40°N, 70°W benchmark is a reference point in the Atlantic south of Cape Cod.","category":"Nor’easters","keywords":"What does the 40°N, 70°W benchmark mean for New England snow"},
-  {"path":"/noreasters/commute-timing/","title":"How do I tell when the worst part of a nor’easter will reach my commute?","description":"Compare your departure and arrival with the hourly forecast along the whole route.","category":"Nor’easters","keywords":"How do I tell when the worst part of a nor’easter will reach my commute"},
-  {"path":"/noreasters/town-warnings/","title":"Where do I find an official nor’easter warning for my town?","description":"For US towns use the National Weather Service point forecast and active alerts.","category":"Nor’easters","keywords":"Where do I find an official nor’easter warning for my town"},
-  {"path":"/noreasters/wet-snow-power-outages/","title":"Why can a nor’easter knock out power with just a few inches of snow?","description":"Wet snow can cling to branches and wires.","category":"Nor’easters","keywords":"Why can a nor’easter knock out power with just a few inches of snow"},
-  {"path":"/noreasters/high-tide-coastal-flooding/","title":"How does a nor’easter flood the coast at high tide?","description":"A nor’easter floods the coast when storm-driven water combines with the tide and waves to push water above local thresholds.","category":"Nor’easters","keywords":"How does a nor’easter flood the coast at high tide"},
-  {"path":"/noreasters/new-jersey-back-bay-flooding/","title":"Why does nor’easter flooding linger in New Jersey back bays?","description":"New Jersey back-bay flooding can linger because water that moves in through inlets and over low terrain takes time to drain.","category":"Nor’easters","keywords":"Why does nor’easter flooding linger in New Jersey back bays"},
-  {"path":"/noreasters/beach-erosion-and-overwash/","title":"What happens to beaches and dunes during a nor’easter?","description":"Waves can erode the beach face, hit a dune, overtop it, or submerge it depending on total water level and dune elevation.","category":"Nor’easters","keywords":"What happens to beaches and dunes during a nor’easter"},
-  {"path":"/noreasters/buoy-wave-heights/","title":"How big are the waves during a nor’easter?","description":"Nor’easter wave height varies with wind strength, fetch, duration and location.","category":"Nor’easters","keywords":"How big are the waves during a nor’easter"},
-  {"path":"/noreasters/snow-water-content/","title":"How much water is in a foot of nor’easter snow?","description":"A foot of snow contains different amounts of water depending on its snow-to-liquid ratio.","category":"Nor’easters","keywords":"How much water is in a foot of nor’easter snow"},
-  {"path":"/noreasters/road-refreeze/","title":"Why do roads refreeze after the nor’easter ends?","description":"Roads can refreeze after a nor’easter when meltwater or standing water remains and pavement temperature drops below freezing.","category":"Nor’easters","keywords":"Why do roads refreeze after the nor’easter ends"},
-  {"path":"/noreasters/rain-on-snow-runoff/","title":"Can a rainy nor’easter melt an existing snowpack and raise river levels?","description":"A rainy nor’easter can generate runoff by adding rain and melting existing snow.","category":"Nor’easters","keywords":"Can a rainy nor’easter melt an existing snowpack and raise river levels"},
-  {"path":"/noreasters/boston-harbor-vs-worcester/","title":"Boston Harbor or Worcester: why can the same nor’easter feel different?","description":"Boston Harbor and Worcester can experience different precipitation and wind in the same nor’easter.","category":"Nor’easters","keywords":"Boston Harbor or Worcester: why can the same nor’easter feel different"},
-  {"path":"/noreasters/long-island-shores/","title":"What does a nor’easter mean for Long Island’s north and south shores?","description":"Long Island’s south shore faces the open Atlantic and its north shore faces Long Island Sound.","category":"Nor’easters","keywords":"What does a nor’easter mean for Long Island’s north and south shores"},
-  {"path":"/noreasters/philadelphia-rain-snow-line/","title":"Why does the Philadelphia rain–snow line shift along I-95?","description":"The Philadelphia rain–snow line shifts as coastal air, the inland cold layer and storm-driven cooling compete.","category":"Nor’easters","keywords":"Why does the Philadelphia rain–snow line shift along I-95"},
-  {"path":"/noreasters/dc-vs-blue-ridge/","title":"Why do Washington, DC and the Blue Ridge get different nor’easter totals?","description":"Washington, DC and the Blue Ridge can see different snow totals because the region straddles important temperature, elevation and moisture gradients during coastal storms.","category":"Nor’easters","keywords":"Why do Washington, DC and the Blue Ridge get different nor’easter totals"},
-  {"path":"/noreasters/halifax-harbour/","title":"How does a nor’easter affect Halifax Harbour?","description":"A nor’easter near Halifax Harbour can bring strong onshore winds, rain or snow, and rough marine conditions.","category":"Nor’easters","keywords":"How does a nor’easter affect Halifax Harbour"},
-  {"path":"/noreasters/albany-hills-vs-valley/","title":"Why can an Albany-area nor’easter bury the hills and spare the valley?","description":"An Albany-area nor’easter can produce deep snow in the surrounding hills while valleys see a mix or less accumulation.","category":"Nor’easters","keywords":"Why can an Albany-area nor’easter bury the hills and spare the valley"},
-  {"path":"/noreasters/cape-cod-ferry-weather/","title":"What should Cape Cod ferry passengers check before a nor’easter?","description":"Before a Cape Cod ferry trip during a nor’easter, check the ferry operator’s notice for your actual sailing and the NWS marine forecast for the crossing.","category":"Nor’easters","keywords":"What should Cape Cod ferry passengers check before a nor’easter"},
-  {"path":"/noreasters/winter-outlook-2026-27/","title":"How should I read the 2026–27 winter outlook for nor’easters?","description":"The November 19, 2026 CPC outlook favors a warmer December–February across the Northeast and above-normal total precipitation in much of the region.","category":"Nor’easters","keywords":"How should I read the 2026–27 winter outlook for nor’easters"},
-  {"path":"/noreasters/north-atlantic-oscillation/","title":"What does a negative NAO mean for East Coast nor’easters?","description":"A negative North Atlantic Oscillation generally means the usual pressure contrast across the North Atlantic is weaker.","category":"Nor’easters","keywords":"What does a negative NAO mean for East Coast nor’easters"},
-  {"path":"/noreasters/storm-season/","title":"When is nor’easter season, and can one happen in summer?","description":"Nor’easters can occur in any month, but the National Weather Service identifies September through April as the period when they are most frequent and violent.","category":"Nor’easters","keywords":"When is nor’easter season, and can one happen in summer"},
-  {"path":"/noreasters/worst-storms-by-metric/","title":"Which nor’easter was the worst? Three ways to rank the storms","description":"The worst nor’easter depends on what you measure.","category":"Nor’easters","keywords":"Which nor’easter was the worst Three ways to rank the storms"},
-  {"path":"/noreasters/local-snowfall-records/","title":"How can I tell if a nor’easter broke my town’s snowfall record?","description":"Check your town’s official station, observation window and existing record before declaring a nor’easter broke it.","category":"Nor’easters","keywords":"How can I tell if a nor’easter broke my town’s snowfall record"},
-  {"path":"/noreasters/january-2022-snowfall-cutoff/","title":"Why did the January 2022 nor’easter produce a sharp snowfall cutoff in New England?","description":"The January 2022 blizzard concentrated its heaviest snow in an eastern band.","category":"Nor’easters","keywords":"Why did the January 2022 nor’easter produce a sharp snowfall cutoff in New England"},
-  {"path":"/noreasters/halloween-storm-1991/","title":"How did the 1991 Halloween nor’easter become the Perfect Storm?","description":"The 1991 Halloween nor’easter became known as the Perfect Storm after a frontal low, strong high pressure to its north and moisture from Hurricane Grace contributed to a severe maritime event.","category":"Nor’easters","keywords":"How did the 1991 Halloween nor’easter become the Perfect Storm"},
-  {"path":"/noreasters/march-superstorm-1993/","title":"How did the March 1993 Superstorm bring snow and severe weather at once?","description":"The March 1993 Superstorm brought snow and severe thunderstorms at once because different sectors of its circulation contained different air masses.","category":"Nor’easters","keywords":"How did the March 1993 Superstorm bring snow and severe weather at once"},
-  {"path":"/noreasters/boston-winter-2015/","title":"Why was Boston’s winter of 2015 so snowy?","description":"Boston’s 2014–15 snowfall record came from a concentrated sequence of storms from late January through February.","category":"Nor’easters","keywords":"Why was Boston’s winter of 2015 so snowy"}
+  {
+    "title": "Winter 2026–27 U.S. Outlook: What NOAA Is Forecasting",
+    "path": "/winter-2026-27-us-outlook/",
+    "description": "A regional reading of NOAA's October 2026 winter outlook, including El Niño, temperature and precipitation odds, drought, and forecast limits.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Winter 2026–27 U.S. Outlook: What NOAA Is Forecasting A regional reading of NOAA's October 2026 winter outlook, including El Niño, temperature and precipitation odds, drought, and forecast limits. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "November 2026: The Run-Up to an El Niño Winter",
+    "path": "/winter-2026-27-november-transition/",
+    "description": "How to interpret the November-to-January outlook before meteorological winter begins, without mistaking it for a day-by-day November forecast.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "November 2026: The Run-Up to an El Niño Winter How to interpret the November-to-January outlook before meteorological winter begins, without mistaking it for a day-by-day November forecast. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "December 2026 Winter Pattern: Where the Season Starts",
+    "path": "/winter-2026-27-december-pattern/",
+    "description": "December 2026 planning guide for the start of the 2026–27 winter outlook: southern storm track, northern warmth odds, and forecast uncertainty.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "December 2026 Winter Pattern: Where the Season Starts December 2026 planning guide for the start of the 2026–27 winter outlook: southern storm track, northern warmth odds, and forecast uncertainty. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "January 2027: Cold Snaps Inside a Warm-Leaning Winter",
+    "path": "/winter-2026-27-january-pattern/",
+    "description": "Why a warm seasonal temperature outlook can still allow January cold waves, ice storms, and local snow during winter 2026–27.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "January 2027: Cold Snaps Inside a Warm-Leaning Winter Why a warm seasonal temperature outlook can still allow January cold waves, ice storms, and local snow during winter 2026–27. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "February 2027 and the Late-Winter Pattern",
+    "path": "/winter-2026-27-february-late-season/",
+    "description": "How to read the late part of NOAA's 2026–27 winter outlook and watch for shifts before the February 2027 forecast becomes clearer.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "February 2027 and the Late-Winter Pattern How to read the late part of NOAA's 2026–27 winter outlook and watch for shifts before the February 2027 forecast becomes clearer. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Pacific Northwest Winter 2026–27: Warm Odds, Dry Pockets",
+    "path": "/winter-2026-27-pacific-northwest/",
+    "description": "NOAA's winter 2026–27 signals for Washington, Oregon, and the Northwest: warmer seasonal odds, drought concerns, and mountain snow uncertainty.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Pacific Northwest Winter 2026–27: Warm Odds, Dry Pockets NOAA's winter 2026–27 signals for Washington, Oregon, and the Northwest: warmer seasonal odds, drought concerns, and mountain snow uncertainty. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "California Winter 2026–27: Storm Track and Flood Questions",
+    "path": "/winter-2026-27-california/",
+    "description": "California's 2026–27 winter outlook explained: a southern wet tilt, northern warmth, mountain snow limits, and flood planning.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "California Winter 2026–27: Storm Track and Flood Questions California's 2026–27 winter outlook explained: a southern wet tilt, northern warmth, mountain snow limits, and flood planning. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Southwest Winter 2026–27: Wet Odds and Drought Relief",
+    "path": "/winter-2026-27-southwest/",
+    "description": "What NOAA's winter 2026–27 outlook means for Arizona, New Mexico, and the interior Southwest: wetter odds, drought, elevation, and flash floods.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Southwest Winter 2026–27: Wet Odds and Drought Relief What NOAA's winter 2026–27 outlook means for Arizona, New Mexico, and the interior Southwest: wetter odds, drought, elevation, and flash floods. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Southern Plains Winter 2026–27: Rain, Drought, and Ice",
+    "path": "/winter-2026-27-southern-plains/",
+    "description": "The 2026–27 winter pattern for Texas, Oklahoma, and the southern Plains: NOAA wet odds, drought improvement, and event-scale icing risks.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Southern Plains Winter 2026–27: Rain, Drought, and Ice The 2026–27 winter pattern for Texas, Oklahoma, and the southern Plains: NOAA wet odds, drought improvement, and event-scale icing risks. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Gulf Coast and Southeast Winter 2026–27: Wet Signal",
+    "path": "/winter-2026-27-gulf-southeast/",
+    "description": "NOAA's 2026–27 winter outlook for the Gulf Coast and Southeast, from wetter odds and flood exposure to uncertain cold and severe-weather events.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Gulf Coast and Southeast Winter 2026–27: Wet Signal NOAA's 2026–27 winter outlook for the Gulf Coast and Southeast, from wetter odds and flood exposure to uncertain cold and severe-weather events. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Mid-Atlantic Winter 2026–27: Wet Odds, Snow Uncertain",
+    "path": "/winter-2026-27-mid-atlantic/",
+    "description": "NOAA's winter 2026–27 outlook for the Mid-Atlantic: warmer and wetter seasonal odds, coastal storms, and why snowfall remains uncertain.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Mid-Atlantic Winter 2026–27: Wet Odds, Snow Uncertain NOAA's winter 2026–27 outlook for the Mid-Atlantic: warmer and wetter seasonal odds, coastal storms, and why snowfall remains uncertain. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Northeast Winter 2026–27: Coast, Interior, and Storm Track",
+    "path": "/winter-2026-27-northeast/",
+    "description": "A Northeast reading of NOAA's winter 2026–27 outlook, with East Coast wet odds, warm seasonal means, and uncertain rain–snow boundaries.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Northeast Winter 2026–27: Coast, Interior, and Storm Track A Northeast reading of NOAA's winter 2026–27 outlook, with East Coast wet odds, warm seasonal means, and uncertain rain–snow boundaries. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Great Lakes Winter 2026–27: Warm Tilt, Local Snow",
+    "path": "/winter-2026-27-great-lakes/",
+    "description": "What NOAA's 2026–27 winter outlook suggests for the Great Lakes, and why a warm, sometimes dry regional signal cannot rule out lake-effect snow.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Great Lakes Winter 2026–27: Warm Tilt, Local Snow What NOAA's 2026–27 winter outlook suggests for the Great Lakes, and why a warm, sometimes dry regional signal cannot rule out lake-effect snow. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Northern Rockies and Plains Winter 2026–27: Dry Signals",
+    "path": "/winter-2026-27-northern-rockies-plains/",
+    "description": "NOAA's northern Rockies and Plains winter 2026–27 outlook: warmer odds, northern mountain dryness, drought risk, and local forecast limits.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Northern Rockies and Plains Winter 2026–27: Dry Signals NOAA's northern Rockies and Plains winter 2026–27 outlook: warmer odds, northern mountain dryness, drought risk, and local forecast limits. winter weather forecast 2026 2027"
+  },
+  {
+    "title": "Alaska Winter 2026–27: Warm Odds and Regional Dryness",
+    "path": "/winter-2026-27-alaska/",
+    "description": "An Alaska-focused reading of NOAA's 2026–27 winter outlook: warmer seasonal odds, drier areas, and why local hazards still vary widely.",
+    "category": "Winter 2026–27 outlook",
+    "keywords": "Alaska Winter 2026–27: Warm Odds and Regional Dryness An Alaska-focused reading of NOAA's 2026–27 winter outlook: warmer seasonal odds, drier areas, and why local hazards still vary widely. winter weather forecast 2026 2027"
+  },
+  {
+    "path": "/supercell-shear-stp-experiment/",
+    "title": "Why does 45 knots give an STP of 1.93?",
+    "description": "Follow the four factors in the supercell simulator and see what changes when the cloud base rises.",
+    "category": "Simulator experiments",
+    "keywords": "Why does 45 knots give an STP of 1.93?"
+  },
+  {
+    "path": "/ideal-supercell-updraft-speed/",
+    "title": "How fast can an ideal updraft rise?",
+    "description": "Compare three CAPE values and follow the square-root relationship behind ideal parcel speed.",
+    "category": "Simulator experiments",
+    "keywords": "How fast can an ideal updraft rise?"
+  },
+  {
+    "path": "/tornado-path-retracing-area/",
+    "title": "How much land does a retracing tornado path cover?",
+    "description": "Draw an out-and-back tornado path and compare the two passes with the land they share.",
+    "category": "Simulator experiments",
+    "keywords": "How much land does a retracing tornado path cover?"
+  },
+  {
+    "path": "/supercell-updraft-cross-section/",
+    "title": "Can you find the updraft in a supercell cross-section?",
+    "description": "Trace three arrows through an illustrated storm and identify which one carries air upward.",
+    "category": "Simulator experiments",
+    "keywords": "Can you find the updraft in a supercell cross-section?"
+  },
+  {
+    "path": "/supercell-simulation-stage-vs-time/",
+    "title": "Why can two storm illustrations look different at minute 30?",
+    "description": "Align two version 1 timelines by illustrated elapsed time and then by life-cycle stage.",
+    "category": "Simulator experiments",
+    "keywords": "Why can two storm illustrations look different at minute 30?"
+  },
+  {
+    "path": "/supercell-simulator-archived-sounding/",
+    "title": "How much of an archived sounding fits in six sliders?",
+    "description": "Use the May 20, 2013 Norman sounding to test which observed inputs can be transferred into the version 1 simulator.",
+    "category": "Simulator experiments",
+    "keywords": "How much of an archived sounding fits in six sliders?"
+  },
+  {
+    "path": "/where-do-supercells-form/",
+    "title": "Where Do Supercells Form?",
+    "description": "Find out why the Great Plains are known for supercells and how rotating thunderstorms also form in the Southeast, Canada and Australia.",
+    "category": "Supercells",
+    "keywords": "Where Do Supercells Form supercell storms"
+  },
+  {
+    "path": "/why-do-supercells-form/",
+    "title": "Why Do Supercells Form?",
+    "description": "Follow the four ingredients behind a supercell and see how a rising updraft turns wind shear into persistent rotation.",
+    "category": "Supercells",
+    "keywords": "Why Do Supercells Form supercell storms"
+  },
+  {
+    "path": "/supercells-in-southern-ontario/",
+    "title": "Supercells in Southern Ontario",
+    "description": "Yes, supercells form in Southern Ontario. See how Great Lakes breezes influence storm development, with documented cases from Toronto, Barrie and Thedford.",
+    "category": "Supercells",
+    "keywords": "Supercells in Southern Ontario supercell storms"
+  },
+  {
+    "path": "/do-all-supercells-produce-tornadoes/",
+    "title": "Do All Supercells Produce Tornadoes?",
+    "description": "Learn the difference between a mesocyclone and a tornado, how non-tornadic supercells cause damage, and what a hook echo can tell you.",
+    "category": "Supercells",
+    "keywords": "Do All Supercells Produce Tornadoes supercell storms"
+  },
+  {
+    "path": "/how-long-do-supercells-last/",
+    "title": "How Long Do Supercells Last?",
+    "description": "Some supercells last several hours. Learn what sustains them and why the lifetime of the thunderstorm differs from how long it affects your town.",
+    "category": "Supercells",
+    "keywords": "How Long Do Supercells Last supercell storms"
+  },
+  {
+    "path": "/noreasters/miller-a-vs-miller-b/",
+    "title": "Miller A vs. Miller B nor’easters: where does the second low come from?",
+    "description": "Follow where the first low forms and when a coastal low takes over in a Miller A or Miller B snowstorm.",
+    "category": "Nor’easters",
+    "keywords": "Miller A vs. Miller B nor’easters: where does the second low come from"
+  },
+  {
+    "path": "/noreasters/bombogenesis/",
+    "title": "When does a nor’easter qualify as a bomb cyclone?",
+    "description": "Calculate the latitude-adjusted pressure drop for bombogenesis and compare it with the verified February 2026 Northeast blizzard.",
+    "category": "Nor’easters",
+    "keywords": "When does a nor’easter qualify as a bomb cyclone"
+  },
+  {
+    "path": "/noreasters/snowfall-exceedance-probability/",
+    "title": "What does a 30% chance of six inches of nor’easter snow mean?",
+    "description": "Interpret a probabilistic snowfall threshold, compare two thresholds at one point and keep the forecast time window straight.",
+    "category": "Nor’easters",
+    "keywords": "What does a 30% chance of six inches of nor’easter snow mean"
+  },
+  {
+    "path": "/noreasters/ground-blizzard/",
+    "title": "When does a nor’easter become a ground blizzard?",
+    "description": "Read a blizzard observation timeline and learn how blowing snow can continue after the snowfall ends.",
+    "category": "Nor’easters",
+    "keywords": "When does a nor’easter become a ground blizzard"
+  },
+  {
+    "path": "/noreasters/local-impact-2026/",
+    "title": "Will a nor’easter affect me in 2026? A local forecast walkthrough",
+    "description": "Find the official hourly forecast and winter alerts for your town in the US or Canada, then check when wind, snow or coastal flooding could affect you.",
+    "category": "Nor’easters",
+    "keywords": "Will a nor’easter affect me in 2026 A local forecast walkthrough"
+  },
+  {
+    "path": "/noreasters/el-nino-and-snowfall/",
+    "title": "Does El Niño mean more nor’easters or more snow?",
+    "description": "See what NOAA snowfall composites show about El Niño in the Mid-Atlantic and northern New England, and how to interpret them for nor’easters.",
+    "category": "Nor’easters",
+    "keywords": "Does El Niño mean more nor’easters or more snow"
+  },
+  {
+    "path": "/noreasters/rhode-island-blizzard-2026/",
+    "title": "What snowfall record did the February 2026 Rhode Island blizzard set?",
+    "description": "Trace the certified 37.9-inch Rhode Island snowfall record to the T. F. Green airport observer and compare it with local blizzard observations.",
+    "category": "Nor’easters",
+    "keywords": "What snowfall record did the February 2026 Rhode Island blizzard set"
+  },
+  {
+    "path": "/atmospheric-science/cape-integration-problems/",
+    "title": "CAPE integration practice with a three-level sounding",
+    "description": "Calculate CAPE by integrating a piecewise-linear buoyancy profile. Work six problems with hints and step-by-step solutions.",
+    "category": "Atmospheric Science",
+    "keywords": "CAPE integration practice with a three-level sounding"
+  },
+  {
+    "path": "/atmospheric-science/parcel-buoyancy/",
+    "title": "How do you calculate parcel buoyancy using virtual temperature?",
+    "description": "Use the parcel and environment virtual temperatures to calculate buoyant acceleration with units and a sign convention.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate parcel buoyancy using virtual temperature"
+  },
+  {
+    "path": "/atmospheric-science/inverse-cape-problems/",
+    "title": "How much CAPE would an ideal parcel need for a target updraft?",
+    "description": "Invert the ideal parcel speed equation to calculate how much CAPE corresponds to a target vertical speed, then practice with six problems.",
+    "category": "Atmospheric Science",
+    "keywords": "How much CAPE would an ideal parcel need for a target updraft"
+  },
+  {
+    "path": "/atmospheric-science/cape-updraft-sensitivity/",
+    "title": "How sensitive is ideal updraft speed to a small CAPE error?",
+    "description": "Measure how ideal updraft speed changes with CAPE, verify the derivative against the simulator, and solve three transfer problems.",
+    "category": "Atmospheric Science",
+    "keywords": "How sensitive is ideal updraft speed to a small CAPE error"
+  },
+  {
+    "path": "/atmospheric-science/storm-contingency-table-problems/",
+    "title": "How do you build a contingency table for a supercell forecast?",
+    "description": "Build the four cells of a supercell forecast contingency table, then practice matching forecast windows, observations and event thresholds.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you build a contingency table for a supercell forecast"
+  },
+  {
+    "path": "/atmospheric-science/",
+    "title": "Atmospheric science practice and storm physics",
+    "description": "Work through meteorology calculations, simulator experiments and forecast verification with step-by-step exercises.",
+    "category": "Atmospheric Science",
+    "keywords": "Atmospheric science practice and storm physics"
+  },
+  {
+    "path": "/noreasters/east-coast-formation/",
+    "title": "Why do nor’easters form off the East Coast?",
+    "description": "Nor’easters often form near the East Coast because cold continental air sits close to much warmer Atlantic air.",
+    "category": "Nor’easters",
+    "keywords": "Why do nor’easters form off the East Coast"
+  },
+  {
+    "path": "/noreasters/hurricane-vs-noreaster/",
+    "title": "How is a nor’easter different from a hurricane on a weather map?",
+    "description": "A nor’easter typically has fronts and feeds on horizontal temperature contrasts.",
+    "category": "Nor’easters",
+    "keywords": "How is a nor’easter different from a hurricane on a weather map"
+  },
+  {
+    "path": "/noreasters/rain-only-storms/",
+    "title": "Can a nor’easter bring only rain?",
+    "description": "Yes.",
+    "category": "Nor’easters",
+    "keywords": "Can a nor’easter bring only rain"
+  },
+  {
+    "path": "/noreasters/low-and-high-snowfall/",
+    "title": "How do I read low-end and high-end nor’easter snow forecasts?",
+    "description": "Low- and high-end maps show amounts near the lower and upper tails of the snowfall distribution.",
+    "category": "Nor’easters",
+    "keywords": "How do I read low-end and high-end nor’easter snow forecasts"
+  },
+  {
+    "path": "/noreasters/rain-to-snow-timing/",
+    "title": "When will rain turn to snow during a nor’easter?",
+    "description": "Rain can turn to snow when the melting layer becomes too shallow or cool to melt flakes completely on their way down.",
+    "category": "Nor’easters",
+    "keywords": "When will rain turn to snow during a nor’easter"
+  },
+  {
+    "path": "/noreasters/winter-storm-severity-index/",
+    "title": "How do I read the Winter Storm Severity Index during a nor’easter?",
+    "description": "Use the Winter Storm Severity Index to see where a forecast storm could cause disruption and which ingredient drives it.",
+    "category": "Nor’easters",
+    "keywords": "How do I read the Winter Storm Severity Index during a nor’easter"
+  },
+  {
+    "path": "/atmospheric-science/cin-integration-problems/",
+    "title": "How do you calculate convective inhibition from negative buoyancy?",
+    "description": "Calculate signed CIN by integrating negative buoyancy along the parcel ascent below its level of free convection.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate convective inhibition from negative buoyancy"
+  },
+  {
+    "path": "/atmospheric-science/lfc-el-interpolation/",
+    "title": "How do you locate an LFC or equilibrium level between sounding levels?",
+    "description": "An LFC candidate lies where parcel buoyancy changes from negative to positive.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you locate an LFC or equilibrium level between sounding levels"
+  },
+  {
+    "path": "/atmospheric-science/elevated-vs-surface-cape/",
+    "title": "Why do surface-based and elevated CAPE disagree on the same sounding?",
+    "description": "CAPE depends on which parcel you lift.",
+    "category": "Atmospheric Science",
+    "keywords": "Why do surface-based and elevated CAPE disagree on the same sounding"
+  },
+  {
+    "path": "/atmospheric-science/lcl-height-problems/",
+    "title": "Lifting condensation level height exercises with dewpoint spread",
+    "description": "For a near-surface parcel, estimate the lifted condensation level height above its starting level by multiplying the air temperature minus dewpoint by about 125 m per degree Celsius.",
+    "category": "Atmospheric Science",
+    "keywords": "Lifting condensation level height exercises with dewpoint spread"
+  },
+  {
+    "path": "/atmospheric-science/brunt-vaisala-frequency/",
+    "title": "What does the Brunt–Väisälä frequency tell you about a storm’s cap?",
+    "description": "The dry Brunt–Väisälä frequency describes how rapidly a displaced air parcel oscillates in a stably stratified layer.",
+    "category": "Atmospheric Science",
+    "keywords": "What does the Brunt–Väisälä frequency tell you about a storm’s cap"
+  },
+  {
+    "path": "/atmospheric-science/lifted-index-problems/",
+    "title": "Lifted Index practice problems using 500 hPa temperatures",
+    "description": "The Lifted Index subtracts the temperature of a lifted parcel at 500 hPa from the surrounding air temperature at 500 hPa.",
+    "category": "Atmospheric Science",
+    "keywords": "Lifted Index practice problems using 500 hPa temperatures"
+  },
+  {
+    "path": "/atmospheric-science/detection-false-alarm-problems/",
+    "title": "Probability of detection vs. false alarm ratio: storm exercises",
+    "description": "Probability of detection is the share of observed events you caught.",
+    "category": "Atmospheric Science",
+    "keywords": "Probability of detection vs. false alarm ratio: storm exercises"
+  },
+  {
+    "path": "/atmospheric-science/critical-success-index/",
+    "title": "How do you calculate the critical success index for rare storms?",
+    "description": "The critical success index measures how many forecast or observed storm events were matched hits.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate the critical success index for rare storms"
+  },
+  {
+    "path": "/atmospheric-science/brier-score-problems/",
+    "title": "Brier score practice for probabilistic supercell forecasts",
+    "description": "Calculate the Brier score by averaging the squared difference between the forecast probability and the binary observation.",
+    "category": "Atmospheric Science",
+    "keywords": "Brier score practice for probabilistic supercell forecasts"
+  },
+  {
+    "path": "/atmospheric-science/reliability-diagram-storms/",
+    "title": "How do you read a reliability diagram for storm probabilities?",
+    "description": "A reliability diagram plots the average forecast probability on the horizontal axis and the observed frequency on the vertical axis.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you read a reliability diagram for storm probabilities"
+  },
+  {
+    "path": "/atmospheric-science/updraft-error-metrics-problems/",
+    "title": "Mean bias, MAE and RMSE practice with simulated updraft speeds",
+    "description": "Mean bias tells you the signed average error.",
+    "category": "Atmospheric Science",
+    "keywords": "Mean bias, MAE and RMSE practice with simulated updraft speeds"
+  },
+  {
+    "path": "/atmospheric-science/storm-fractions-skill-score/",
+    "title": "How does the fractions skill score credit a near-miss storm location?",
+    "description": "The fractions skill score compares the fraction of cells with an event around each grid point.",
+    "category": "Atmospheric Science",
+    "keywords": "How does the fractions skill score credit a near-miss storm location"
+  },
+  {
+    "path": "/atmospheric-science/brier-skill-problems/",
+    "title": "How do you calculate Brier skill relative to climatology?",
+    "description": "Brier skill score expresses the reduction in Brier score relative to a reference forecast.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate Brier skill relative to climatology"
+  },
+  {
+    "path": "/atmospheric-science/wind-components-problems/",
+    "title": "How do you convert meteorological wind direction into u and v?",
+    "description": "For wind speed S and meteorological direction θ, use u = −S sin θ and v = −S cos θ.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you convert meteorological wind direction into u and v"
+  },
+  {
+    "path": "/atmospheric-science/bulk-shear-vector-problems/",
+    "title": "Bulk wind shear vector practice for a turning wind profile",
+    "description": "Compute bulk wind shear by subtracting the bottom wind vector from the top wind vector.",
+    "category": "Atmospheric Science",
+    "keywords": "Bulk wind shear vector practice for a turning wind profile"
+  },
+  {
+    "path": "/atmospheric-science/bulk-shear-vs-shear-rate/",
+    "title": "What is the difference between bulk shear and shear rate?",
+    "description": "Bulk shear describes the vector change across a layer in m/s.",
+    "category": "Atmospheric Science",
+    "keywords": "What is the difference between bulk shear and shear rate"
+  },
+  {
+    "path": "/atmospheric-science/storm-relative-inflow-problems/",
+    "title": "How do you calculate storm-relative inflow from ground-relative wind?",
+    "description": "Subtract the storm-motion vector from the ground-relative wind to see how air flows in the storm’s moving frame.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate storm-relative inflow from ground-relative wind"
+  },
+  {
+    "path": "/atmospheric-science/height-weighted-mean-wind/",
+    "title": "How do you calculate mean wind through an unevenly sampled layer?",
+    "description": "Estimate a height-mean wind by averaging each pair of adjacent wind measurements, multiplying by that interval’s thickness and dividing the sum by the total depth.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate mean wind through an unevenly sampled layer"
+  },
+  {
+    "path": "/atmospheric-science/bunkers-storm-motion/",
+    "title": "How does the Bunkers method estimate right-moving supercell motion?",
+    "description": "The Bunkers method places a right-moving supercell on the right side of the deep shear vector by adding a perpendicular offset to a deep-layer mean wind.",
+    "category": "Atmospheric Science",
+    "keywords": "How does the Bunkers method estimate right-moving supercell motion"
+  },
+  {
+    "path": "/atmospheric-science/radar-scan-displacement/",
+    "title": "How far will a moving supercell travel between two radar scans?",
+    "description": "Multiply storm velocity by time to estimate displacement between radar scans.",
+    "category": "Atmospheric Science",
+    "keywords": "How far will a moving supercell travel between two radar scans"
+  },
+  {
+    "path": "/atmospheric-science/storm-track-heading-error/",
+    "title": "How does storm-motion error shift a supercell track forecast?",
+    "description": "For equal travel distances and an angular track error, cross-track miss distance is the travel distance times the sine of the heading difference.",
+    "category": "Atmospheric Science",
+    "keywords": "How does storm-motion error shift a supercell track forecast"
+  },
+  {
+    "path": "/atmospheric-science/inflow-air-density/",
+    "title": "How do you calculate the density of a warm inflow parcel?",
+    "description": "Calculate dry-air density by dividing pressure in pascals by the dry-air gas constant times absolute temperature.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate the density of a warm inflow parcel"
+  },
+  {
+    "path": "/atmospheric-science/hydrostatic-pressure-problems/",
+    "title": "Hydrostatic pressure practice problems for a storm sounding",
+    "description": "In hydrostatic balance, pressure drops with height because each level supports the air above it.",
+    "category": "Atmospheric Science",
+    "keywords": "Hydrostatic pressure practice problems for a storm sounding"
+  },
+  {
+    "path": "/atmospheric-science/hypsometric-thickness/",
+    "title": "How do you find layer thickness with the hypsometric equation?",
+    "description": "The hypsometric equation estimates the vertical distance between two pressure surfaces from their pressure ratio and the layer’s mean virtual temperature.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you find layer thickness with the hypsometric equation"
+  },
+  {
+    "path": "/atmospheric-science/potential-temperature-problems/",
+    "title": "Potential temperature practice problems with dry parcels",
+    "description": "Potential temperature is the temperature a parcel would attain if brought dry adiabatically to a reference pressure, usually 1,000 hPa.",
+    "category": "Atmospheric Science",
+    "keywords": "Potential temperature practice problems with dry parcels"
+  },
+  {
+    "path": "/atmospheric-science/virtual-temperature/",
+    "title": "How much does water vapor change a parcel’s virtual temperature?",
+    "description": "Virtual temperature is the dry-air temperature that gives the same density as moist air at the same pressure.",
+    "category": "Atmospheric Science",
+    "keywords": "How much does water vapor change a parcel’s virtual temperature"
+  },
+  {
+    "path": "/atmospheric-science/mixing-ratio-specific-humidity/",
+    "title": "Mixing ratio vs. specific humidity: conversion exercises",
+    "description": "Mixing ratio uses dry-air mass in the denominator.",
+    "category": "Atmospheric Science",
+    "keywords": "Mixing ratio vs. specific humidity: conversion exercises"
+  },
+  {
+    "path": "/atmospheric-science/relative-humidity-warming/",
+    "title": "Why does relative humidity change when a parcel warms?",
+    "description": "At fixed vapor pressure, warming increases the saturation vapor pressure and reduces relative humidity.",
+    "category": "Atmospheric Science",
+    "keywords": "Why does relative humidity change when a parcel warms"
+  },
+  {
+    "path": "/atmospheric-science/parcel-lapse-rate-problems/",
+    "title": "Dry vs. moist adiabatic lapse-rate practice problems",
+    "description": "Use the dry adiabatic rate up to saturation and a moist rate for the saturated part of ascent.",
+    "category": "Atmospheric Science",
+    "keywords": "Dry vs. moist adiabatic lapse-rate practice problems"
+  },
+  {
+    "path": "/atmospheric-science/horizontal-vorticity-from-shear/",
+    "title": "How does horizontal wind shear create horizontal vorticity?",
+    "description": "A wind that varies with height can have horizontal vorticity even in a horizontally uniform environment.",
+    "category": "Atmospheric Science",
+    "keywords": "How does horizontal wind shear create horizontal vorticity"
+  },
+  {
+    "path": "/atmospheric-science/vertical-vorticity-problems/",
+    "title": "Vertical vorticity from a wind grid: finite-difference exercises",
+    "description": "Estimate vertical vorticity on a wind grid by subtracting the northward derivative of eastward wind from the eastward derivative of northward wind.",
+    "category": "Atmospheric Science",
+    "keywords": "Vertical vorticity from a wind grid: finite-difference exercises"
+  },
+  {
+    "path": "/atmospheric-science/updraft-vorticity-tilting/",
+    "title": "How does a tilted updraft turn horizontal vorticity upward?",
+    "description": "Tilting changes vertical vorticity when horizontal vorticity crosses a horizontal gradient of updraft speed.",
+    "category": "Atmospheric Science",
+    "keywords": "How does a tilted updraft turn horizontal vorticity upward"
+  },
+  {
+    "path": "/atmospheric-science/vortex-stretching-problems/",
+    "title": "Vortex stretching practice using an updraft velocity gradient",
+    "description": "Stretching can amplify existing vertical vorticity when upward velocity increases with height.",
+    "category": "Atmospheric Science",
+    "keywords": "Vortex stretching practice using an updraft velocity gradient"
+  },
+  {
+    "path": "/atmospheric-science/circulation-around-updraft/",
+    "title": "How do you estimate circulation around a rotating updraft?",
+    "description": "Circulation is the line integral of velocity along a closed loop.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you estimate circulation around a rotating updraft"
+  },
+  {
+    "path": "/atmospheric-science/streamwise-vorticity-problems/",
+    "title": "Streamwise vs. crosswise vorticity: vector projection problems",
+    "description": "Streamwise vorticity is the projection of horizontal vorticity onto the direction the air moves in the reference frame you choose.",
+    "category": "Atmospheric Science",
+    "keywords": "Streamwise vs. crosswise vorticity: vector projection problems"
+  },
+  {
+    "path": "/atmospheric-science/perturbation-pressure-acceleration/",
+    "title": "How does a pressure perturbation accelerate air inside a supercell?",
+    "description": "A perturbation pressure gradient accelerates air toward lower perturbation pressure.",
+    "category": "Atmospheric Science",
+    "keywords": "How does a pressure perturbation accelerate air inside a supercell"
+  },
+  {
+    "path": "/atmospheric-science/splitting-supercell-motion/",
+    "title": "Why can a splitting supercell move away from the mean wind?",
+    "description": "Supercell splits can diverge from the mean wind because the organized updrafts propagate relative to the ambient flow.",
+    "category": "Atmospheric Science",
+    "keywords": "Why can a splitting supercell move away from the mean wind"
+  },
+  {
+    "path": "/atmospheric-science/stp-lcl-sweep/",
+    "title": "How do LCL height limits change the fixed-layer STP in the simulator?",
+    "description": "In TornadoSim’s fixed-layer significant tornado parameter, the cloud-base factor decreases linearly between 1,000 and 2,000 m AGL.",
+    "category": "Atmospheric Science",
+    "keywords": "How do LCL height limits change the fixed-layer STP in the simulator"
+  },
+  {
+    "path": "/atmospheric-science/fixed-layer-stp-helicity-problems/",
+    "title": "Fixed-layer STP practice with low-level storm-relative helicity",
+    "description": "Hold the other fixed-layer STP factors at one and the index becomes the 0–1 km storm-relative helicity divided by 150 m²/s².",
+    "category": "Atmospheric Science",
+    "keywords": "Fixed-layer STP practice with low-level storm-relative helicity"
+  },
+  {
+    "path": "/atmospheric-science/stp-shear-cutoff-knots/",
+    "title": "What happens at the knot-to-metre-per-second STP shear cutoff?",
+    "description": "Use metres per second when comparing shear to the simulator’s 12.5 m/s lower threshold.",
+    "category": "Atmospheric Science",
+    "keywords": "What happens at the knot-to-metre-per-second STP shear cutoff"
+  },
+  {
+    "path": "/atmospheric-science/matched-stp-environments/",
+    "title": "Can two environments have the same STP and different ideal updraft speeds?",
+    "description": "Two environments can share a fixed-layer STP while having different CAPE.",
+    "category": "Atmospheric Science",
+    "keywords": "Can two environments have the same STP and different ideal updraft speeds"
+  },
+  {
+    "path": "/atmospheric-science/cape-shear-factorial-lab/",
+    "title": "How do you build a two-factor supercell simulation experiment?",
+    "description": "A two-factor experiment changes two inputs across matched levels.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you build a two-factor supercell simulation experiment"
+  },
+  {
+    "path": "/atmospheric-science/missing-sounding-inputs/",
+    "title": "How do you reproduce a simulator result from a sounding with missing inputs?",
+    "description": "Reproducing a fixed-layer STP requires all four inputs and their layer definitions.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you reproduce a simulator result from a sounding with missing inputs"
+  },
+  {
+    "path": "/atmospheric-science/latent-heat-condensation/",
+    "title": "How much latent heat is released as water condenses inside an updraft?",
+    "description": "Condensation releases approximately the condensate mass times the latent heat of vaporization.",
+    "category": "Atmospheric Science",
+    "keywords": "How much latent heat is released as water condenses inside an updraft"
+  },
+  {
+    "path": "/atmospheric-science/cloud-water-content-problems/",
+    "title": "Cloud liquid-water content practice from droplet size and number",
+    "description": "Cloud liquid-water content is the total mass of droplets per cubic metre of air.",
+    "category": "Atmospheric Science",
+    "keywords": "Cloud liquid-water content practice from droplet size and number"
+  },
+  {
+    "path": "/atmospheric-science/hailstone-suspension/",
+    "title": "When can an updraft suspend a falling hailstone?",
+    "description": "A hailstone is momentarily suspended relative to the ground when rising air exactly balances its fall speed relative to the air.",
+    "category": "Atmospheric Science",
+    "keywords": "When can an updraft suspend a falling hailstone"
+  },
+  {
+    "path": "/atmospheric-science/precipitation-loading-problems/",
+    "title": "How does precipitation loading change updraft acceleration?",
+    "description": "Suspended condensate adds weight to an ascending parcel.",
+    "category": "Atmospheric Science",
+    "keywords": "How does precipitation loading change updraft acceleration"
+  },
+  {
+    "path": "/atmospheric-science/evaporative-downdraft-cooling/",
+    "title": "How much cooling can evaporating rain produce in a downdraft?",
+    "description": "Evaporating rain takes energy from the surrounding air and can cool a downdraft.",
+    "category": "Atmospheric Science",
+    "keywords": "How much cooling can evaporating rain produce in a downdraft"
+  },
+  {
+    "path": "/atmospheric-science/rain-rate-integration-problems/",
+    "title": "How do you calculate radar-rain accumulation from uneven time steps?",
+    "description": "Convert each radar rainfall rate to accumulated depth by multiplying by the duration it represents.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate radar-rain accumulation from uneven time steps"
+  },
+  {
+    "path": "/atmospheric-science/precipitable-water-integral/",
+    "title": "How do you estimate precipitable water from a humidity profile?",
+    "description": "Precipitable water is the water-vapor mass in a column per unit area, expressed as the liquid depth if all of it condensed.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you estimate precipitable water from a humidity profile"
+  },
+  {
+    "path": "/atmospheric-science/snowpack-density-problems/",
+    "title": "How do you convert snow water equivalent to snowpack density?",
+    "description": "Divide snow water equivalent by snow depth and multiply by liquid water density to find mean snowpack density.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you convert snow water equivalent to snowpack density"
+  },
+  {
+    "path": "/atmospheric-science/dbz-to-linear-reflectivity/",
+    "title": "How do you convert radar reflectivity from dBZ to linear Z?",
+    "description": "A difference of 10 dBZ corresponds to a factor of ten in linear radar reflectivity Z.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you convert radar reflectivity from dBZ to linear Z"
+  },
+  {
+    "path": "/atmospheric-science/radial-velocity-problems/",
+    "title": "Doppler radial velocity practice with a moving supercell",
+    "description": "Doppler radial velocity is the component of target motion along the line from the radar to the target.",
+    "category": "Atmospheric Science",
+    "keywords": "Doppler radial velocity practice with a moving supercell"
+  },
+  {
+    "path": "/atmospheric-science/velocity-folding-problems/",
+    "title": "Velocity folding exercises: how do you unwrap a Doppler measurement?",
+    "description": "A Doppler velocity outside the measurable interval wraps by multiples of twice the Nyquist velocity.",
+    "category": "Atmospheric Science",
+    "keywords": "Velocity folding exercises: how do you unwrap a Doppler measurement"
+  },
+  {
+    "path": "/atmospheric-science/radar-beam-width/",
+    "title": "How wide is a radar beam when it reaches a distant supercell?",
+    "description": "Radar beam width increases with range.",
+    "category": "Atmospheric Science",
+    "keywords": "How wide is a radar beam when it reaches a distant supercell"
+  },
+  {
+    "path": "/atmospheric-science/radar-beam-height-problems/",
+    "title": "How high is the radar beam above a storm at 100 km?",
+    "description": "Estimate the height of a low-elevation radar beam using both its elevation angle and the curvature of an effective Earth.",
+    "category": "Atmospheric Science",
+    "keywords": "How high is the radar beam above a storm at 100 km"
+  },
+  {
+    "path": "/atmospheric-science/velocity-couplet-rotation/",
+    "title": "How is supercell rotation estimated from an inbound–outbound velocity pair?",
+    "description": "Half the difference between paired outbound and inbound Doppler velocities provides a simple radial rotation proxy in a velocity couplet.",
+    "category": "Atmospheric Science",
+    "keywords": "How is supercell rotation estimated from an inbound–outbound velocity pair"
+  },
+  {
+    "path": "/atmospheric-science/differential-reflectivity-problems/",
+    "title": "Differential reflectivity practice: what does positive ZDR mean?",
+    "description": "Differential reflectivity ZDR compares horizontal and vertical linear radar reflectivity.",
+    "category": "Atmospheric Science",
+    "keywords": "Differential reflectivity practice: what does positive ZDR mean"
+  },
+  {
+    "path": "/atmospheric-science/averaging-reflectivity-lab/",
+    "title": "Why does averaging radar dBZ directly change the answer?",
+    "description": "To average physical radar reflectivities, convert dBZ to linear Z, average the linear values, then convert back.",
+    "category": "Atmospheric Science",
+    "keywords": "Why does averaging radar dBZ directly change the answer"
+  },
+  {
+    "path": "/noreasters/great-blizzard-1888/",
+    "title": "What did observers actually measure in the Great Blizzard of 1888?",
+    "description": "Albany’s National Weather Service office lists 46.7 inches of snowfall during the Blizzard of 1888.",
+    "category": "Nor’easters",
+    "keywords": "What did observers actually measure in the Great Blizzard of 1888"
+  },
+  {
+    "path": "/noreasters/ash-wednesday-1962/",
+    "title": "Why did the Ash Wednesday nor’easter of 1962 flood Delaware for days?",
+    "description": "Delaware flooded repeatedly because the Ash Wednesday storm lingered offshore through five high tides.",
+    "category": "Nor’easters",
+    "keywords": "Why did the Ash Wednesday nor’easter of 1962 flood Delaware for days"
+  },
+  {
+    "path": "/noreasters/boston-blizzard-1978/",
+    "title": "Why did the Blizzard of 1978 strand drivers around Boston?",
+    "description": "In February 1978, heavy snow and wind reduced visibility on Boston-area highways while many drivers were still on the road.",
+    "category": "Nor’easters",
+    "keywords": "Why did the Blizzard of 1978 strand drivers around Boston"
+  },
+  {
+    "path": "/noreasters/blizzard-1996/",
+    "title": "Where did the Blizzard of 1996 leave its heaviest snow?",
+    "description": "During the Blizzard of 1996, heavy bands crossed the central Appalachians and the Mid-Atlantic.",
+    "category": "Nor’easters",
+    "keywords": "Where did the Blizzard of 1996 leave its heaviest snow"
+  },
+  {
+    "path": "/noreasters/presidents-day-2003/",
+    "title": "Did the 2003 Presidents’ Day storm set a Baltimore snow record?",
+    "description": "The February 2003 Presidents’ Day storm set a then-record four-day snowfall total of 28.2 inches at Baltimore/Washington International Airport, according to the contemporaneous NWS report.",
+    "category": "Nor’easters",
+    "keywords": "Did the 2003 Presidents’ Day storm set a Baltimore snow record"
+  },
+  {
+    "path": "/noreasters/january-blizzard-2016/",
+    "title": "What made the January 2016 nor’easter so disruptive across the Mid-Atlantic?",
+    "description": "The January 2016 Northeast blizzard disrupted highways, airports and transit because heavy snow and high winds hit a densely traveled region.",
+    "category": "Nor’easters",
+    "keywords": "What made the January 2016 nor’easter so disruptive across the Mid-Atlantic"
+  },
+  {
+    "path": "/atmospheric-science/surface-sensible-heat-flux/",
+    "title": "How do you calculate sensible heat flux beneath a developing storm?",
+    "description": "The bulk sensible heat equation estimates the upward transfer from the surface to the air.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate sensible heat flux beneath a developing storm"
+  },
+  {
+    "path": "/atmospheric-science/latent-flux-evaporation-problems/",
+    "title": "How much evaporation does a given latent heat flux represent?",
+    "description": "Divide the time-integrated latent heat flux by the latent heat per kilogram of water to estimate how much water evaporated per unit area.",
+    "category": "Atmospheric Science",
+    "keywords": "How much evaporation does a given latent heat flux represent"
+  },
+  {
+    "path": "/atmospheric-science/mixed-layer-heating/",
+    "title": "How fast can surface heating warm a well-mixed boundary layer?",
+    "description": "A slab energy budget estimates how fast surface sensible heat would warm a well-mixed boundary layer of fixed depth.",
+    "category": "Atmospheric Science",
+    "keywords": "How fast can surface heating warm a well-mixed boundary layer"
+  },
+  {
+    "path": "/atmospheric-science/bowen-ratio-problems/",
+    "title": "What does a surface Bowen ratio tell you about storm inflow?",
+    "description": "The Bowen ratio is sensible heat flux divided by latent heat flux.",
+    "category": "Atmospheric Science",
+    "keywords": "What does a surface Bowen ratio tell you about storm inflow"
+  },
+  {
+    "path": "/atmospheric-science/surface-albedo-heating/",
+    "title": "How does reflectivity of the ground affect absorbed sunlight before convection?",
+    "description": "A surface with lower albedo absorbs more incoming sunlight when the incident shortwave flux is the same.",
+    "category": "Atmospheric Science",
+    "keywords": "How does reflectivity of the ground affect absorbed sunlight before convection"
+  },
+  {
+    "path": "/atmospheric-science/vapor-flux-problems/",
+    "title": "How do you estimate moisture flux through a storm inflow boundary?",
+    "description": "Estimate water-vapor transport through a storm inflow face by multiplying density, specific humidity, normal wind speed and face area.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you estimate moisture flux through a storm inflow boundary"
+  },
+  {
+    "path": "/atmospheric-science/smoke-mixed-layer-dilution/",
+    "title": "How does turbulent mixing dilute smoke in a deepening mixed layer?",
+    "description": "Mixing a fixed smoke mass into a deeper layer lowers its mean concentration when the added air is clean.",
+    "category": "Atmospheric Science",
+    "keywords": "How does turbulent mixing dilute smoke in a deepening mixed layer"
+  },
+  {
+    "path": "/atmospheric-science/storm-runoff-volume-problems/",
+    "title": "How do you calculate runoff volume after supercell rainfall?",
+    "description": "Multiply rainfall depth by watershed area to find rain volume.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate runoff volume after supercell rainfall"
+  },
+  {
+    "path": "/atmospheric-science/pressure-gradient-acceleration/",
+    "title": "How do you calculate the horizontal pressure-gradient force per unit mass?",
+    "description": "Horizontal pressure-gradient acceleration points from higher toward lower pressure and is proportional to the pressure change per metre.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate the horizontal pressure-gradient force per unit mass"
+  },
+  {
+    "path": "/atmospheric-science/geostrophic-wind-problems/",
+    "title": "Geostrophic wind problems from a height contour map",
+    "description": "On a constant-pressure map, geostrophic wind blows parallel to height contours when Coriolis and the horizontal geopotential gradient are in balance.",
+    "category": "Atmospheric Science",
+    "keywords": "Geostrophic wind problems from a height contour map"
+  },
+  {
+    "path": "/atmospheric-science/storm-rossby-number/",
+    "title": "When can a storm-scale model neglect Earth’s rotation?",
+    "description": "The Rossby number compares inertial acceleration with Coriolis acceleration.",
+    "category": "Atmospheric Science",
+    "keywords": "When can a storm-scale model neglect Earth’s rotation"
+  },
+  {
+    "path": "/atmospheric-science/temperature-advection-problems/",
+    "title": "How do you calculate horizontal temperature advection?",
+    "description": "Horizontal temperature advection is the negative dot product of horizontal wind and the horizontal temperature gradient.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate horizontal temperature advection"
+  },
+  {
+    "path": "/atmospheric-science/convergence-and-ascent/",
+    "title": "What does the continuity equation predict above low-level convergence?",
+    "description": "In incompressible flow, horizontal convergence makes vertical velocity increase with height.",
+    "category": "Atmospheric Science",
+    "keywords": "What does the continuity equation predict above low-level convergence"
+  },
+  {
+    "path": "/atmospheric-science/density-current-speed-problems/",
+    "title": "How do you estimate a gust front’s density-current speed?",
+    "description": "An idealized cold-pool gust front can be scaled as c = Fr√(g′h).",
+    "category": "Atmospheric Science",
+    "keywords": "How do you estimate a gust front’s density-current speed"
+  },
+  {
+    "path": "/atmospheric-science/baroclinic-vorticity-generation/",
+    "title": "Why does baroclinicity generate vorticity along storm outflow?",
+    "description": "Baroclinic vorticity production occurs when pressure and density gradients point in different directions.",
+    "category": "Atmospheric Science",
+    "keywords": "Why does baroclinicity generate vorticity along storm outflow"
+  },
+  {
+    "path": "/atmospheric-science/gradient-richardson-number-problems/",
+    "title": "Gradient Richardson number practice for a sheared inflow layer",
+    "description": "The gradient Richardson number compares stabilizing stratification with vertical wind shear.",
+    "category": "Atmospheric Science",
+    "keywords": "Gradient Richardson number practice for a sheared inflow layer"
+  },
+  {
+    "path": "/atmospheric-science/courant-number-problems/",
+    "title": "CFL condition practice for one-dimensional storm advection",
+    "description": "For the explicit one-dimensional first-order upwind advection exercise, keep the Courant number ",
+    "category": "Atmospheric Science",
+    "keywords": "CFL condition practice for one-dimensional storm advection"
+  },
+  {
+    "path": "/atmospheric-science/upwind-moisture-advection/",
+    "title": "How does an upwind scheme move a moisture pulse?",
+    "description": "An explicit upwind step replaces part of a cell’s old value with the upstream cell’s value.",
+    "category": "Atmospheric Science",
+    "keywords": "How does an upwind scheme move a moisture pulse"
+  },
+  {
+    "path": "/atmospheric-science/pressure-gradient-stencil-problems/",
+    "title": "Central-difference practice using a storm pressure field",
+    "description": "A centered difference estimates the gradient at a grid point from samples on either side of that point.",
+    "category": "Atmospheric Science",
+    "keywords": "Central-difference practice using a storm pressure field"
+  },
+  {
+    "path": "/atmospheric-science/explicit-cloud-diffusion/",
+    "title": "How does an explicit diffusion step smooth a modeled cloud field?",
+    "description": "An explicit diffusion step moves a modeled scalar toward the average of its neighboring values.",
+    "category": "Atmospheric Science",
+    "keywords": "How does an explicit diffusion step smooth a modeled cloud field"
+  },
+  {
+    "path": "/atmospheric-science/euler-parcel-drag-problems/",
+    "title": "Euler time stepping for a rising parcel with drag: worksheet",
+    "description": "Explicit Euler integration updates parcel speed by adding the current acceleration times the time step.",
+    "category": "Atmospheric Science",
+    "keywords": "Euler time stepping for a rising parcel with drag: worksheet"
+  },
+  {
+    "path": "/atmospheric-science/midpoint-parcel-integration/",
+    "title": "Does a midpoint time step improve a parcel trajectory?",
+    "description": "A midpoint step samples acceleration halfway through the interval.",
+    "category": "Atmospheric Science",
+    "keywords": "Does a midpoint time step improve a parcel trajectory"
+  },
+  {
+    "path": "/atmospheric-science/wind-interpolation-problems/",
+    "title": "Linear interpolation exercises for wind on model levels",
+    "description": "Linear interpolation estimates wind between model levels by weighting the measured change according to the fraction of the height interval.",
+    "category": "Atmospheric Science",
+    "keywords": "Linear interpolation exercises for wind on model levels"
+  },
+  {
+    "path": "/atmospheric-science/grid-convergence-order/",
+    "title": "How do you measure numerical convergence in a storm simulation?",
+    "description": "Estimate convergence order by comparing a consistent error metric as grid spacing decreases.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you measure numerical convergence in a storm simulation"
+  },
+  {
+    "path": "/atmospheric-science/warm-bubble-initialization/",
+    "title": "How do you initialize a warm bubble in an idealized supercell model?",
+    "description": "An idealized warm bubble initializes buoyancy by adding a smooth potential-temperature perturbation around a chosen centre.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you initialize a warm bubble in an idealized supercell model"
+  },
+  {
+    "path": "/atmospheric-science/updraft-grid-resolution/",
+    "title": "How many grid cells resolve a simulated supercell updraft?",
+    "description": "Divide the physical width of an updraft by grid spacing to estimate how many nominal cells span it.",
+    "category": "Atmospheric Science",
+    "keywords": "How many grid cells resolve a simulated supercell updraft"
+  },
+  {
+    "path": "/atmospheric-science/supercell-grid-memory/",
+    "title": "How much memory does a three-dimensional supercell grid require?",
+    "description": "Raw grid memory equals the number of cells times the number of stored fields times bytes per field value.",
+    "category": "Atmospheric Science",
+    "keywords": "How much memory does a three-dimensional supercell grid require"
+  },
+  {
+    "path": "/atmospheric-science/storm-boundary-interaction/",
+    "title": "How soon can a supercell interact with a simulation boundary?",
+    "description": "A distance divided by storm speed gives a practical estimate of when a simulated storm reaches a boundary.",
+    "category": "Atmospheric Science",
+    "keywords": "How soon can a supercell interact with a simulation boundary"
+  },
+  {
+    "path": "/atmospheric-science/model-output-sampling/",
+    "title": "Why do saved output times change estimated storm peak intensity?",
+    "description": "Coarse output intervals can miss the strongest simulated updraft even when the model integrates every event internally.",
+    "category": "Atmospheric Science",
+    "keywords": "Why do saved output times change estimated storm peak intensity"
+  },
+  {
+    "path": "/atmospheric-science/updraft-centroid-tracking/",
+    "title": "How do you track an updraft centroid in model output?",
+    "description": "Find an updraft centroid by averaging the positions of cells assigned to the updraft.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you track an updraft centroid in model output"
+  },
+  {
+    "path": "/atmospheric-science/model-water-budget/",
+    "title": "How do you check water-mass conservation in a cloud model?",
+    "description": "Check water conservation by comparing simulated final mass with initial mass plus gains minus losses.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you check water-mass conservation in a cloud model"
+  },
+  {
+    "path": "/atmospheric-science/shear-sweep-storm-persistence/",
+    "title": "How does changing wind shear alter idealized storm organization at fixed buoyancy?",
+    "description": "To isolate wind shear in an idealized storm experiment, keep the buoyancy profile and other model choices fixed and change only the prescribed shear.",
+    "category": "Atmospheric Science",
+    "keywords": "How does changing wind shear alter idealized storm organization at fixed buoyancy"
+  },
+  {
+    "path": "/atmospheric-science/msl-agl-sounding-problems/",
+    "title": "How do you convert sounding heights from MSL to AGL?",
+    "description": "To convert an altitude referenced to mean sea level into height above the sounding station, subtract station elevation.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you convert sounding heights from MSL to AGL"
+  },
+  {
+    "path": "/atmospheric-science/radiosonde-drift/",
+    "title": "How far downwind can a radiosonde drift while sampling a storm environment?",
+    "description": "A radiosonde drifts with the horizontal wind during ascent.",
+    "category": "Atmospheric Science",
+    "keywords": "How far downwind can a radiosonde drift while sampling a storm environment"
+  },
+  {
+    "path": "/atmospheric-science/station-pressure-code-problems/",
+    "title": "How do you decode sea-level pressure from a station plot?",
+    "description": "The common three-digit sea-level pressure code gives the last three digits of pressure in tenths of a hectopascal.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you decode sea-level pressure from a station plot"
+  },
+  {
+    "path": "/atmospheric-science/infrared-cloud-top-height/",
+    "title": "What does an infrared brightness temperature tell you about a storm top?",
+    "description": "For an opaque infrared cloud, matching brightness temperature to an environmental temperature profile can give an approximate emission height.",
+    "category": "Atmospheric Science",
+    "keywords": "What does an infrared brightness temperature tell you about a storm top"
+  },
+  {
+    "path": "/atmospheric-science/optical-depth-transmission-problems/",
+    "title": "How do you estimate visible-light transmission through a cloud?",
+    "description": "The direct beam passing through a cloud is reduced by a factor e to the power of minus optical depth.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you estimate visible-light transmission through a cloud"
+  },
+  {
+    "path": "/atmospheric-science/storm-top-parallax/",
+    "title": "How much does satellite viewing angle displace a tall storm top?",
+    "description": "A satellite viewing a cloud off nadir can place the cloud top away from its actual ground location.",
+    "category": "Atmospheric Science",
+    "keywords": "How much does satellite viewing angle displace a tall storm top"
+  },
+  {
+    "path": "/atmospheric-science/station-anomaly-problems/",
+    "title": "How do you compute a storm-time anomaly from station climate normals?",
+    "description": "A temperature anomaly is the observed value minus its climate normal for the same station and statistic.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you compute a storm-time anomaly from station climate normals"
+  },
+  {
+    "path": "/atmospheric-science/gust-front-sensor-response/",
+    "title": "How can a slow temperature sensor smooth a gust-front passage?",
+    "description": "A first-order sensor approaches a sudden air temperature change exponentially.",
+    "category": "Atmospheric Science",
+    "keywords": "How can a slow temperature sensor smooth a gust-front passage"
+  },
+  {
+    "path": "/atmospheric-science/straight-hodograph-helicity-problems/",
+    "title": "How do you calculate storm-relative helicity from a straight hodograph segment?",
+    "description": "A straight hodograph segment contributes the signed cross product of its upper and lower storm-relative wind endpoints to the discrete storm-relative helicity sum.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate storm-relative helicity from a straight hodograph segment"
+  },
+  {
+    "path": "/atmospheric-science/storm-motion-helicity-sensitivity/",
+    "title": "How much does storm motion change helicity on the same wind profile?",
+    "description": "Changing storm motion changes the origin from which a hodograph’s signed area is measured.",
+    "category": "Atmospheric Science",
+    "keywords": "How much does storm motion change helicity on the same wind profile"
+  },
+  {
+    "path": "/atmospheric-science/signed-helicity-problems/",
+    "title": "How do you combine positive and negative helicity contributions?",
+    "description": "Add positive and negative storm-relative helicity contributions separately, then sum those two signed totals for net helicity.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you combine positive and negative helicity contributions"
+  },
+  {
+    "path": "/atmospheric-science/srh-layer-bounds/",
+    "title": "How do layer bounds change 0–1 km and 0–3 km SRH?",
+    "description": "The depth of integration changes storm-relative helicity.",
+    "category": "Atmospheric Science",
+    "keywords": "How do layer bounds change 0–1 km and 0–3 km SRH"
+  },
+  {
+    "path": "/atmospheric-science/supercell-composite-problems/",
+    "title": "How do you calculate the supercell composite parameter with effective-layer inputs?",
+    "description": "The supercell composite parameter multiplies normalized most-unstable CAPE, effective storm-relative helicity and an effective bulk shear factor.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you calculate the supercell composite parameter with effective-layer inputs"
+  },
+  {
+    "path": "/atmospheric-science/effective-vs-fixed-stp/",
+    "title": "Why do effective-layer and fixed-layer tornado parameters differ?",
+    "description": "Fixed-layer and effective-layer tornado parameters use different parcel and wind-layer definitions.",
+    "category": "Atmospheric Science",
+    "keywords": "Why do effective-layer and fixed-layer tornado parameters differ"
+  },
+  {
+    "path": "/atmospheric-science/convective-brn-problems/",
+    "title": "How do you compute the bulk Richardson number for convection?",
+    "description": "The bulk Richardson number for convection compares buoyancy energy with a bulk shear energy scale.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you compute the bulk Richardson number for convection"
+  },
+  {
+    "path": "/atmospheric-science/model-updraft-helicity/",
+    "title": "How do you integrate updraft helicity on a model grid?",
+    "description": "Updraft helicity integrates the product of vertical velocity and vertical vorticity over a specified height layer in model output.",
+    "category": "Atmospheric Science",
+    "keywords": "How do you integrate updraft helicity on a model grid"
+  },
+  {
+    "path": "/noreasters/snow-band-formation/",
+    "title": "Why do narrow snow bands form in a nor’easter?",
+    "description": "Narrow nor’easter snow bands form where ascent concentrates moisture and ice growth into a strip.",
+    "category": "Nor’easters",
+    "keywords": "Why do narrow snow bands form in a nor’easter"
+  },
+  {
+    "path": "/noreasters/dry-slot/",
+    "title": "What does a dry slot mean for snow in a nor’easter?",
+    "description": "A dry slot is relatively dry air wrapping into a cyclone.",
+    "category": "Nor’easters",
+    "keywords": "What does a dry slot mean for snow in a nor’easter"
+  },
+  {
+    "path": "/noreasters/stalled-storms/",
+    "title": "Why can a nor’easter stall through several high tides?",
+    "description": "A nor’easter can stall when the steering pattern moves slowly or a blocking ridge impedes progression.",
+    "category": "Nor’easters",
+    "keywords": "Why can a nor’easter stall through several high tides"
+  },
+  {
+    "path": "/noreasters/model-track-disagreement/",
+    "title": "Why do two nor’easter forecast models move the storm differently?",
+    "description": "Forecast models can move a nor’easter differently because they initialize the atmosphere differently and approximate physical processes on different grids.",
+    "category": "Nor’easters",
+    "keywords": "Why do two nor’easter forecast models move the storm differently"
+  },
+  {
+    "path": "/noreasters/40n-70w-benchmark/",
+    "title": "What does the 40°N, 70°W benchmark mean for New England snow?",
+    "description": "The 40°N, 70°W benchmark is a reference point in the Atlantic south of Cape Cod.",
+    "category": "Nor’easters",
+    "keywords": "What does the 40°N, 70°W benchmark mean for New England snow"
+  },
+  {
+    "path": "/noreasters/commute-timing/",
+    "title": "How do I tell when the worst part of a nor’easter will reach my commute?",
+    "description": "Compare your departure and arrival with the hourly forecast along the whole route.",
+    "category": "Nor’easters",
+    "keywords": "How do I tell when the worst part of a nor’easter will reach my commute"
+  },
+  {
+    "path": "/noreasters/town-warnings/",
+    "title": "Where do I find an official nor’easter warning for my town?",
+    "description": "For US towns use the National Weather Service point forecast and active alerts.",
+    "category": "Nor’easters",
+    "keywords": "Where do I find an official nor’easter warning for my town"
+  },
+  {
+    "path": "/noreasters/wet-snow-power-outages/",
+    "title": "Why can a nor’easter knock out power with just a few inches of snow?",
+    "description": "Wet snow can cling to branches and wires.",
+    "category": "Nor’easters",
+    "keywords": "Why can a nor’easter knock out power with just a few inches of snow"
+  },
+  {
+    "path": "/noreasters/high-tide-coastal-flooding/",
+    "title": "How does a nor’easter flood the coast at high tide?",
+    "description": "A nor’easter floods the coast when storm-driven water combines with the tide and waves to push water above local thresholds.",
+    "category": "Nor’easters",
+    "keywords": "How does a nor’easter flood the coast at high tide"
+  },
+  {
+    "path": "/noreasters/new-jersey-back-bay-flooding/",
+    "title": "Why does nor’easter flooding linger in New Jersey back bays?",
+    "description": "New Jersey back-bay flooding can linger because water that moves in through inlets and over low terrain takes time to drain.",
+    "category": "Nor’easters",
+    "keywords": "Why does nor’easter flooding linger in New Jersey back bays"
+  },
+  {
+    "path": "/noreasters/beach-erosion-and-overwash/",
+    "title": "What happens to beaches and dunes during a nor’easter?",
+    "description": "Waves can erode the beach face, hit a dune, overtop it, or submerge it depending on total water level and dune elevation.",
+    "category": "Nor’easters",
+    "keywords": "What happens to beaches and dunes during a nor’easter"
+  },
+  {
+    "path": "/noreasters/buoy-wave-heights/",
+    "title": "How big are the waves during a nor’easter?",
+    "description": "Nor’easter wave height varies with wind strength, fetch, duration and location.",
+    "category": "Nor’easters",
+    "keywords": "How big are the waves during a nor’easter"
+  },
+  {
+    "path": "/noreasters/snow-water-content/",
+    "title": "How much water is in a foot of nor’easter snow?",
+    "description": "A foot of snow contains different amounts of water depending on its snow-to-liquid ratio.",
+    "category": "Nor’easters",
+    "keywords": "How much water is in a foot of nor’easter snow"
+  },
+  {
+    "path": "/noreasters/road-refreeze/",
+    "title": "Why do roads refreeze after the nor’easter ends?",
+    "description": "Roads can refreeze after a nor’easter when meltwater or standing water remains and pavement temperature drops below freezing.",
+    "category": "Nor’easters",
+    "keywords": "Why do roads refreeze after the nor’easter ends"
+  },
+  {
+    "path": "/noreasters/rain-on-snow-runoff/",
+    "title": "Can a rainy nor’easter melt an existing snowpack and raise river levels?",
+    "description": "A rainy nor’easter can generate runoff by adding rain and melting existing snow.",
+    "category": "Nor’easters",
+    "keywords": "Can a rainy nor’easter melt an existing snowpack and raise river levels"
+  },
+  {
+    "path": "/noreasters/boston-harbor-vs-worcester/",
+    "title": "Boston Harbor or Worcester: why can the same nor’easter feel different?",
+    "description": "Boston Harbor and Worcester can experience different precipitation and wind in the same nor’easter.",
+    "category": "Nor’easters",
+    "keywords": "Boston Harbor or Worcester: why can the same nor’easter feel different"
+  },
+  {
+    "path": "/noreasters/long-island-shores/",
+    "title": "What does a nor’easter mean for Long Island’s north and south shores?",
+    "description": "Long Island’s south shore faces the open Atlantic and its north shore faces Long Island Sound.",
+    "category": "Nor’easters",
+    "keywords": "What does a nor’easter mean for Long Island’s north and south shores"
+  },
+  {
+    "path": "/noreasters/philadelphia-rain-snow-line/",
+    "title": "Why does the Philadelphia rain–snow line shift along I-95?",
+    "description": "The Philadelphia rain–snow line shifts as coastal air, the inland cold layer and storm-driven cooling compete.",
+    "category": "Nor’easters",
+    "keywords": "Why does the Philadelphia rain–snow line shift along I-95"
+  },
+  {
+    "path": "/noreasters/dc-vs-blue-ridge/",
+    "title": "Why do Washington, DC and the Blue Ridge get different nor’easter totals?",
+    "description": "Washington, DC and the Blue Ridge can see different snow totals because the region straddles important temperature, elevation and moisture gradients during coastal storms.",
+    "category": "Nor’easters",
+    "keywords": "Why do Washington, DC and the Blue Ridge get different nor’easter totals"
+  },
+  {
+    "path": "/noreasters/halifax-harbour/",
+    "title": "How does a nor’easter affect Halifax Harbour?",
+    "description": "A nor’easter near Halifax Harbour can bring strong onshore winds, rain or snow, and rough marine conditions.",
+    "category": "Nor’easters",
+    "keywords": "How does a nor’easter affect Halifax Harbour"
+  },
+  {
+    "path": "/noreasters/albany-hills-vs-valley/",
+    "title": "Why can an Albany-area nor’easter bury the hills and spare the valley?",
+    "description": "An Albany-area nor’easter can produce deep snow in the surrounding hills while valleys see a mix or less accumulation.",
+    "category": "Nor’easters",
+    "keywords": "Why can an Albany-area nor’easter bury the hills and spare the valley"
+  },
+  {
+    "path": "/noreasters/cape-cod-ferry-weather/",
+    "title": "What should Cape Cod ferry passengers check before a nor’easter?",
+    "description": "Before a Cape Cod ferry trip during a nor’easter, check the ferry operator’s notice for your actual sailing and the NWS marine forecast for the crossing.",
+    "category": "Nor’easters",
+    "keywords": "What should Cape Cod ferry passengers check before a nor’easter"
+  },
+  {
+    "path": "/noreasters/winter-outlook-2026-27/",
+    "title": "How should I read the 2026–27 winter outlook for nor’easters?",
+    "description": "The November 19, 2026 CPC outlook favors a warmer December–February across the Northeast and above-normal total precipitation in much of the region.",
+    "category": "Nor’easters",
+    "keywords": "How should I read the 2026–27 winter outlook for nor’easters"
+  },
+  {
+    "path": "/noreasters/north-atlantic-oscillation/",
+    "title": "What does a negative NAO mean for East Coast nor’easters?",
+    "description": "A negative North Atlantic Oscillation generally means the usual pressure contrast across the North Atlantic is weaker.",
+    "category": "Nor’easters",
+    "keywords": "What does a negative NAO mean for East Coast nor’easters"
+  },
+  {
+    "path": "/noreasters/storm-season/",
+    "title": "When is nor’easter season, and can one happen in summer?",
+    "description": "Nor’easters can occur in any month, but the National Weather Service identifies September through April as the period when they are most frequent and violent.",
+    "category": "Nor’easters",
+    "keywords": "When is nor’easter season, and can one happen in summer"
+  },
+  {
+    "path": "/noreasters/worst-storms-by-metric/",
+    "title": "Which nor’easter was the worst? Three ways to rank the storms",
+    "description": "The worst nor’easter depends on what you measure.",
+    "category": "Nor’easters",
+    "keywords": "Which nor’easter was the worst Three ways to rank the storms"
+  },
+  {
+    "path": "/noreasters/local-snowfall-records/",
+    "title": "How can I tell if a nor’easter broke my town’s snowfall record?",
+    "description": "Check your town’s official station, observation window and existing record before declaring a nor’easter broke it.",
+    "category": "Nor’easters",
+    "keywords": "How can I tell if a nor’easter broke my town’s snowfall record"
+  },
+  {
+    "path": "/noreasters/january-2022-snowfall-cutoff/",
+    "title": "Why did the January 2022 nor’easter produce a sharp snowfall cutoff in New England?",
+    "description": "The January 2022 blizzard concentrated its heaviest snow in an eastern band.",
+    "category": "Nor’easters",
+    "keywords": "Why did the January 2022 nor’easter produce a sharp snowfall cutoff in New England"
+  },
+  {
+    "path": "/noreasters/halloween-storm-1991/",
+    "title": "How did the 1991 Halloween nor’easter become the Perfect Storm?",
+    "description": "The 1991 Halloween nor’easter became known as the Perfect Storm after a frontal low, strong high pressure to its north and moisture from Hurricane Grace contributed to a severe maritime event.",
+    "category": "Nor’easters",
+    "keywords": "How did the 1991 Halloween nor’easter become the Perfect Storm"
+  },
+  {
+    "path": "/noreasters/march-superstorm-1993/",
+    "title": "How did the March 1993 Superstorm bring snow and severe weather at once?",
+    "description": "The March 1993 Superstorm brought snow and severe thunderstorms at once because different sectors of its circulation contained different air masses.",
+    "category": "Nor’easters",
+    "keywords": "How did the March 1993 Superstorm bring snow and severe weather at once"
+  },
+  {
+    "path": "/noreasters/boston-winter-2015/",
+    "title": "Why was Boston’s winter of 2015 so snowy?",
+    "description": "Boston’s 2014–15 snowfall record came from a concentrated sequence of storms from late January through February.",
+    "category": "Nor’easters",
+    "keywords": "Why was Boston’s winter of 2015 so snowy"
+  }
 ];

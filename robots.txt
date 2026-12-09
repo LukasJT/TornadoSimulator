@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /work/
+Disallow: /dist/
 
 Sitemap: https://www.tornadosimulator.net/sitemap.xml

@@ -1,0 +1,19 @@
+/* Shared styles for long-form data articles (tables, event lists, call-to-action). */
+.data-table{width:100%;border-collapse:collapse;margin:20px 0 28px;font-size:15px;background:#fff}
+.data-table th,.data-table td{padding:10px 12px;border-bottom:1px solid var(--line,#dfe3e8);text-align:left;vertical-align:top}
+.data-table th{font-weight:600;color:var(--muted,#535966);font-size:13px;text-transform:uppercase;letter-spacing:.04em;background:#f6f7f9}
+.data-table td:not(:first-child){font-variant-numeric:tabular-nums}
+.data-table tbody tr:hover{background:#fafbfc}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.event-list{list-style:none;padding:0;margin:18px 0}
+.event-list li{padding:14px 16px;margin:0 0 10px;background:#fff;border:1px solid var(--line,#dfe3e8);border-left:4px solid var(--red,#a02818);line-height:1.55}
+.cta-box{margin:32px 0;padding:22px 24px;background:#14161c;color:#fff;border-radius:4px}
+.cta-box h3{margin:0 0 6px;font-family:var(--serif,Georgia,serif);color:#fff}
+.cta-box p{margin:0 0 12px;color:#d8dbe0}
+.cta-box a{display:inline-block;padding:10px 16px;background:var(--red,#a02818);color:#fff;text-decoration:none;font-weight:600;border-radius:3px}
+.cta-box a:hover{filter:brightness(1.1)}
+.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0}
+.compare-grid div{background:#fff;border:1px solid var(--line,#dfe3e8);padding:16px}
+.compare-grid strong{display:block;font-family:var(--serif,Georgia,serif);font-size:20px;margin-bottom:4px}
+@media (max-width:640px){.data-table{font-size:14px}.data-table th,.data-table td{padding:8px}}
+.answer strong:not(:first-child){font-family:inherit;font-size:inherit}
