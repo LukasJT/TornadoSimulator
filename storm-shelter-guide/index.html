@@ -1,253 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Storm Shelter Guide — Types, Costs, FEMA Ratings Compared</title>
-<meta name="description" content="Underground vs. above-ground, safe rooms vs. community shelters. Compare storm shelter types, cost ranges, FEMA P-320/361 compliance, installation and space requirements. Helps you decide what's right for your home." />
-<meta name="twitter:description" content="Underground vs. above-ground, safe rooms vs. community shelters. Compare storm shelter types, cost ranges, FEMA P-320/361 compliance, installation and space requirements. Helps you decide what's right for your home." />
-<meta name="twitter:title" content="Storm Shelter Guide — Types, Costs, FEMA Ratings Compared" />
-<meta name="twitter:card" content="summary" />
-<meta property="og:site_name" content="Tornado Hub" />
-<meta name="keywords" content="storm shelter guide, storm shelter comparison, tornado shelter, FEMA safe room, safe room cost, underground vs above ground shelter" />
-<meta property="og:title" content="Storm Shelter Guide — Types, Costs, FEMA Ratings Compared" />
-<meta property="og:description" content="Underground vs. above-ground, safe rooms vs. community shelters. Compare storm shelter types, cost ranges, FEMA P-320/361 compliance, installation and space requirements. Helps you decide what's right for your home." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://www.tornadosimulator.net/storm-shelter-guide/" />
-<link rel="canonical" href="https://www.tornadosimulator.net/storm-shelter-guide/" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-:root { --bg:#fbfaf7; --bg-alt:#f4f1ea; --surface:#fff; --text:#14161c; --text-secondary:#4a5061; --text-muted:#8b8f9c; --border:#e5e1d8; --accent:#a02818; --link:#1e3a5f; --serif:"Fraunces",Georgia,serif; --sans:"Inter",sans-serif; }
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65}
-a{color:var(--link);text-decoration:none} a:hover{color:var(--accent);text-decoration:underline}
-.nav{background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-.nav-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.nav-brand{font-family:var(--serif);font-weight:700;font-size:20px;text-decoration:none;color:var(--text)}
-.nav-links{display:flex;gap:4px;flex-wrap:wrap}
-.nav-links a{color:var(--text-secondary);padding:8px 14px;font-size:14px;font-weight:500;border-radius:6px}
-.nav-links a:hover{background:var(--bg-alt);color:var(--text)}
-.nav-links a.cta{background:var(--accent);color:white;font-weight:600}
-.hero{padding:40px 20px 24px;text-align:center;max-width:720px;margin:0 auto}
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-h1{font-family:var(--serif);font-size:clamp(30px,4.5vw,42px);font-weight:700;letter-spacing:-0.02em;margin-bottom:12px}
-h1 em{color:var(--accent);font-style:italic;font-weight:400}
-.hero p{color:var(--text-secondary);font-size:16px}
-.wrap{max-width:900px;margin:20px auto 40px;padding:0 20px}
-.shelter{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:26px 30px;margin-bottom:18px}
-.shelter-head{display:flex;align-items:baseline;gap:16px;margin-bottom:14px;flex-wrap:wrap}
-.shelter-name{font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:-0.01em}
-.price-tag{margin-left:auto;background:rgba(160,40,24,0.09);color:var(--accent);padding:5px 12px;font-family:monospace;font-size:14px;font-weight:700;border-radius:6px}
-.shelter-desc{color:var(--text-secondary);font-size:15px;margin-bottom:16px}
-.pros-cons{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-@media (max-width:600px){.pros-cons{grid-template-columns:1fr}}
-.pros,.cons{padding:14px 18px;border-radius:8px}
-.pros{background:rgba(45,106,79,0.08);border-left:3px solid #2d6a4f}
-.cons{background:rgba(184,98,15,0.09);border-left:3px solid #b8620f}
-.pros h4,.cons h4{font-family:var(--serif);font-size:14px;margin-bottom:6px}
-.pros h4{color:#2d6a4f} .cons h4{color:#b8620f}
-.pros ul,.cons ul{margin-left:20px;font-size:13px;color:var(--text-secondary)}
-.pros li,.cons li{margin-bottom:3px}
-.spec-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}
-.spec{background:var(--bg-alt);border-radius:6px;padding:10px;text-align:center}
-.spec-lbl{font-size:10px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;font-weight:600}
-.spec-val{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--text);margin-top:2px}
-.callout{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:6px;padding:20px 24px;margin:26px 0}
-.callout h3{font-family:var(--serif);font-size:19px;margin-bottom:8px}
-.callout p{color:var(--text-secondary);font-size:14px;margin:0}
-.footer{text-align:center;padding:24px;border-top:1px solid var(--border);background:var(--bg-alt);color:var(--text-muted);font-size:13px}
-.inline-ad{text-align:center;margin:24px auto;max-width:728px;overflow:hidden}
-</style>
-
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-<script type="application/ld+json" data-seo="page">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.tornadosimulator.net/storm-shelter-guide/#webpage","url":"https://www.tornadosimulator.net/storm-shelter-guide/","name":"Storm Shelter Guide — Types, Costs, FEMA Ratings Compared","description":"Underground vs. above-ground, safe rooms vs. community shelters. Compare storm shelter types, cost ranges, FEMA P-320/361 compliance, installation and space requirements. Helps you decide what's right for your home.","isPartOf":{"@id":"https://www.tornadosimulator.net/#website"},"publisher":{"@id":"https://www.tornadosimulator.net/#organization"},"inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://www.tornadosimulator.net/storm-shelter-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.tornadosimulator.net/"},{"@type":"ListItem","position":2,"name":"Storm Shelter Guide — Types, Costs, FEMA Ratings Compared","item":"https://www.tornadosimulator.net/storm-shelter-guide/"}]}]}
-</script><link rel="stylesheet" href="/assets/site-shell.css?v=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Storm Shelter Guide: Types, FEMA Ratings, Costs and How to Choose | Tornado Hub</title>
+<meta name="description" content="Underground vs. above-ground tornado shelters, what the FEMA P-361 and ICC 500 ratings mean, typical installed costs, community shelters, rebates, and the questions to ask an installer before you buy.">
+<link rel="canonical" href="https://www.tornadosimulator.net/storm-shelter-guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Storm Shelter Guide: Types, FEMA Ratings, Costs and How to Choose">
+<meta property="og:description" content="Underground vs. above-ground tornado shelters, what the FEMA P-361 and ICC 500 ratings mean, typical installed costs, community shelters, rebates, and the questions to ask an installer before you buy.">
+<meta property="og:url" content="https://www.tornadosimulator.net/storm-shelter-guide/">
+<meta property="og:image" content="https://www.tornadosimulator.net/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-shell.css?v=1">
+<link rel="stylesheet" href="/assets/search-answer.css?v=1">
+<link rel="stylesheet" href="/assets/state-data-guides.css?v=1">
+<link rel="stylesheet" href="/assets/editorial.css?v=2">
 <script src="/assets/site-shell.js?v=1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Storm Shelter Guide: How to Choose a Tornado Shelter or Safe Room", "description": "Underground vs. above-ground tornado shelters, what the FEMA P-361 and ICC 500 ratings mean, typical installed costs, community shelters, rebates, and the questions to ask an installer before you buy.", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "Tornado Hub", "url": "https://www.tornadosimulator.net/about/"}, "publisher": {"@type": "Organization", "name": "Tornado Hub", "logo": {"@type": "ImageObject", "url": "https://www.tornadosimulator.net/logo.png"}}, "mainEntityOfPage": "https://www.tornadosimulator.net/storm-shelter-guide/", "image": "https://www.tornadosimulator.net/logo.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tornadosimulator.net/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.tornadosimulator.net/articles/"}, {"@type": "ListItem", "position": 3, "name": "Storm shelter guide", "item": "https://www.tornadosimulator.net/storm-shelter-guide/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the safest type of tornado shelter?", "acceptedAnswer": {"@type": "Answer", "text": "Any shelter built and installed to FEMA P-361 or ICC 500 is designed to protect occupants from the strongest tornadoes. Above-ground and below-ground shelters that meet the standard are considered equally protective."}}, {"@type": "Question", "name": "How much does a tornado shelter cost?", "acceptedAnswer": {"@type": "Answer", "text": "Typical installed prices in 2026 range from about $3,000 to $7,500 for in-garage below-ground shelters, and $4,500 to $12,000 for above-ground safe rooms. Custom and larger shelters cost more."}}, {"@type": "Question", "name": "Is a basement as safe as a storm shelter?", "acceptedAnswer": {"@type": "Answer", "text": "A basement is very good protection and much safer than any above-ground room, but it is not engineered to the same standard as a rated safe room. In a violent tornado, debris and collapsing floors can still cause injuries in a basement."}}, {"@type": "Question", "name": "Can above-ground shelters survive an EF5 tornado?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if they meet FEMA P-361 or ICC 500. They are designed for 250 mph winds and tested against heavy debris impact, and they have protected occupants during direct hits from violent tornadoes."}}, {"@type": "Question", "name": "Are there grants for storm shelters?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. FEMA hazard mitigation funding, administered by states and local governments, has paid for many residential safe room rebates, typically covering a share of the cost. Check with your state emergency management agency."}}]}</script>
 <link rel="stylesheet" href="/assets/ads.css?v=20260912">
 </head>
-<body>
+<a class="th-skip" href="#main-content">Skip to content</a><nav class="th-nav" aria-label="Menu"><div class="th-nav-inner"><a href="/" class="th-brand"><svg viewBox="0 0 32 36" fill="none" aria-hidden="true"><path d="M3 5h26M6 11h22M10 17h15M13 23h9M16 29h4M18 34h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Tornado Hub</a><button class="th-menu" type="button" aria-expanded="false" aria-controls="th-primary-links">Menu</button><div class="th-links" id="th-primary-links"><a href="/articles/">Guides</a><a href="/state-tornado-data/">State data</a><a href="/live-tornado-warnings-north-america/">Live warnings</a><a href="/safety/">Safety</a><a href="/search/">Search</a><a href="/simulator/" class="th-launch">Simulator ↗</a></div></div></nav>
 
-<a class="th-skip" href="#main-content">Skip to content</a><nav class="th-nav" aria-label="Menu"><div class="th-nav-inner"><a href="/" class="th-brand"><svg viewBox="0 0 32 36" fill="none" aria-hidden="true"><path d="M3 5h26M6 11h22M10 17h15M13 23h9M16 29h4M18 34h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Tornado Hub</a><button class="th-menu" type="button" aria-expanded="false" aria-controls="th-primary-links">Menu</button><div class="th-links" id="th-primary-links"><a href="/articles/">Guides</a><a href="/tornado-forecast/">Forecast</a><a href="/games/">Games</a><a href="/safety/">Safety</a><a href="/search/">Search</a><a href="/simulator/" class="th-launch">Simulator ↗</a></div></div></nav><noscript><style>.th-links{display:flex!important}.th-menu{display:none!important}</style></noscript>
+<div class="crumb"><a href="/">Home</a> / <a href="/articles/">Guides</a> / Storm shelter guide</div>
+<main id="main-content" class="article">
+<header class="article-header"><div class="eyebrow">Buyer&#x27;s guide · Updated December 9, 2026</div><h1>Storm Shelter Guide: How to Choose a Tornado Shelter or Safe Room</h1>
+<p class="lede">A properly built safe room is the only place in a home designed to protect you from an EF5 tornado. Here is how to tell a real one from a box with a door, which type fits your home, and what it should cost.</p></header>
+<div class="answer"><strong>Quick answer</strong><br>Buy a shelter that meets <strong>FEMA P-361</strong> or the <strong>ICC 500</strong> standard. Those shelters are designed for <strong>250 mph winds</strong> and tested against a <strong>15-pound 2×4 fired at 100 mph</strong>. <strong>Below-ground</strong> shelters (in the garage floor or yard) are usually cheapest, typically about $3,000–$8,000 installed. <strong>Above-ground safe rooms</strong> are accessible for people with limited mobility and usually run about $4,500–$12,000. Both types protect equally well when they meet the standard.</div>
+<nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#rating">The rating that matters: FEMA P-361 and ICC 500</a></li><li><a href="#types">Types of storm shelters</a></li><li><a href="#no-shelter">What to do if you don't have a shelter</a></li><li><a href="#community">Community storm shelters</a></li><li><a href="#money">Rebates, grants and tax breaks</a></li><li><a href="#buying">Questions to ask before you buy</a></li><li><a href="#stock">Stocking your shelter</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 
-<section class="hero">
-  <div class="eyebrow">🛖 Buyer's guide</div>
-  <h1 id="main-content" tabindex="-1">Storm <em>shelter</em> comparison guide</h1>
-  <p>Underground vs. above-ground, single-family vs. community. What the FEMA standards actually mean, what things really cost, and which shelter is right for your home.</p>
+<section><h2 id="rating">The rating that matters: FEMA P-361 and ICC 500</h2>
+<p>Anything can be marketed as a "storm shelter." The difference between a real safe room and an expensive closet is engineering and testing. Two documents define it:</p>
+<ul>
+<li><strong>FEMA P-361</strong>, <em>Safe Rooms for Tornadoes and Hurricanes</em>: FEMA's design criteria, which is required for safe rooms funded by FEMA grants. FEMA P-320, <em>Taking Shelter from the Storm</em>, applies the same criteria to homes and small businesses and includes construction plans.</li>
+<li><strong>ICC 500</strong>, the International Code Council's standard for storm shelters, referenced by building codes. Some states require it for new schools in tornado-prone areas.</li>
+</ul>
+<p>For tornadoes, both call for a design wind speed of <strong>250 mph</strong> in the most tornado-prone parts of the U.S., and for walls, roof and door to stop a 15-pound 2×4 traveling at <strong>100 mph horizontally</strong> (and about 67 mph vertically, for the roof). The door, latches and hinges are tested as an assembly, because doors are the weakest point of most shelters.</p>
+<div class="callout"><strong>Ask for proof.</strong> A reputable manufacturer can show third-party test reports for the exact model and door, often from the National Wind Institute at Texas Tech University. Members of the National Storm Shelter Association (NSSA) have their products verified against ICC 500. "Built to FEMA guidelines," without test documentation, is not the same thing.</div>
 </section>
 
-<div class="wrap">
+<section><h2 id="types">Types of storm shelters</h2>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Type</th><th>Typical installed cost</th><th>Best for</th><th>Watch out for</th></tr></thead><tbody>
+<tr><td>In-garage below-ground (steel or concrete)</td><td>$3,000–$7,500</td><td>Existing homes with a garage slab; fastest access from inside</td><td>Cars must be moved to open it; tight space; not wheelchair accessible</td></tr>
+<tr><td>Yard in-ground (concrete or steel)</td><td>$4,000–$10,000</td><td>Homes without a usable garage; larger families</td><td>You have to go outside to reach it; drainage and flooding; door can be blocked by debris</td></tr>
+<tr><td>Above-ground steel safe room</td><td>$4,500–$10,000</td><td>Accessibility; no excavation; can double as a closet or pantry</td><td>Must be anchored to an adequate slab; takes floor space</td></tr>
+<tr><td>Above-ground concrete or masonry safe room</td><td>$5,000–$12,000</td><td>New construction or major remodels</td><td>Best planned during design; harder to retrofit</td></tr>
+<tr><td>Basement safe room (reinforced room in a basement)</td><td>$3,000–$10,000</td><td>Homes that already have a basement</td><td>An ordinary basement is good shelter but not a rated safe room</td></tr>
+<tr><td>Community safe room</td><td>Free to use</td><td>Mobile home parks, apartments, neighborhoods, schools</td><td>Travel time; opening policies; must be reachable before the tornado</td></tr>
+</tbody></table></div>
+<p>Prices are typical U.S. installed ranges for 2026 and vary by region, size, soil and site access. See our full breakdown of <a href="/tornado-shelter-cost/">storm shelter costs</a>.</p>
+<h3>Below-ground or above-ground: which is safer?</h3>
+<p>When both are built and installed to FEMA P-361 or ICC 500, both are designed to protect the people inside from the same extreme tornado. The choice comes down to your home and household:</p>
+<ul>
+<li><strong>Choose above-ground</strong> if anyone in the home uses a wheelchair or has trouble with stairs, if your area has a high water table or floods, or if you want to reach the shelter without going outside.</li>
+<li><strong>Choose below-ground</strong> if cost is the main factor, if you have a garage slab that can be cut, or if you don't want to give up floor space.</li>
+</ul>
+<p>The best shelter is the one you can reach in well under a minute, day or night. A yard shelter 50 yards from the back door in a dark thunderstorm can be harder to use than people expect.</p>
+</section>
 
-<div class="callout">
-  <h3>The FEMA rating you actually want</h3>
-  <p>A shelter rated to <strong>FEMA P-320 (residential)</strong> or <strong>ICC 500</strong> is engineered to survive a direct EF5 hit — winds of 250 mph and impacts from a 15-lb 2×4 traveling at 100 mph. Anything less is not a real safe room. Look for the rating in writing before you buy.</p>
-</div>
+<section><h2 id="no-shelter">What to do if you don't have a shelter</h2>
+<p>Most American homes don't have a rated safe room. In a house with a basement, the basement is your best option. Without one, a small interior room on the lowest floor, such as a closet or bathroom, is the next best. Our guides to <a href="/tornado-shelter-without-basement/">sheltering without a basement</a>, <a href="/best-room-during-tornado/">choosing the best room</a> and <a href="/storm-shelter-vs-basement/">storm shelter vs. basement</a> go into detail.</p>
+<p>If you live in a <a href="/mobile-home-tornado-safety/">mobile home</a>, find the nearest community shelter or sturdy building and make a plan to get there when a tornado watch is issued, before any warning.</p>
+</section>
 
-<div class="shelter">
-  <div class="shelter-head">
-    <div class="shelter-name">Underground concrete cellar</div>
-    <div class="price-tag">$4,000-$10,000</div>
-  </div>
-  <p class="shelter-desc">A concrete-walled shelter buried at least partially below ground — traditionally a "storm cellar" separate from the house, though modern installs are often in the garage floor or backyard.</p>
-  <div class="pros-cons">
-    <div class="pros"><h4>Pros</h4><ul>
-      <li>Highest natural protection — earth around it absorbs impact</li>
-      <li>Cool during summer</li>
-      <li>Long lifespan (50+ years)</li>
-      <li>Can double as root cellar</li>
-    </ul></div>
-    <div class="cons"><h4>Cons</h4><ul>
-      <li>Requires excavation — hard to retrofit</li>
-      <li>Water intrusion risk if drainage is poor</li>
-      <li>Not accessible for wheelchair users</li>
-      <li>Debris can block the exit door</li>
-    </ul></div>
-  </div>
-  <div class="spec-row">
-    <div class="spec"><div class="spec-lbl">Capacity</div><div class="spec-val">6-8 people</div></div>
-    <div class="spec"><div class="spec-lbl">Install time</div><div class="spec-val">1-3 days</div></div>
-    <div class="spec"><div class="spec-lbl">EF5 rated</div><div class="spec-val">Yes</div></div>
-  </div>
-</div>
+<section><h2 id="community">Community storm shelters</h2>
+<p>Many towns, mobile home parks, schools and churches in tornado-prone states operate community safe rooms, many of them built with FEMA grants. Before you count on one:</p>
+<ul class="checklist">
+<li>Find out <strong>when it opens</strong>. Some open automatically when a tornado watch or warning is issued, others need someone with a key.</li>
+<li>Time the trip. If it takes more than a few minutes, plan to go during the watch.</li>
+<li>Ask whether <strong>pets</strong> are allowed and what you should bring.</li>
+<li>Check the hours if it is in a school or church.</li>
+</ul>
+<p>Your county emergency management office can tell you where public shelters are.</p>
+</section>
 
-<div class="shelter">
-  <div class="shelter-head">
-    <div class="shelter-name">In-garage below-ground steel shelter</div>
-    <div class="price-tag">$3,500-$7,500</div>
-  </div>
-  <p class="shelter-desc">A prefabricated steel shelter installed in a cut-out of the garage floor, typically 4×4 or 4×6 feet. The most popular retrofit option in Tornado Alley.</p>
-  <div class="pros-cons">
-    <div class="pros"><h4>Pros</h4><ul>
-      <li>Accessible from inside — no dash across yard</li>
-      <li>Retrofit-friendly for existing homes</li>
-      <li>Steel doesn't rot or leak</li>
-      <li>Sub-24 hour install</li>
-    </ul></div>
-    <div class="cons"><h4>Cons</h4><ul>
-      <li>Tight space — 6 people crammed</li>
-      <li>Vehicles must be moved out of garage</li>
-      <li>Cannot be installed on a slab-only garage without excavation</li>
-      <li>Condensation issue in humid climates</li>
-    </ul></div>
-  </div>
-  <div class="spec-row">
-    <div class="spec"><div class="spec-lbl">Capacity</div><div class="spec-val">4-6 people</div></div>
-    <div class="spec"><div class="spec-lbl">Install time</div><div class="spec-val">Under 1 day</div></div>
-    <div class="spec"><div class="spec-lbl">EF5 rated</div><div class="spec-val">Yes (P-320)</div></div>
-  </div>
-</div>
+<section><h2 id="money">Rebates, grants and tax breaks</h2>
+<p>FEMA's Hazard Mitigation Grant Program (HMGP), usually available after a federally declared disaster, can fund individual safe room rebates through states and local governments. Many have offered to reimburse up to 75 percent of the cost, often capped at a few thousand dollars per home. Programs open and close, and they are often run by lottery, so check with your state emergency management agency.</p>
+<p>Some states also offer tax credits or exemptions for shelters. Federal tax treatment depends on your circumstances. See our <a href="/tornado-shelter-tax-credit/">storm shelter tax credit guide</a> for current programs.</p>
+</section>
 
-<div class="shelter">
-  <div class="shelter-head">
-    <div class="shelter-name">Above-ground steel safe room</div>
-    <div class="price-tag">$3,000-$8,000</div>
-  </div>
-  <p class="shelter-desc">A hardened steel or concrete-lined room installed above ground — often bolted to a slab in the garage, laundry room, or closet.</p>
-  <div class="pros-cons">
-    <div class="pros"><h4>Pros</h4><ul>
-      <li>Wheelchair accessible</li>
-      <li>No excavation required</li>
-      <li>Can be installed on any slab</li>
-      <li>Works even in areas with high water table</li>
-    </ul></div>
-    <div class="cons"><h4>Cons</h4><ul>
-      <li>Debris can pile against the door</li>
-      <li>Slightly less "gut feeling" than being underground</li>
-      <li>Design must resist wind uplift — sloppy install is dangerous</li>
-    </ul></div>
-  </div>
-  <div class="spec-row">
-    <div class="spec"><div class="spec-lbl">Capacity</div><div class="spec-val">4-8 people</div></div>
-    <div class="spec"><div class="spec-lbl">Install time</div><div class="spec-val">1 day</div></div>
-    <div class="spec"><div class="spec-lbl">EF5 rated</div><div class="spec-val">Yes (if P-320)</div></div>
-  </div>
-</div>
+<section><h2 id="buying">Questions to ask before you buy</h2>
+<ol>
+<li>Does this exact model, including the door, meet FEMA P-361 or ICC 500? Can I see the test report?</li>
+<li>Is the company an NSSA member, and is the shelter labeled to show compliance?</li>
+<li>What anchoring does an above-ground unit need, and is my slab thick enough? Who verifies that?</li>
+<li>How does a below-ground unit handle water? What drainage is included?</li>
+<li>Can the door be opened from inside if debris piles on top of it? Is there a second way to signal for help?</li>
+<li>Does the installation require a permit, and will the installer pull it?</li>
+<li>Will you register the shelter with the local fire department or 911, so rescuers know to check it after a tornado?</li>
+</ol>
+</section>
 
-<div class="shelter">
-  <div class="shelter-head">
-    <div class="shelter-name">Fiberglass buried shelter</div>
-    <div class="price-tag">$5,000-$9,000</div>
-  </div>
-  <p class="shelter-desc">A one-piece fiberglass capsule buried in the yard. Similar to concrete underground but lighter and faster to install.</p>
-  <div class="pros-cons">
-    <div class="pros"><h4>Pros</h4><ul>
-      <li>No seams to leak</li>
-      <li>Corrosion-proof</li>
-      <li>Fast install (excavate + drop-in)</li>
-      <li>Long lifespan</li>
-    </ul></div>
-    <div class="cons"><h4>Cons</h4><ul>
-      <li>Requires large yard excavation</li>
-      <li>Water table sensitivity — can float if empty</li>
-      <li>Fewer manufacturers, thinner used market</li>
-    </ul></div>
-  </div>
-  <div class="spec-row">
-    <div class="spec"><div class="spec-lbl">Capacity</div><div class="spec-val">6-10 people</div></div>
-    <div class="spec"><div class="spec-lbl">Install time</div><div class="spec-val">1-2 days</div></div>
-    <div class="spec"><div class="spec-lbl">EF5 rated</div><div class="spec-val">Yes (if P-320)</div></div>
-  </div>
-</div>
+<section><h2 id="stock">Stocking your shelter</h2>
+<p>Keep helmets, shoes, a flashlight, a whistle, a weather radio and a power bank inside, so you never have to gather them during a warning. Ventilation matters in small shelters; keep the vents clear. Avoid storing so much that people no longer fit. Our <a href="/tornado-emergency-kit/">tornado emergency kit checklist</a> lists what belongs in the shelter and what to keep nearby.</p>
+</section>
 
-<div class="shelter">
-  <div class="shelter-head">
-    <div class="shelter-name">Community storm shelter</div>
-    <div class="price-tag">Free (public)</div>
-  </div>
-  <p class="shelter-desc">Purpose-built shelters at schools, churches, government buildings and mobile home parks. Especially important if you live in a mobile home.</p>
-  <div class="pros-cons">
-    <div class="pros"><h4>Pros</h4><ul>
-      <li>Free</li>
-      <li>Professionally maintained</li>
-      <li>Best option for mobile home residents</li>
-    </ul></div>
-    <div class="cons"><h4>Cons</h4><ul>
-      <li>Requires travel — dangerous if warning comes late</li>
-      <li>Can fill to capacity</li>
-      <li>Pets may not be permitted</li>
-      <li>May be locked overnight</li>
-    </ul></div>
-  </div>
-  <div class="spec-row">
-    <div class="spec"><div class="spec-lbl">Access</div><div class="spec-val">Drive to</div></div>
-    <div class="spec"><div class="spec-lbl">Cost</div><div class="spec-val">Free</div></div>
-    <div class="spec"><div class="spec-lbl">EF5 rated</div><div class="spec-val">Usually</div></div>
-  </div>
-</div>
-
-<div class="callout">
-  <h3>What about basements?</h3>
-  <p>A basement is <em>much</em> better than an above-ground room without a safe room — but it's not the same as an EF5-rated shelter. In Joplin 2011 and Moore 2013, some basements were fatally filled with debris from collapsed upper floors. If you have a basement, still shelter under a sturdy workbench or in a small interior room. If you're serious, add a safe room even inside the basement.</p>
-</div>
-
-<div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px 26px;margin-top:16px">
-  <h3 style="font-family:var(--serif);font-size:20px;margin-bottom:10px">Financial assistance</h3>
-  <p style="color:var(--text-secondary);font-size:14px;margin-bottom:8px">The FEMA Hazard Mitigation Grant Program (HMGP) can reimburse up to 75% of shelter cost after federally-declared disasters. Oklahoma's Sooner Safe program and Alabama's Safe Rooms program have offered rebates historically. Check your state emergency management office for current incentives.</p>
-</div>
-
-<div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px 26px;margin-top:16px">
-  <h3 style="font-family:var(--serif);font-size:20px;margin-bottom:10px">Related tools</h3>
-  <ul style="margin-left:22px">
-    <li><a href="/tornado-kit-builder/">Emergency kit builder</a></li>
-    <li><a href="/safety/">Full tornado safety guide</a></li>
-    <li><a href="/tornado-emergency-kit/">Emergency kit article</a></li>
-    <li><a href="/simulator/">Tornado damage simulator</a></li>
-  </ul>
-</div>
-
-</div>
-
-<footer class="footer">Educational only. Consult FEMA and state emergency management for local requirements. Part of <a href="/">Tornado Hub</a>.</footer>
-
+<section><h2 id="faq">Frequently asked questions</h2><h3>What is the safest type of tornado shelter?</h3><p>Any shelter built and installed to FEMA P-361 or ICC 500 is designed to protect occupants from the strongest tornadoes. Above-ground and below-ground shelters that meet the standard are considered equally protective.</p><h3>How much does a tornado shelter cost?</h3><p>Typical installed prices in 2026 range from about $3,000 to $7,500 for in-garage below-ground shelters, and $4,500 to $12,000 for above-ground safe rooms. Custom and larger shelters cost more.</p><h3>Is a basement as safe as a storm shelter?</h3><p>A basement is very good protection and much safer than any above-ground room, but it is not engineered to the same standard as a rated safe room. In a violent tornado, debris and collapsing floors can still cause injuries in a basement.</p><h3>Can above-ground shelters survive an EF5 tornado?</h3><p>Yes, if they meet FEMA P-361 or ICC 500. They are designed for 250 mph winds and tested against heavy debris impact, and they have protected occupants during direct hits from violent tornadoes.</p><h3>Are there grants for storm shelters?</h3><p>Often, yes. FEMA hazard mitigation funding, administered by states and local governments, has paid for many residential safe room rebates, typically covering a share of the cost. Check with your state emergency management agency.</p></section>
+<div class="cta-box"><h3>See what a tornado would do to your town</h3><p>Place an EF0–EF5 tornado anywhere in the U.S. and get modeled damage, casualties and losses from real census data.</p><a href="/simulator/">Open the tornado simulator →</a></div>
+<section class="sources"><h2>Sources</h2><p>Written and fact-checked by the Tornado Hub editorial team against the primary sources below.</p><ul><li><a href="https://www.fema.gov/emergency-managers/risk-management/safe-rooms" rel="noopener">FEMA – Safe rooms</a></li><li><a href="https://www.fema.gov/emergency-managers/risk-management/safe-rooms/resources" rel="noopener">FEMA P-320 – Taking Shelter from the Storm</a></li><li><a href="https://www.iccsafe.org/" rel="noopener">International Code Council – ICC 500 Standard for the Design and Construction of Storm Shelters</a></li><li><a href="https://www.nssa.cc/" rel="noopener">National Storm Shelter Association</a></li><li><a href="https://www.depts.ttu.edu/nwi/" rel="noopener">Texas Tech University National Wind Institute – Debris impact testing</a></li></ul></section>
+<section class="related"><h2>Keep reading</h2><ul><li><a href="/tornado-shelter-cost/">Storm shelter cost breakdown</a></li><li><a href="/tornado-shelter-tax-credit/">Storm shelter tax credits</a></li><li><a href="/storm-shelter-vs-basement/">Storm shelter vs. basement</a></li><li><a href="/tornado-shelter-without-basement/">Tornado shelter options without a basement</a></li><li><a href="/tornado-safety/">Tornado safety guide</a></li></ul></section>
+</main><footer class="th-footer"><div><strong>Tornado Hub</strong><p>Historical data, practical safety, and live warning tools.</p></div><div><a href="/articles/">Articles</a> · <a href="/safety/">Safety</a> · <a href="/about/">About</a></div></footer>
 <script src="/assets/article-tracker.js" defer></script>
-
-
-<script src="/assets/house-ads.js?v=15" defer></script>
+<script src="/assets/ads-config.js?v=20261017" defer></script>
+<script src="/assets/ads.js?v=20261017" defer></script>
 </body>
 </html>

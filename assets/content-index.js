@@ -149,7 +149,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Andover, Kansas Tornado of April 29, 2022",
-    "path": "/andover-2022/",
+    "path": "/andover-1991/",
     "description": "The April 29, 2022 Andover EF3 tornado hit Kansas suburbs. Same town devastated in 1991. Recent Kansas tornado history.",
     "category": "Guide",
     "keywords": "Andover, Kansas Tornado of April 29, 2022 The April 29, 2022 Andover EF3 tornado hit Kansas suburbs. Same town devastated in 1991. Recent Kansas tornado history. andover 2022"
@@ -177,14 +177,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Apartment Tornado Shelter Plan: Interior Rooms, Hallways, and Stairs",
-    "path": "/apartment-interior-room-tornado/",
+    "path": "/tornado-safety-apartment/",
     "description": "How apartment residents can choose safer tornado shelter options, especially on upper floors or in buildings without basements.",
     "category": "Apartments",
     "keywords": "Apartment Tornado Shelter Plan: Interior Rooms, Hallways, and Stairs How apartment residents can choose safer tornado shelter options, especially on upper floors or in buildings without basements. apartment interior room tornado"
   },
   {
     "title": "Apartment Severe Weather Safety: Tornadoes, Hail, Flooding, Fire Alarms, and Power Outages",
-    "path": "/apartment-severe-weather-safety/",
+    "path": "/tornado-safety-apartment/",
     "description": "How apartment residents can plan for severe weather, including shelter rooms, upper floors, elevators, parking, pets, and building communication.",
     "category": "Apartment Safety",
     "keywords": "Apartment Severe Weather Safety: Tornadoes, Hail, Flooding, Fire Alarms, and Power Outages How apartment residents can plan for severe weather, including shelter rooms, upper floors, elevators, parking, pets, and building communication. apartment severe weather safety"
@@ -359,7 +359,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Basement Storm Shelter Setup: Safer Corners, Supplies, Helmets, and Debris Protection",
-    "path": "/basement-storm-shelter-setup/",
+    "path": "/storm-shelter-guide/",
     "description": "How to set up a basement shelter area for tornado warnings, including safer spots, helmets, shoes, supplies, and overhead debris concerns.",
     "category": "Tornado Safety",
     "keywords": "Basement Storm Shelter Setup: Safer Corners, Supplies, Helmets, and Debris Protection How to set up a basement shelter area for tornado warnings, including safer spots, helmets, shoes, supplies, and overhead debris concerns. basement storm shelter setup"
@@ -471,7 +471,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Birmingham, Alabama Tornadoes - The Tornado-Vulnerable Metro",
-    "path": "/birmingham-tornadoes/",
+    "path": "/tornadoes-in-birmingham/",
     "description": "Birmingham has been struck by multiple major tornadoes: 2011 Tuscaloosa-Birmingham EF4, plus historical events. Alabama's largest metro is at high tornado risk.",
     "category": "Guide",
     "keywords": "Birmingham, Alabama Tornadoes - The Tornado-Vulnerable Metro Birmingham has been struck by multiple major tornadoes: 2011 Tuscaloosa-Birmingham EF4, plus historical events. Alabama's largest metro is at high tornado risk. birmingham tornadoes"
@@ -821,7 +821,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Community Storm Shelter Guide: Finding, Using, and Planning Around Public Shelters",
-    "path": "/community-storm-shelter-guide/",
+    "path": "/storm-shelter-guide/",
     "description": "How public storm shelters work, what to ask before severe weather, and why shelter access, hours, pets, transportation, and capacity matter.",
     "category": "Community Safety",
     "keywords": "Community Storm Shelter Guide: Finding, Using, and Planning Around Public Shelters How public storm shelters work, what to ask before severe weather, and why shelter access, hours, pets, transportation, and capacity matter. community storm shelter guide"
@@ -863,7 +863,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Costliest US Tornadoes — Ranked by Insured Damage",
-    "path": "/costliest-tornadoes/",
+    "path": "/costliest-us-tornadoes/",
     "description": "The costliest US tornadoes ever, ranked by insured damage in inflation-adjusted dollars. Joplin 2011, Moore 2013, Tuscaloosa 2011, Xenia 1974 — where the biggest tornado disasters left their mark on the economy.",
     "category": "💰 Ranked",
     "keywords": "Costliest US Tornadoes — Ranked by Insured Damage The costliest US tornadoes ever, ranked by insured damage in inflation-adjusted dollars. Joplin 2011, Moore 2013, Tuscaloosa 2011, Xenia 1974 — where the biggest tornado disasters left their mark on the economy. costliest tornadoes"
@@ -891,21 +891,21 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Fort Worth Tornado of March 28, 2000 - Downtown F3",
-    "path": "/dallas-fort-worth-2000/",
+    "path": "/tornadoes-in-dallas-fort-worth/",
     "description": "The March 28, 2000 Fort Worth F3 tornado struck downtown Dallas-Fort Worth area. 5 killed, extensive urban damage. Texas metro tornado.",
     "category": "Guide",
     "keywords": "Fort Worth Tornado of March 28, 2000 - Downtown F3 The March 28, 2000 Fort Worth F3 tornado struck downtown Dallas-Fort Worth area. 5 killed, extensive urban damage. Texas metro tornado. dallas fort worth 2000"
   },
   {
     "title": "Dallas Tornadoes - The Metro Under Constant Tornado Threat",
-    "path": "/dallas-tornadoes/",
+    "path": "/tornadoes-in-dallas-fort-worth/",
     "description": "Dallas-Fort Worth has been struck by multiple significant tornadoes: 1957, 2000 Fort Worth F3, 2015 Rowlett EF4, 2019 EF3. One of the most tornado-vulnerable US metros.",
     "category": "Guide",
     "keywords": "Dallas Tornadoes - The Metro Under Constant Tornado Threat Dallas-Fort Worth has been struck by multiple significant tornadoes: 1957, 2000 Fort Worth F3, 2015 Rowlett EF4, 2019 EF3. One of the most tornado-vulnerable US metros. dallas tornadoes"
   },
   {
     "title": "Deadliest Tornadoes in U.S. History: Why Older Disasters Were So Deadly",
-    "path": "/deadliest-tornadoes-us-history/",
+    "path": "/deadliest-us-tornadoes/",
     "description": "A guide to the deadliest U.S. tornadoes and why warning systems, housing, population, and time of day shaped the death toll.",
     "category": "Tornado History",
     "keywords": "Deadliest Tornadoes in U.S. History: Why Older Disasters Were So Deadly A guide to the deadliest U.S. tornadoes and why warning systems, housing, population, and time of day shaped the death toll. deadliest tornadoes us history"
@@ -996,14 +996,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Dixie Alley Specific Safety — What Southern Chasers and Residents Should Know",
-    "path": "/dixie-alley-specific-safety/",
+    "path": "/dixie-alley/",
     "description": "Living in the Dixie Alley states requires different tornado safety than the Plains. Here is what changes when your tornadoes are HP, nighttime, tree-covered, and rain-wrapped.",
     "category": "Regional safety",
     "keywords": "Dixie Alley Specific Safety — What Southern Chasers and Residents Should Know Living in the Dixie Alley states requires different tornado safety than the Plains. Here is what changes when your tornadoes are HP, nighttime, tree-covered, and rain-wrapped. dixie alley specific safety"
   },
   {
     "title": "Dixie Alley Tornado Guide: Night Tornadoes, Trees, Hills, and Fast Storms",
-    "path": "/dixie-alley-tornado-guide/",
+    "path": "/dixie-alley/",
     "description": "Why Dixie Alley is dangerous, including night tornadoes, terrain, trees, winter and spring outbreaks, and mobile-home vulnerability.",
     "category": "Regional Tornado Risk",
     "keywords": "Dixie Alley Tornado Guide: Night Tornadoes, Trees, Hills, and Fast Storms Why Dixie Alley is dangerous, including night tornadoes, terrain, trees, winter and spring outbreaks, and mobile-home vulnerability. dixie alley tornado guide"
@@ -1108,7 +1108,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Every F5 and EF5 Tornado in US History — Complete List",
-    "path": "/ef5-tornado-list/",
+    "path": "/every-ef5-tornado/",
     "description": "A complete searchable list of every F5 and EF5 tornado in US history since 1950. Filter by decade or state, sort by fatalities. Each entry shows the date, location, fatalities and notes. Data from NOAA SPC.",
     "category": "💀 Complete database",
     "keywords": "Every F5 and EF5 Tornado in US History — Complete List A complete searchable list of every F5 and EF5 tornado in US history since 1950. Filter by decade or state, sort by fatalities. Each entry shows the date, location, fatalities and notes. Data from NOAA SPC. ef5 tornado list"
@@ -1122,7 +1122,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "El Reno, Oklahoma Tornado of May 24, 2011",
-    "path": "/el-reno-2011/",
+    "path": "/el-reno-piedmont-2011/",
     "description": "The May 24, 2011 El Reno EF5 tornado struck near Oklahoma City. 9 killed, extensive damage. One of Oklahoma's most significant recent violent tornadoes.",
     "category": "Guide",
     "keywords": "El Reno, Oklahoma Tornado of May 24, 2011 The May 24, 2011 El Reno EF5 tornado struck near Oklahoma City. 9 killed, extensive damage. One of Oklahoma's most significant recent violent tornadoes. el reno 2011"
@@ -1213,7 +1213,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Family Weather Drill Guide: Practice Tornado, Fire, Flood, and Outage Plans",
-    "path": "/family-weather-drill-guide/",
+    "path": "/tornado-drill/",
     "description": "How to run simple family weather drills for tornado warnings, flash flooding, power outages, fire weather, and nighttime alerts.",
     "category": "Preparedness",
     "keywords": "Family Weather Drill Guide: Practice Tornado, Fire, Flood, and Outage Plans How to run simple family weather drills for tornado warnings, flash flooding, power outages, fire weather, and nighttime alerts. family weather drill guide"
@@ -1556,7 +1556,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Global Warming and Tornadoes — What the Science Actually Shows",
-    "path": "/global-warming-and-tornadoes/",
+    "path": "/climate-change-and-tornadoes/",
     "description": "Are tornadoes getting worse due to climate change? Here is what the current research shows about warming's effect on tornado frequency, geography, and intensity.",
     "category": "Climate science",
     "keywords": "Global Warming and Tornadoes — What the Science Actually Shows Are tornadoes getting worse due to climate change? Here is what the current research shows about warming's effect on tornado frequency, geography, and intensity. global warming and tornadoes"
@@ -1640,7 +1640,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Greensburg Kansas Tornado History: EF5 Damage, Warning, and Rebuilding After Disaster",
-    "path": "/greensburg-kansas-tornado-history/",
+    "path": "/greensburg-2007/",
     "description": "A guide to the Greensburg, Kansas tornado, including EF5 damage, warning action, small-town recovery, and rebuilding choices.",
     "category": "Tornado History",
     "keywords": "Greensburg Kansas Tornado History: EF5 Damage, Warning, and Rebuilding After Disaster A guide to the Greensburg, Kansas tornado, including EF5 damage, warning action, small-town recovery, and rebuilding choices. greensburg kansas tornado history"
@@ -1913,7 +1913,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Hotel Tornado Safety: What to Do When You Are Away From Home",
-    "path": "/hotel-tornado-safety/",
+    "path": "/tornado-safety-in-a-hotel/",
     "description": "How travelers can find safer tornado shelter areas in hotels, motels, resorts, and roadside lodging before severe weather arrives.",
     "category": "Travel",
     "keywords": "Hotel Tornado Safety: What to Do When You Are Away From Home How travelers can find safer tornado shelter areas in hotels, motels, resorts, and roadside lodging before severe weather arrives. hotel tornado safety"
@@ -1941,7 +1941,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "How Common Are Tornadoes? US Frequency and Global Statistics",
-    "path": "/how-common-are-tornadoes/",
+    "path": "/how-many-tornadoes-per-year/",
     "description": "How common are tornadoes? US averages 1,200+ tornadoes per year. Global statistics, regional distribution, and long-term trends.",
     "category": "Guide",
     "keywords": "How Common Are Tornadoes? US Frequency and Global Statistics How common are tornadoes? US averages 1,200+ tornadoes per year. Global statistics, regional distribution, and long-term trends. how common are tornadoes"
@@ -1955,7 +1955,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "How Do Tornadoes Form? The Science of Tornadogenesis Explained",
-    "path": "/how-do-tornadoes-form/",
+    "path": "/how-tornadoes-form/",
     "description": "How tornadoes form: warm moist air from the Gulf, cold dry air from Canada, wind shear, supercell thunderstorms, mesocyclones, and the tornadogenesis process explained step-by-step.",
     "category": "Guide",
     "keywords": "How Do Tornadoes Form? The Science of Tornadogenesis Explained How tornadoes form: warm moist air from the Gulf, cold dry air from Canada, wind shear, supercell thunderstorms, mesocyclones, and the tornadogenesis process explained step-by-step. how do tornadoes form"
@@ -2333,7 +2333,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Jarrell Texas Tornado History: Slow Movement, Extreme Damage, and Tornado Safety Lessons",
-    "path": "/jarrell-texas-tornado-history/",
+    "path": "/jarrell-1997/",
     "description": "Why the Jarrell tornado is remembered, including slow movement, extreme damage, unusual storm motion, and sheltering lessons.",
     "category": "Tornado History",
     "keywords": "Jarrell Texas Tornado History: Slow Movement, Extreme Damage, and Tornado Safety Lessons Why the Jarrell tornado is remembered, including slow movement, extreme damage, unusual storm motion, and sheltering lessons. jarrell texas tornado history"
@@ -2354,7 +2354,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Joplin Tornado Lessons: Warning Response, Hospital Impact, EF5 Damage, and Community Recovery",
-    "path": "/joplin-tornado-lessons/",
+    "path": "/joplin-2011/",
     "description": "Lessons from the Joplin tornado, including warning response, hospital damage, EF5 intensity, shelter decisions, and long recovery.",
     "category": "Tornado History",
     "keywords": "Joplin Tornado Lessons: Warning Response, Hospital Impact, EF5 Damage, and Community Recovery Lessons from the Joplin tornado, including warning response, hospital damage, EF5 intensity, shelter decisions, and long recovery. joplin tornado lessons"
@@ -2375,7 +2375,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Kansas City Tornadoes - Missouri-Kansas Metro History",
-    "path": "/kansas-city-tornadoes/",
+    "path": "/tornado-in-kansas-city/",
     "description": "Kansas City tornadoes: 1957 Ruskin Heights F5, 2003 Kansas City area, and regular Missouri-Kansas metro events.",
     "category": "Guide",
     "keywords": "Kansas City Tornadoes - Missouri-Kansas Metro History Kansas City tornadoes: 1957 Ruskin Heights F5, 2003 Kansas City area, and regular Missouri-Kansas metro events. kansas city tornadoes"
@@ -2753,14 +2753,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Mobile Home Night Tornado Plan: What to Decide Before Bed",
-    "path": "/mobile-home-night-tornado-plan/",
+    "path": "/mobile-home-tornado-safety/",
     "description": "A nighttime tornado plan for mobile home residents, including alert layers, relocation choices, pets, medications, and when to leave early.",
     "category": "Mobile Homes",
     "keywords": "Mobile Home Night Tornado Plan: What to Decide Before Bed A nighttime tornado plan for mobile home residents, including alert layers, relocation choices, pets, medications, and when to leave early. mobile home night tornado plan"
   },
   {
     "title": "Mobile Home Storm Shelter Plan: Where to Go Before Tornado Warnings",
-    "path": "/mobile-home-storm-shelter-plan/",
+    "path": "/storm-shelter-guide/",
     "description": "A mobile-home tornado shelter planning guide, including nearby sturdy buildings, community shelters, timing, transportation, and night alerts.",
     "category": "Tornado Safety",
     "keywords": "Mobile Home Storm Shelter Plan: Where to Go Before Tornado Warnings A mobile-home tornado shelter planning guide, including nearby sturdy buildings, community shelters, timing, transportation, and night alerts. mobile home storm shelter plan"
@@ -2830,7 +2830,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Moore Oklahoma Tornado History: Repeated Tornado Risk, Safe Rooms, and School Safety",
-    "path": "/moore-oklahoma-tornado-history/",
+    "path": "/moore-oklahoma-tornadoes/",
     "description": "Why Moore, Oklahoma is central to tornado history, including repeated violent tornadoes, safe rooms, school sheltering, and community resilience.",
     "category": "Tornado History",
     "keywords": "Moore Oklahoma Tornado History: Repeated Tornado Risk, Safe Rooms, and School Safety Why Moore, Oklahoma is central to tornado history, including repeated violent tornadoes, safe rooms, school sheltering, and community resilience. moore oklahoma tornado history"
@@ -2879,7 +2879,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Nashville Tornadoes - Tennessee Metro History",
-    "path": "/nashville-tornadoes/",
+    "path": "/nashville-2020/",
     "description": "Nashville tornadoes: 2020 downtown EF3, 1998 Nashville F3, and Tennessee capital area events.",
     "category": "Guide",
     "keywords": "Nashville Tornadoes - Tennessee Metro History Nashville tornadoes: 2020 downtown EF3, 1998 Nashville F3, and Tennessee capital area events. nashville tornadoes"
@@ -3026,7 +3026,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Office Tornado Drill Template for Managers and Teams",
-    "path": "/office-tornado-drill-template/",
+    "path": "/tornado-drill/",
     "description": "A simple office tornado drill plan with shelter zones, alert roles, visitor handling, accountability, and post-drill improvements.",
     "category": "Workplace",
     "keywords": "Office Tornado Drill Template for Managers and Teams A simple office tornado drill plan with shelter zones, alert roles, visitor handling, accountability, and post-drill improvements. office tornado drill template"
@@ -3068,7 +3068,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Ottawa-Gatineau Tornadoes (September 21, 2018) — Six Tornadoes Hit the Capital Region",
-    "path": "/ottawa-gatineau-2018-tornadoes/",
+    "path": "/tornadoes-in-ottawa-gatineau/",
     "description": "On September 21, 2018, six tornadoes including two EF3s struck the Ottawa-Gatineau region, injuring dozens and knocking out power to hundreds of thousands — with zero deaths thanks to modern warnings.",
     "category": "Canadian historic event",
     "keywords": "Ottawa-Gatineau Tornadoes (September 21, 2018) — Six Tornadoes Hit the Capital Region On September 21, 2018, six tornadoes including two EF3s struck the Ottawa-Gatineau region, injuring dozens and knocking out power to hundreds of thousands — with zero deaths thanks to modern warnings. ottawa gatineau 2018 tornadoes"
@@ -3089,7 +3089,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "What Outdoor Tornado Sirens Mean and What They Do Not Mean",
-    "path": "/outdoor-sirens-tornado-meaning/",
+    "path": "/tornado-siren/",
     "description": "A clear guide to outdoor warning sirens: why they exist, why you may not hear them indoors, and why phone alerts and weather radios matter.",
     "category": "Warnings",
     "keywords": "What Outdoor Tornado Sirens Mean and What They Do Not Mean A clear guide to outdoor warning sirens: why they exist, why you may not hear them indoors, and why phone alerts and weather radios matter. outdoor sirens tornado meaning"
@@ -3166,14 +3166,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Pet Safety in Tornadoes — What to Do for Dogs, Cats and Others",
-    "path": "/pet-safety-in-tornadoes/",
+    "path": "/tornado-safety-for-pets/",
     "description": "A specific guide to keeping pets safe during a tornado. Emergency kit essentials for dogs, cats, birds and small mammals; how to shelter with pets; what to do in the aftermath; and how to find pets separated during a storm.",
     "category": "Family safety",
     "keywords": "Pet Safety in Tornadoes — What to Do for Dogs, Cats and Others A specific guide to keeping pets safe during a tornado. Emergency kit essentials for dogs, cats, birds and small mammals; how to shelter with pets; what to do in the aftermath; and how to find pets separated during a storm. pet safety in tornadoes"
   },
   {
     "title": "Pet Tornado Shelter Plan: Dogs, Cats, Carriers, and After-Storm Safety",
-    "path": "/pet-tornado-shelter-plan/",
+    "path": "/tornado-safety-for-pets/",
     "description": "How to include pets in your tornado plan with carriers, leashes, shelter-room supplies, microchips, anxiety, and post-storm hazards.",
     "category": "Pets",
     "keywords": "Pet Tornado Shelter Plan: Dogs, Cats, Carriers, and After-Storm Safety How to include pets in your tornado plan with carriers, leashes, shelter-room supplies, microchips, anxiety, and post-storm hazards. pet tornado shelter plan"
@@ -3187,7 +3187,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Pet Severe Weather Safety: Tornadoes, Floods, Heat, Winter Storms, and Evacuation",
-    "path": "/pets-severe-weather-safety/",
+    "path": "/tornado-safety-for-pets/",
     "description": "A pet severe-weather safety guide covering carriers, leashes, medication, sheltering, evacuation, heat, cold, and post-storm hazards.",
     "category": "Pet Safety",
     "keywords": "Pet Severe Weather Safety: Tornadoes, Floods, Heat, Winter Storms, and Evacuation A pet severe-weather safety guide covering carriers, leashes, medication, sheltering, evacuation, heat, cold, and post-storm hazards. pets severe weather safety"
@@ -3236,7 +3236,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Plainfield Illinois Tornado History: Warning Gaps, School Safety, and Midwest Tornado Lessons",
-    "path": "/plainfield-illinois-tornado-history/",
+    "path": "/plainfield-1990/",
     "description": "Why the Plainfield tornado is historically important, including warning gaps, school safety, radar limitations, and Midwest tornado risk.",
     "category": "Tornado History",
     "keywords": "Plainfield Illinois Tornado History: Warning Gaps, School Safety, and Midwest Tornado Lessons Why the Plainfield tornado is historically important, including warning gaps, school safety, radar limitations, and Midwest tornado risk. plainfield illinois tornado history"
@@ -4279,7 +4279,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Safe Room Supplies Checklist: What to Store in a Storm Shelter",
-    "path": "/safe-room-supplies-checklist/",
+    "path": "/storm-shelter-guide/",
     "description": "A safe room supply checklist for tornado shelters, including helmets, lights, communication, documents, tools, pets, and medical needs.",
     "category": "Tornado Safety",
     "keywords": "Safe Room Supplies Checklist: What to Store in a Storm Shelter A safe room supply checklist for tornado shelters, including helmets, lights, communication, documents, tools, pets, and medical needs. safe room supplies checklist"
@@ -4321,28 +4321,28 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "School Bus Weather Safety: Tornadoes, Lightning, Ice, Flooding, and Heat",
-    "path": "/school-bus-weather-safety/",
+    "path": "/school-bus-tornado-safety/",
     "description": "Weather safety considerations for school buses, including tornado warnings, lightning, icy roads, flooded roads, and heat.",
     "category": "School Weather",
     "keywords": "School Bus Weather Safety: Tornadoes, Lightning, Ice, Flooding, and Heat Weather safety considerations for school buses, including tornado warnings, lightning, icy roads, flooded roads, and heat. school bus weather safety"
   },
   {
     "title": "School Severe Weather Drill Guide: Tornado, Lightning, Heat, and Dismissal Decisions",
-    "path": "/school-severe-weather-drill-guide/",
+    "path": "/tornado-safety-at-school/",
     "description": "A school severe-weather drill guide covering tornado sheltering, lightning delays, heat, buses, dismissal timing, and parent communication.",
     "category": "School Weather",
     "keywords": "School Severe Weather Drill Guide: Tornado, Lightning, Heat, and Dismissal Decisions A school severe-weather drill guide covering tornado sheltering, lightning delays, heat, buses, dismissal timing, and parent communication. school severe weather drill guide"
   },
   {
     "title": "School Tornado Drills — What Actually Works",
-    "path": "/school-tornado-drills/",
+    "path": "/tornado-safety-at-school/",
     "description": "School tornado drills should reflect actual research on child safety. Here is what schools should be doing, what they often get wrong, and how administrators can improve.",
     "category": "School safety",
     "keywords": "School Tornado Drills — What Actually Works School tornado drills should reflect actual research on child safety. Here is what schools should be doing, what they often get wrong, and how administrators can improve. school tornado drills"
   },
   {
     "title": "School Tornado Emergency Plan — Templates and Best Practices",
-    "path": "/school-tornado-emergency-plan/",
+    "path": "/tornado-safety-at-school/",
     "description": "A guide for school administrators, teachers, and parents on tornado emergency planning. Shelter location selection, drill frequency, staff responsibilities, communication with parents, and specific considerations for young children and special needs students.",
     "category": "Institutional planning",
     "keywords": "School Tornado Emergency Plan — Templates and Best Practices A guide for school administrators, teachers, and parents on tornado emergency planning. Shelter location selection, drill frequency, staff responsibilities, communication with parents, and specific considerations for young children and special needs students. school tornado emergency plan"
@@ -4419,7 +4419,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Severe Weather Emergency Kit: What to Keep Ready Before Storms",
-    "path": "/severe-weather-emergency-kit/",
+    "path": "/tornado-emergency-kit/",
     "description": "A practical severe weather emergency kit guide covering water, food, flashlights, chargers, documents, medicine, pets, and shelter supplies.",
     "category": "Preparedness",
     "keywords": "Severe Weather Emergency Kit: What to Keep Ready Before Storms A practical severe weather emergency kit guide covering water, food, flashlights, chargers, documents, medicine, pets, and shelter supplies. severe weather emergency kit"
@@ -4566,14 +4566,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "The 1927 St. Louis Tornado - Historic Missouri Disaster",
-    "path": "/st-louis-1927/",
+    "path": "/tornado-in-st-louis/",
     "description": "The September 29, 1927 St. Louis F4 tornado struck the city, killed 79, and caused widespread destruction. Historic Missouri event.",
     "category": "Guide",
     "keywords": "The 1927 St. Louis Tornado - Historic Missouri Disaster The September 29, 1927 St. Louis F4 tornado struck the city, killed 79, and caused widespread destruction. Historic Missouri event. st louis 1927"
   },
   {
     "title": "St. Louis Tornadoes - History and Ongoing Risk",
-    "path": "/st-louis-tornadoes-history/",
+    "path": "/tornado-in-st-louis/",
     "description": "St. Louis has been struck by significant tornadoes in 1896, 1927, 1959, and multiple modern events. The 1896 F4 killed 255 - deadliest urban tornado ever.",
     "category": "Guide",
     "keywords": "St. Louis Tornadoes - History and Ongoing Risk St. Louis has been struck by significant tornadoes in 1896, 1927, 1959, and multiple modern events. The 1896 F4 killed 255 - deadliest urban tornado ever. st louis tornadoes history"
@@ -4741,7 +4741,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Storm Shelter Buying Guide — Types, Costs, and Installation",
-    "path": "/storm-shelter-buying-guide/",
+    "path": "/storm-shelter-guide/",
     "description": "Types of tornado storm shelters, what they cost, and how to install one. Underground vs above-ground, poured concrete vs steel, DIY vs contractor. Includes FEMA/ICC 500 certification requirements.",
     "category": "Buying guide",
     "keywords": "Storm Shelter Buying Guide — Types, Costs, and Installation Types of tornado storm shelters, what they cost, and how to install one. Underground vs above-ground, poured concrete vs steel, DIY vs contractor. Includes FEMA/ICC 500 certification requirements. storm shelter buying guide"
@@ -4755,7 +4755,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Storm Shelter Neighbor Plan: Helping Nearby Residents Reach Safer Places",
-    "path": "/storm-shelter-neighbor-plan/",
+    "path": "/storm-shelter-guide/",
     "description": "How neighbors can plan for tornado shelter access, mobility needs, apartment residents, mobile homes, pets, and warning timing.",
     "category": "Community Preparedness",
     "keywords": "Storm Shelter Neighbor Plan: Helping Nearby Residents Reach Safer Places How neighbors can plan for tornado shelter access, mobility needs, apartment residents, mobile homes, pets, and warning timing. storm shelter neighbor plan"
@@ -4769,7 +4769,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Sirens — A History of the Public Alerting System",
-    "path": "/storm-siren-history/",
+    "path": "/tornado-siren/",
     "description": "Tornado sirens started as WWII air raid warning systems. Here is their full history, how they became the standard tornado warning tool, and why some cities are phasing them out.",
     "category": "Warning history",
     "keywords": "Tornado Sirens — A History of the Public Alerting System Tornado sirens started as WWII air raid warning systems. Here is their full history, how they became the standard tornado warning tool, and why some cities are phasing them out. storm siren history"
@@ -5014,28 +5014,28 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Cities in Tornado Alley — Which Are Highest Risk",
-    "path": "/tornado-alley-cities/",
+    "path": "/tornado-alley/",
     "description": "Every city in Tornado Alley has some tornado risk. Here is which cities historically have been hit most, and specific vulnerabilities.",
     "category": "City-by-city risk",
     "keywords": "Cities in Tornado Alley — Which Are Highest Risk Every city in Tornado Alley has some tornado risk. Here is which cities historically have been hit most, and specific vulnerabilities. tornado alley cities"
   },
   {
     "title": "Tornado Alley Explained: Where It Is, Why It Shifts, and What It Means",
-    "path": "/tornado-alley-explained/",
+    "path": "/tornado-alley/",
     "description": "A guide to Tornado Alley, why the phrase changes by source, and how Plains geography, moisture, drylines, and jet streams shape tornado risk.",
     "category": "Regional Tornado Risk",
     "keywords": "Tornado Alley Explained: Where It Is, Why It Shifts, and What It Means A guide to Tornado Alley, why the phrase changes by source, and how Plains geography, moisture, drylines, and jet streams shape tornado risk. tornado alley explained"
   },
   {
     "title": "Interactive Tornado Alley Map — US Tornado Statistics by State",
-    "path": "/tornado-alley-map/",
+    "path": "/tornado-alley/",
     "description": "Interactive US tornado map: click any state to see annual tornado averages, deadliest historic events, EF5 counts, and safety ranking. Highlights Tornado Alley and Dixie Alley. Data sourced from NOAA Storm Prediction Center.",
     "category": "🗺️ Interactive US map",
     "keywords": "Interactive Tornado Alley Map — US Tornado Statistics by State Interactive US tornado map: click any state to see annual tornado averages, deadliest historic events, EF5 counts, and safety ranking. Highlights Tornado Alley and Dixie Alley. Data sourced from NOAA Storm Prediction Center. tornado alley map"
   },
   {
     "title": "Is Tornado Alley Shifting East? What the Data Says",
-    "path": "/tornado-alley-shift-explained/",
+    "path": "/tornado-alley-2/",
     "description": "Research suggests the corridor of maximum tornado activity has moved eastward since 1980. Here is what the actual data shows, and why it matters for public safety.",
     "category": "Climate research",
     "keywords": "Is Tornado Alley Shifting East? What the Data Says Research suggests the corridor of maximum tornado activity has moved eastward since 1980. Here is what the actual data shows, and why it matters for public safety. tornado alley shift explained"
@@ -5070,7 +5070,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Car Safety Myths: Overpasses, Ditches, and Driving Away",
-    "path": "/tornado-car-safety-myths/",
+    "path": "/tornado-safety-in-a-car/",
     "description": "Cars are dangerous places during tornadoes. Learn why overpasses are unsafe, when driving away may or may not work, and what to do if a tornado catches you on the road.",
     "category": "Safety",
     "keywords": "Tornado Car Safety Myths: Overpasses, Ditches, and Driving Away Cars are dangerous places during tornadoes. Learn why overpasses are unsafe, when driving away may or may not work, and what to do if a tornado catches you on the road. tornado car safety myths"
@@ -5105,7 +5105,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Community Tornado Shelters - Public Safety Options",
-    "path": "/tornado-community-shelter/",
+    "path": "/storm-shelter-guide/",
     "description": "Community tornado shelters: public shelter locations, mobile home community programs, and shared shelter access. When to use community shelters.",
     "category": "Safety",
     "keywords": "Community Tornado Shelters - Public Safety Options Community tornado shelters: public shelter locations, mobile home community programs, and shared shelter access. When to use community shelters. tornado community shelter"
@@ -5140,7 +5140,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Drill Guide - How to Practice with Family",
-    "path": "/tornado-drill-guide/",
+    "path": "/tornado-drill/",
     "description": "Tornado drill guide: how to practice with family. Effective drill techniques, frequency, and comprehensive family emergency preparation.",
     "category": "Guide",
     "keywords": "Tornado Drill Guide - How to Practice with Family Tornado drill guide: how to practice with family. Effective drill techniques, frequency, and comprehensive family emergency preparation. tornado drill guide"
@@ -5154,7 +5154,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Workplace Tornado Drills — What Employers Should Do",
-    "path": "/tornado-drills-workplace/",
+    "path": "/tornado-drill/",
     "description": "OSHA does not require tornado drills but strongly recommends them. Here is what employers should actually do — from small offices to large facilities.",
     "category": "Workplace safety",
     "keywords": "Workplace Tornado Drills — What Employers Should Do OSHA does not require tornado drills but strongly recommends them. Here is what employers should actually do — from small offices to large facilities. tornado drills workplace"
@@ -5182,7 +5182,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Emergency Kit Checklist: Shelter Supplies for Warnings and Aftermath",
-    "path": "/tornado-emergency-kit-checklist/",
+    "path": "/tornado-emergency-kit/",
     "description": "What to keep in a tornado shelter area, including helmets, shoes, flashlights, weather radio, documents, pet supplies, and cleanup basics.",
     "category": "Tornado Safety",
     "keywords": "Tornado Emergency Kit Checklist: Shelter Supplies for Warnings and Aftermath What to keep in a tornado shelter area, including helmets, shoes, flashlights, weather radio, documents, pet supplies, and cleanup basics. tornado emergency kit checklist"
@@ -5245,7 +5245,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Formation Conditions - Ingredients for a Supercell Tornado",
-    "path": "/tornado-formation-conditions/",
+    "path": "/how-tornadoes-form/",
     "description": "What conditions cause tornadoes? CAPE, wind shear, dry line, and other ingredients. Detailed explanation of tornado formation for weather enthusiasts.",
     "category": "Guide",
     "keywords": "Tornado Formation Conditions - Ingredients for a Supercell Tornado What conditions cause tornadoes? CAPE, wind shear, dry line, and other ingredients. Detailed explanation of tornado formation for weather enthusiasts. tornado formation conditions"
@@ -5287,7 +5287,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornadoes in Birmingham — History and Risk",
-    "path": "/tornado-in-birmingham/",
+    "path": "/tornadoes-in-birmingham/",
     "description": "Birmingham, Alabama tornado history: notable events, local risk factors, and how to prepare. Birmingham has been brushed or hit by violent tornadoes repeatedly — including F5/EF4 events in 1977, 1998, and 2011 — making it one of the highest-risk metros in America.",
     "category": "Alabama city",
     "keywords": "Tornadoes in Birmingham — History and Risk Birmingham, Alabama tornado history: notable events, local risk factors, and how to prepare. Birmingham has been brushed or hit by violent tornadoes repeatedly — including F5/EF4 events in 1977, 1998, and 2011 — making it one of the highest-risk metros in America. tornado in birmingham"
@@ -5308,21 +5308,21 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornadoes in Dallas — History and Risk",
-    "path": "/tornado-in-dallas/",
+    "path": "/tornadoes-in-dallas-fort-worth/",
     "description": "Dallas, Texas tornado history: notable events, local risk factors, and how to prepare. The DFW metroplex is the largest urban area in Tornado Alley — 8 million people living where violent tornadoes have repeatedly struck.",
     "category": "Texas city",
     "keywords": "Tornadoes in Dallas — History and Risk Dallas, Texas tornado history: notable events, local risk factors, and how to prepare. The DFW metroplex is the largest urban area in Tornado Alley — 8 million people living where violent tornadoes have repeatedly struck. tornado in dallas"
   },
   {
     "title": "Tornadoes in Edmonton — History and Risk",
-    "path": "/tornado-in-edmonton/",
+    "path": "/edmonton-1987-tornado/",
     "description": "Edmonton, Alberta tornado history: notable events, local risk factors, and how to prepare. Edmonton carries Canada's heaviest tornado scar — the 1987 Black Friday F4 killed 27 people here.",
     "category": "Alberta municipality",
     "keywords": "Tornadoes in Edmonton — History and Risk Edmonton, Alberta tornado history: notable events, local risk factors, and how to prepare. Edmonton carries Canada's heaviest tornado scar — the 1987 Black Friday F4 killed 27 people here. tornado in edmonton"
   },
   {
     "title": "Tornadoes in Europe — More Common Than You Think",
-    "path": "/tornado-in-europe/",
+    "path": "/tornadoes-in-europe/",
     "description": "Europe has 300+ tornadoes per year. Here is the country-by-country breakdown of European tornado activity, historic events, and current research.",
     "category": "International tornadoes",
     "keywords": "Tornadoes in Europe — More Common Than You Think Europe has 300+ tornadoes per year. Here is the country-by-country breakdown of European tornado activity, historic events, and current research. tornado in europe"
@@ -5364,28 +5364,28 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornadoes in Nashville — History and Risk",
-    "path": "/tornado-in-nashville/",
+    "path": "/nashville-2020/",
     "description": "Nashville, Tennessee tornado history: notable events, local risk factors, and how to prepare. Nashville is the most tornado-struck major city in Dixie Alley — downtown has taken direct hits in 1933, 1998, and 2020.",
     "category": "Tennessee city",
     "keywords": "Tornadoes in Nashville — History and Risk Nashville, Tennessee tornado history: notable events, local risk factors, and how to prepare. Nashville is the most tornado-struck major city in Dixie Alley — downtown has taken direct hits in 1933, 1998, and 2020. tornado in nashville"
   },
   {
     "title": "Tornadoes in Oklahoma City — History and Risk",
-    "path": "/tornado-in-oklahoma-city/",
+    "path": "/oklahoma-city-tornadoes/",
     "description": "Oklahoma City, Oklahoma tornado history: notable events, local risk factors, and how to prepare. The OKC metro has the highest per-capita significant-tornado risk of any major city on Earth — two F5/EF5s have struck Moore alone since 1999.",
     "category": "Oklahoma city",
     "keywords": "Tornadoes in Oklahoma City — History and Risk Oklahoma City, Oklahoma tornado history: notable events, local risk factors, and how to prepare. The OKC metro has the highest per-capita significant-tornado risk of any major city on Earth — two F5/EF5s have struck Moore alone since 1999. tornado in oklahoma city"
   },
   {
     "title": "Tornadoes in Ottawa — History and Risk",
-    "path": "/tornado-in-ottawa/",
+    "path": "/tornadoes-in-ottawa-gatineau/",
     "description": "Ottawa, Ontario tornado history: notable events, local risk factors, and how to prepare. Ottawa proved in 2018 that the capital region can take multiple strong tornadoes in a single evening.",
     "category": "Ontario municipality",
     "keywords": "Tornadoes in Ottawa — History and Risk Ottawa, Ontario tornado history: notable events, local risk factors, and how to prepare. Ottawa proved in 2018 that the capital region can take multiple strong tornadoes in a single evening. tornado in ottawa"
   },
   {
     "title": "Tornadoes in Regina — History and Risk",
-    "path": "/tornado-in-regina/",
+    "path": "/regina-1912-tornado/",
     "description": "Regina, Saskatchewan tornado history: notable events, local risk factors, and how to prepare. Regina holds the grimmest record in Canadian weather — the 1912 Cyclone killed 28 people downtown, still the country's deadliest tornado.",
     "category": "Saskatchewan municipality",
     "keywords": "Tornadoes in Regina — History and Risk Regina, Saskatchewan tornado history: notable events, local risk factors, and how to prepare. Regina holds the grimmest record in Canadian weather — the 1912 Cyclone killed 28 people downtown, still the country's deadliest tornado. tornado in regina"
@@ -5399,14 +5399,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornadoes in Toronto — History and Risk",
-    "path": "/tornado-in-toronto/",
+    "path": "/tornadoes-in-toronto/",
     "description": "Toronto, Ontario tornado history: notable events, local risk factors, and how to prepare. The GTA sees a tornado threat a few days each summer, with confirmed touchdowns in the outer suburbs roughly every few years.",
     "category": "Ontario municipality",
     "keywords": "Tornadoes in Toronto — History and Risk Toronto, Ontario tornado history: notable events, local risk factors, and how to prepare. The GTA sees a tornado threat a few days each summer, with confirmed touchdowns in the outer suburbs roughly every few years. tornado in toronto"
   },
   {
     "title": "Tornadoes in Wichita — History and Risk",
-    "path": "/tornado-in-wichita/",
+    "path": "/wichita-tornadoes/",
     "description": "Wichita, Kansas tornado history: notable events, local risk factors, and how to prepare. Wichita anchors the most tornado-dense metro corridor in Kansas — Udall, Andover, and Haysville have all taken violent hits within 25 miles of downtown.",
     "category": "Kansas city",
     "keywords": "Tornadoes in Wichita — History and Risk Wichita, Kansas tornado history: notable events, local risk factors, and how to prepare. Wichita anchors the most tornado-dense metro corridor in Kansas — Udall, Andover, and Haysville have all taken violent hits within 25 miles of downtown. tornado in wichita"
@@ -5483,14 +5483,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Myths Debunked - What's True and What's Not",
-    "path": "/tornado-myths-debunked/",
+    "path": "/15-tornado-myths-debunked/",
     "description": "Tornado myths debunked: green sky, opening windows, southwest corners, overpasses, river crossings. What's true and what's dangerous fiction.",
     "category": "Guide",
     "keywords": "Tornado Myths Debunked - What's True and What's Not Tornado myths debunked: green sky, opening windows, southwest corners, overpasses, river crossings. What's true and what's dangerous fiction. tornado myths debunked"
   },
   {
     "title": "Tornado Myths Debunked — What's True and What's Not",
-    "path": "/tornado-myths/",
+    "path": "/15-tornado-myths-debunked/",
     "description": "The 10 most common tornado myths debunked: overpasses, opening windows, southwest corner, hills, cities, mobile home safety. What actually works and what will get you killed.",
     "category": "Guide",
     "keywords": "Tornado Myths Debunked — What's True and What's Not The 10 most common tornado myths debunked: overpasses, opening windows, southwest corner, hills, cities, mobile home safety. What actually works and what will get you killed. tornado myths"
@@ -5504,7 +5504,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Night Tornado Safety Plan: How to Prepare Before You Go to Sleep",
-    "path": "/tornado-night-safety-plan/",
+    "path": "/tornado-safety-at-night/",
     "description": "Night tornadoes are especially dangerous. Build a practical overnight tornado safety plan with alerts, shoes, helmets, shelter supplies, and family communication.",
     "category": "Safety",
     "keywords": "Night Tornado Safety Plan: How to Prepare Before You Go to Sleep Night tornadoes are especially dangerous. Build a practical overnight tornado safety plan with alerts, shoes, helmets, shelter supplies, and family communication. tornado night safety plan"
@@ -5630,14 +5630,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Safe Room Cost-Benefit Guide: When a Shelter Makes Sense",
-    "path": "/tornado-safe-room-cost-benefit/",
+    "path": "/tornado-shelter-cost/",
     "description": "A practical guide to tornado safe room value: risk, household needs, location, above-ground versus below-ground shelters, and non-financial benefits.",
     "category": "Shelters",
     "keywords": "Tornado Safe Room Cost-Benefit Guide: When a Shelter Makes Sense A practical guide to tornado safe room value: risk, household needs, location, above-ground versus below-ground shelters, and non-financial benefits. tornado safe room cost benefit"
   },
   {
     "title": "Tornado Safe Rooms vs Storm Shelters - What's the Difference?",
-    "path": "/tornado-safe-rooms-vs-shelters/",
+    "path": "/storm-shelter-guide/",
     "description": "Tornado safe rooms vs storm shelters: what's the difference? Compare above-ground safe rooms and underground shelters. Cost, safety, accessibility.",
     "category": "Safety",
     "keywords": "Tornado Safe Rooms vs Storm Shelters - What's the Difference? Tornado safe rooms vs storm shelters: what's the difference? Compare above-ground safe rooms and underground shelters. Cost, safety, accessibility. tornado safe rooms vs shelters"
@@ -5756,7 +5756,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Mobile Home Community Tornado Safety - Complete Guide",
-    "path": "/tornado-safety-mobile-home-community/",
+    "path": "/mobile-home-tornado-safety/",
     "description": "Mobile home community tornado safety: community shelter programs, resident coordination, and pre-storm preparation.",
     "category": "Safety",
     "keywords": "Mobile Home Community Tornado Safety - Complete Guide Mobile home community tornado safety: community shelter programs, resident coordination, and pre-storm preparation. tornado safety mobile home community"
@@ -5812,7 +5812,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Season Readiness Checklist — 30-Day Prep Countdown",
-    "path": "/tornado-season-checklist/",
+    "path": "/tornado-preparation-checklist/",
     "description": "A 30-day checklist to get your household ready for tornado season. Each task takes 15 minutes or less. Track your progress with checkboxes stored locally. Print or share the whole plan.",
     "category": "📋 30-day prep",
     "keywords": "Tornado Season Readiness Checklist — 30-Day Prep Countdown A 30-day checklist to get your household ready for tornado season. Each task takes 15 minutes or less. Track your progress with checkboxes stored locally. Print or share the whole plan. tornado season checklist"
@@ -5847,7 +5847,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "DIY Tornado Shelter - Cost, Materials, and Installation Guide",
-    "path": "/tornado-shelter-diy/",
+    "path": "/storm-shelter-guide/",
     "description": "DIY tornado shelter guide: costs, materials, permits, FEMA compliance considerations. When to hire vs DIY installation.",
     "category": "Safety",
     "keywords": "DIY Tornado Shelter - Cost, Materials, and Installation Guide DIY tornado shelter guide: costs, materials, permits, FEMA compliance considerations. When to hire vs DIY installation. tornado shelter diy"
@@ -5875,7 +5875,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Siren History - From Air Raid Warnings to Modern Alerts",
-    "path": "/tornado-siren-history/",
+    "path": "/tornado-siren/",
     "description": "Tornado siren history: from 1940s air raid sirens to modern outdoor warning systems. Evolution of siren technology and warning coverage.",
     "category": "Guide",
     "keywords": "Tornado Siren History - From Air Raid Warnings to Modern Alerts Tornado siren history: from 1940s air raid sirens to modern outdoor warning systems. Evolution of siren technology and warning coverage. tornado siren history"
@@ -5896,7 +5896,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Community Storm Shelters — Programs That Work",
-    "path": "/tornado-storm-shelter-community/",
+    "path": "/storm-shelter-guide/",
     "description": "Community storm shelters save lives. Here is what programs work — from Oklahoma's SoonerSafe to community-funded church basements.",
     "category": "Community safety",
     "keywords": "Community Storm Shelters — Programs That Work Community storm shelters save lives. Here is what programs work — from Oklahoma's SoonerSafe to community-funded church basements. tornado storm shelter community"
@@ -5910,7 +5910,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Terminology — A Complete A-to-Z Dictionary",
-    "path": "/tornado-terminology-a-to-z/",
+    "path": "/tornado-glossary/",
     "description": "Every tornado-related term you've heard, defined. From \"anticyclonic\" to \"wedge,\" a full alphabetical reference for meteorologists, chasers, and curious readers.",
     "category": "Dictionary",
     "keywords": "Tornado Terminology — A Complete A-to-Z Dictionary Every tornado-related term you've heard, defined. From \"anticyclonic\" to \"wedge,\" a full alphabetical reference for meteorologists, chasers, and curious readers. tornado terminology a to z"
@@ -6043,7 +6043,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Warning Lead Time — How It Improved from 0 to 13 Minutes",
-    "path": "/tornado-warning-lead-time-history/",
+    "path": "/tornado-warning-lead-time/",
     "description": "Tornado warning lead time — the minutes between warning issuance and tornado arrival — has grown from zero in 1948 to a median of 13 minutes today. Here is how, and where it still fails.",
     "category": "Warning history",
     "keywords": "Tornado Warning Lead Time — How It Improved from 0 to 13 Minutes Tornado warning lead time — the minutes between warning issuance and tornado arrival — has grown from zero in 1948 to a median of 13 minutes today. Here is how, and where it still fails. tornado warning lead time history"
@@ -6092,7 +6092,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Warning vs Tornado Emergency - Understanding NWS Alerts",
-    "path": "/tornado-warning-vs-tornado-emergency/",
+    "path": "/tornado-emergency/",
     "description": "Tornado warning vs tornado emergency: what's the difference? Understanding NWS alert levels, when each is issued, and how to respond.",
     "category": "Guide",
     "keywords": "Tornado Warning vs Tornado Emergency - Understanding NWS Alerts Tornado warning vs tornado emergency: what's the difference? Understanding NWS alert levels, when each is issued, and how to respond. tornado warning vs tornado emergency"
@@ -6113,7 +6113,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Weather Terms Glossary - CAPE, SRH, and More",
-    "path": "/tornado-weather-terms/",
+    "path": "/tornado-glossary/",
     "description": "Tornado weather terms glossary: CAPE, SRH, dry line, mesocyclone, and other meteorology terminology explained.",
     "category": "Guide",
     "keywords": "Tornado Weather Terms Glossary - CAPE, SRH, and More Tornado weather terms glossary: CAPE, SRH, dry line, mesocyclone, and other meteorology terminology explained. tornado weather terms"
@@ -6134,7 +6134,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornadoes and Climate Change - What the Research Actually Shows",
-    "path": "/tornadoes-and-climate-change/",
+    "path": "/climate-change-and-tornadoes/",
     "description": "Tornadoes and climate change: current research on how warming climate affects tornado frequency, intensity, and geographic distribution.",
     "category": "Guide",
     "keywords": "Tornadoes and Climate Change - What the Research Actually Shows Tornadoes and climate change: current research on how warming climate affects tornado frequency, intensity, and geographic distribution. tornadoes and climate change"
@@ -6379,14 +6379,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Washington State Tornadoes - Extremely Rare Pacific Northwest Events",
-    "path": "/washington-state-tornadoes/",
+    "path": "/does-washington-get-tornadoes/",
     "description": "Washington State averages 2-3 tornadoes per year - the lowest in the continental US along with Oregon. History and rare events.",
     "category": "Guide",
     "keywords": "Washington State Tornadoes - Extremely Rare Pacific Northwest Events Washington State averages 2-3 tornadoes per year - the lowest in the continental US along with Oregon. History and rare events. washington state tornadoes"
   },
   {
     "title": "Tornado Watch vs Warning — What's the Difference?",
-    "path": "/watch-vs-warning/",
+    "path": "/tornado-warning-vs-watch/",
     "description": "Tornado watch vs tornado warning: the critical difference explained in plain English. What each alert means, what to do, how to receive them, and why the distinction can save your life. Same for severe thunderstorm watch vs warning.",
     "category": "⚠️ Quick reference",
     "keywords": "Tornado Watch vs Warning — What's the Difference? Tornado watch vs tornado warning: the critical difference explained in plain English. What each alert means, what to do, how to receive them, and why the distinction can save your life. Same for severe thunderstorm watch vs warning. watch vs warning"
@@ -6414,7 +6414,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Waterspouts — The Ocean's Tornadoes",
-    "path": "/waterspouts-explained/",
+    "path": "/waterspout-vs-tornado/",
     "description": "Waterspouts are tornadoes over water. Some are true tornadoes; some are weaker \"fair weather\" spouts. Here is how they form, where they occur, and why they matter to mariners.",
     "category": "Storm science",
     "keywords": "Waterspouts — The Ocean's Tornadoes Waterspouts are tornadoes over water. Some are true tornadoes; some are weaker \"fair weather\" spouts. Here is how they form, where they occur, and why they matter to mariners. waterspouts explained"
@@ -7121,7 +7121,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "When Was the Worst Tornado in US History? March 18, 1925",
-    "path": "/when-was-the-worst-tornado-in-us-history/",
+    "path": "/deadliest-us-tornadoes/",
     "description": "The worst tornado in US history was the 1925 Tri-State tornado. 695 killed. March 18, 1925 remains the worst single-day tornado in American history.",
     "category": "Guide",
     "keywords": "When Was the Worst Tornado in US History? March 18, 1925 The worst tornado in US history was the 1925 Tri-State tornado. 695 killed. March 18, 1925 remains the worst single-day tornado in American history. when was the worst tornado in us history"
@@ -7338,7 +7338,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Xenia Ohio Tornado History: 1974 Super Outbreak Damage and Community Memory",
-    "path": "/xenia-ohio-tornado-history/",
+    "path": "/xenia-1974/",
     "description": "A guide to the Xenia tornado during the 1974 Super Outbreak, including violent damage, community memory, and warning lessons.",
     "category": "Tornado History",
     "keywords": "Xenia Ohio Tornado History: 1974 Super Outbreak Damage and Community Memory A guide to the Xenia tornado during the 1974 Super Outbreak, including violent damage, community memory, and warning lessons. xenia ohio tornado history"
@@ -7359,7 +7359,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "A History of Tornadoes in Birmingham",
-    "path": "/history-of-tornadoes-in-birmingham/",
+    "path": "/tornadoes-in-birmingham/",
     "description": "How Birmingham's geography shapes tornado risk, with important storms from the local historical record.",
     "category": "City Tornado History",
     "keywords": "A History of Tornadoes in Birmingham Alabama tornado history geography notable tornadoes"
@@ -7373,35 +7373,35 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "A History of Tornadoes in Dallas–Fort Worth",
-    "path": "/history-of-tornadoes-in-dallas-fort-worth/",
+    "path": "/tornadoes-in-dallas-fort-worth/",
     "description": "How Dallas–Fort Worth's geography shapes tornado risk, with important storms from the local historical record.",
     "category": "City Tornado History",
     "keywords": "A History of Tornadoes in Dallas–Fort Worth Texas tornado history geography notable tornadoes"
   },
   {
     "title": "Tornadoes in Topeka",
-    "path": "/tornadoes-in-topeka/",
+    "path": "/topeka-1966/",
     "description": "A chronological guide to tornadoes in Topeka, including landmark events, local patterns and official research sources.",
     "category": "City Tornado History",
     "keywords": "Tornadoes in Topeka Kansas tornado history geography notable tornadoes"
   },
   {
     "title": "A History of Tornadoes in Topeka",
-    "path": "/history-of-tornadoes-in-topeka/",
+    "path": "/topeka-1966/",
     "description": "How Topeka's geography shapes tornado risk, with important storms from the local historical record.",
     "category": "City Tornado History",
     "keywords": "A History of Tornadoes in Topeka Kansas tornado history geography notable tornadoes"
   },
   {
     "title": "Tornadoes in Waco",
-    "path": "/tornadoes-in-waco/",
+    "path": "/waco-1953/",
     "description": "A chronological guide to tornadoes in Waco, including landmark events, local patterns and official research sources.",
     "category": "City Tornado History",
     "keywords": "Tornadoes in Waco Texas tornado history geography notable tornadoes"
   },
   {
     "title": "A History of Tornadoes in Waco",
-    "path": "/history-of-tornadoes-in-waco/",
+    "path": "/waco-1953/",
     "description": "How Waco's geography shapes tornado risk, with important storms from the local historical record.",
     "category": "City Tornado History",
     "keywords": "A History of Tornadoes in Waco Texas tornado history geography notable tornadoes"
@@ -7415,7 +7415,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "A History of Tornadoes in Ottawa–Gatineau",
-    "path": "/history-of-tornadoes-in-ottawa-gatineau/",
+    "path": "/tornadoes-in-ottawa-gatineau/",
     "description": "How Ottawa–Gatineau's geography shapes tornado risk, with important storms from the local historical record.",
     "category": "City Tornado History",
     "keywords": "A History of Tornadoes in Ottawa–Gatineau Ontario–Quebec tornado history geography notable tornadoes"
@@ -7429,7 +7429,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "A History of Tornadoes in Toronto",
-    "path": "/history-of-tornadoes-in-toronto/",
+    "path": "/tornadoes-in-toronto/",
     "description": "How Toronto's geography shapes tornado risk, with important storms from the local historical record.",
     "category": "City Tornado History",
     "keywords": "A History of Tornadoes in Toronto Ontario tornado history geography notable tornadoes"
@@ -7464,14 +7464,14 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Watch vs. Warning: The Difference in One Minute",
-    "path": "/tornado-watch-vs-warning/",
+    "path": "/tornado-warning-vs-watch/",
     "description": "Tornado watch versus tornado warning explained: what each alert means, what action to take, and how a tornado emergency differs.",
     "category": "Warning basics",
     "keywords": "Tornado Watch vs. Warning: The Difference in One Minute Tornado watch versus tornado warning explained: what each alert means, what action to take, and how a tornado emergency differs."
   },
   {
     "title": "What Is a Tornado Emergency?",
-    "path": "/tornado-emergency-meaning/",
+    "path": "/tornado-emergency/",
     "description": "What a tornado emergency means, how it differs from a tornado warning, and what people in the path should do.",
     "category": "Warning language",
     "keywords": "What Is a Tornado Emergency? What a tornado emergency means, how it differs from a tornado warning, and what people in the path should do."
@@ -7492,21 +7492,21 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "How Fast Do Tornadoes Move?",
-    "path": "/how-fast-do-tornadoes-move/",
+    "path": "/how-fast-can-a-tornado-move/",
     "description": "How fast tornadoes travel across the ground, why movement differs from wind speed, and why storm motion matters during a warning.",
     "category": "Tornado science",
     "keywords": "How Fast Do Tornadoes Move? How fast tornadoes travel across the ground, why movement differs from wind speed, and why storm motion matters during a warning."
   },
   {
     "title": "What Does a Tornado Siren Mean?",
-    "path": "/tornado-siren-meaning/",
+    "path": "/tornado-siren/",
     "description": "What outdoor warning sirens mean, why policies differ, and what to do when you hear one.",
     "category": "Warning basics",
     "keywords": "What Does a Tornado Siren Mean? What outdoor warning sirens mean, why policies differ, and what to do when you hear one."
   },
   {
     "title": "Tornado Warning at Night: A Safer Setup Before Bed",
-    "path": "/tornado-warning-at-night/",
+    "path": "/tornado-safety-at-night/",
     "description": "How to receive and respond to tornado warnings at night, including phone settings, weather radios, shelter setup, and family plans.",
     "category": "Night safety",
     "keywords": "Tornado Warning at Night: A Safer Setup Before Bed How to receive and respond to tornado warnings at night, including phone settings, weather radios, shelter setup, and family plans."
@@ -7520,7 +7520,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Debris Signature: What Radar Is Showing",
-    "path": "/tornado-debris-signature-explained/",
+    "path": "/tornado-debris-signature/",
     "description": "A plain-language guide to tornado debris signatures on dual-polarization radar and what they can and cannot tell you.",
     "category": "Radar science",
     "keywords": "Tornado Debris Signature: What Radar Is Showing A plain-language guide to tornado debris signatures on dual-polarization radar and what they can and cannot tell you."
@@ -7534,7 +7534,7 @@ window.TORNADO_CONTENT_INDEX = [
   },
   {
     "title": "Tornado Safety With Pets: A Plan You Can Use Quickly",
-    "path": "/tornado-safety-with-pets/",
+    "path": "/tornado-safety-for-pets/",
     "description": "A practical tornado plan for dogs, cats, and other pets, including alerts, carriers, identification, shelter supplies, and post-storm hazards.",
     "category": "Shelter planning",
     "keywords": "Tornado Safety With Pets: A Plan You Can Use Quickly A practical tornado plan for dogs, cats, and other pets, including alerts, carriers, identification, shelter supplies, and post-storm hazards."
