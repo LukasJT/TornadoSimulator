@@ -1,183 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="max-image-preview:large" />
-<title>QLCS Tornadoes — The Squall-Line Spin-Ups</title>
-<meta name="description" content="QLCS (quasi-linear convective system) tornadoes form in squall lines and bow echoes — not classic supercells. They give little warning, form fast, and are disproportionately deadly. Here is the science." />
-<meta name="twitter:description" content="QLCS (quasi-linear convective system) tornadoes form in squall lines and bow echoes — not classic supercells. They give little warning, form fast, and are disproportionately deadly. Here is the science." />
-<meta name="twitter:title" content="QLCS Tornadoes — The Squall-Line Spin-Ups" />
-<meta name="twitter:card" content="summary" />
-<meta property="og:site_name" content="Tornado Hub" />
-<meta name="keywords" content="QLCS tornado, squall line tornado, quasi linear convective system, bow echo tornado, embedded circulation" />
-<meta property="og:title" content="QLCS Tornadoes — The Squall-Line Spin-Ups" />
-<meta property="og:description" content="QLCS (quasi-linear convective system) tornadoes form in squall lines and bow echoes — not classic supercells. They give little warning, form fast, and are disproportionately deadly. Here is the science." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://www.tornadosimulator.net/qlcs-tornadoes-explained/" />
-<link rel="canonical" href="https://www.tornadosimulator.net/qlcs-tornadoes-explained/" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-:root { --bg:#fbfaf7; --bg-alt:#f4f1ea; --surface:#fff; --text:#14161c; --text-secondary:#4a5061; --text-muted:#8b8f9c; --border:#e5e1d8; --accent:#a02818; --link:#1e3a5f; --serif:"Fraunces",Georgia,serif; --sans:"Inter",sans-serif; }
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.75}
-a{color:var(--link);text-decoration:none} a:hover{color:var(--accent);text-decoration:underline}
-.nav{background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-.nav-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.nav-brand{font-family:var(--serif);font-weight:700;font-size:20px;text-decoration:none;color:var(--text)}
-.nav-links{display:flex;gap:4px;flex-wrap:wrap}
-.nav-links a{color:var(--text-secondary);padding:8px 14px;font-size:14px;font-weight:500;border-radius:6px}
-.nav-links a:hover{background:var(--bg-alt);color:var(--text)}
-.nav-links a.cta{background:var(--accent);color:white;font-weight:600}
-.breadcrumb{max-width:760px;margin:16px auto 0;padding:0 24px;font-size:13px;color:var(--text-muted)}
-article{max-width:760px;margin:24px auto 60px;padding:0 24px}
-.article-header{margin-bottom:36px;padding-bottom:22px;border-bottom:1px solid var(--border)}
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-h1{font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:1.15;letter-spacing:-0.02em;margin-bottom:14px}
-h1 em{color:var(--accent);font-style:italic;font-weight:400}
-.lede{font-size:19px;color:var(--text-secondary);max-width:640px;line-height:1.55}
-article h2{font-family:var(--serif);font-size:26px;margin:36px 0 14px;letter-spacing:-0.01em}
-article h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;color:var(--accent)}
-article p{margin-bottom:14px;font-size:17px}
-article ul,article ol{margin:8px 0 18px 22px}
-article li{margin-bottom:6px;font-size:16px}
-.callout{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:6px;padding:20px 24px;margin:26px 0}
-.callout p{margin:0;font-size:15px;color:var(--text-secondary)}
-.subtype-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:20px 0 24px}
-.subtype{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
-.subtype-name{font-family:var(--serif);font-size:17px;font-weight:700;margin-bottom:4px;color:var(--accent)}
-.subtype-desc{font-size:13px;color:var(--text-secondary);line-height:1.55}
-.settings{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin:18px 0;overflow:hidden}
-.setting-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px 20px;border-bottom:1px solid var(--border);align-items:baseline}
-.setting-row:last-child{border-bottom:none}
-.setting-scene{font-family:var(--serif);font-weight:700;font-size:15px}
-.setting-desc{font-size:13px;color:var(--text-secondary)}
-.cta-box{background:linear-gradient(135deg,var(--accent) 0%,#7d1f13 100%);color:white;border-radius:14px;padding:26px 28px;margin:32px 0;display:flex;gap:18px;align-items:center;text-decoration:none;transition:transform 0.15s}
-.cta-box:hover{transform:translateY(-2px);text-decoration:none;color:white}
-.cta-emoji{font-size:40px;line-height:1}
-.cta-title{font-family:var(--serif);font-size:22px;font-weight:700;margin-bottom:4px}
-.cta-desc{opacity:0.9;font-size:14px}
-.cta-arrow{margin-left:auto;font-size:20px}
-.footer{text-align:center;padding:30px 24px;border-top:1px solid var(--border);background:var(--bg-alt);color:var(--text-muted);font-size:13px}
-.inline-ad{text-align:center;margin:28px auto;max-width:728px;overflow:hidden}
-</style>
-
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-<script type="application/ld+json" data-seo="page">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.tornadosimulator.net/qlcs-tornadoes-explained/#webpage","url":"https://www.tornadosimulator.net/qlcs-tornadoes-explained/","name":"QLCS Tornadoes — The Squall-Line Spin-Ups","description":"QLCS (quasi-linear convective system) tornadoes form in squall lines and bow echoes — not classic supercells. They give little warning, form fast, and are disproportionately deadly. Here is the science.","isPartOf":{"@id":"https://www.tornadosimulator.net/#website"},"publisher":{"@id":"https://www.tornadosimulator.net/#organization"},"inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://www.tornadosimulator.net/qlcs-tornadoes-explained/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.tornadosimulator.net/"},{"@type":"ListItem","position":2,"name":"QLCS Tornadoes — The Squall-Line Spin-Ups","item":"https://www.tornadosimulator.net/qlcs-tornadoes-explained/"}]}]}
-</script><link rel="stylesheet" href="/assets/site-shell.css?v=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>QLCS Tornadoes Explained: Why Squall-Line Tornadoes Are So Hard to Warn For | Tornado Hub</title>
+<meta name="description" content="QLCS tornadoes form along squall lines and bow echoes rather than in classic supercells. How they form, why they are often rain-wrapped and nocturnal, why warnings come with less lead time, and how to stay safe.">
+<link rel="canonical" href="https://www.tornadosimulator.net/qlcs-tornadoes-explained/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="QLCS Tornadoes Explained: Why Squall-Line Tornadoes Are So Hard to Warn For">
+<meta property="og:description" content="QLCS tornadoes form along squall lines and bow echoes rather than in classic supercells. How they form, why they are often rain-wrapped and nocturnal, why warnings come with less lead time, and how to stay safe.">
+<meta property="og:url" content="https://www.tornadosimulator.net/qlcs-tornadoes-explained/">
+<meta property="og:image" content="https://www.tornadosimulator.net/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-shell.css?v=1">
+<link rel="stylesheet" href="/assets/search-answer.css?v=1">
+<link rel="stylesheet" href="/assets/state-data-guides.css?v=1">
+<link rel="stylesheet" href="/assets/editorial.css?v=2">
 <script src="/assets/site-shell.js?v=1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "QLCS Tornadoes: The Squall-Line Tornadoes That Give Little Warning", "description": "QLCS tornadoes form along squall lines and bow echoes rather than in classic supercells. How they form, why they are often rain-wrapped and nocturnal, why warnings come with less lead time, and how to stay safe.", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "Tornado Hub", "url": "https://www.tornadosimulator.net/about/"}, "publisher": {"@type": "Organization", "name": "Tornado Hub", "logo": {"@type": "ImageObject", "url": "https://www.tornadosimulator.net/logo.png"}}, "mainEntityOfPage": "https://www.tornadosimulator.net/qlcs-tornadoes-explained/", "image": "https://www.tornadosimulator.net/logo.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tornadosimulator.net/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.tornadosimulator.net/articles/"}, {"@type": "ListItem", "position": 3, "name": "QLCS tornadoes", "item": "https://www.tornadosimulator.net/qlcs-tornadoes-explained/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a QLCS tornado?", "acceptedAnswer": {"@type": "Answer", "text": "A tornado that forms within a quasi-linear convective system, such as a squall line or bow echo, rather than in an isolated supercell thunderstorm. They usually come from small, short-lived circulations along the leading edge of the line."}}, {"@type": "Question", "name": "Are QLCS tornadoes weaker than supercell tornadoes?", "acceptedAnswer": {"@type": "Answer", "text": "Usually. Most are rated EF0 to EF2 and last only a few minutes. But they can be strong, and they are dangerous because they form quickly, are hidden in rain and often happen at night."}}, {"@type": "Question", "name": "How common are QLCS tornadoes?", "acceptedAnswer": {"@type": "Answer", "text": "Studies have found that roughly 18 to 25 percent of U.S. tornadoes come from QLCSs. They are more common in the Southeast, the Ohio Valley, the cool season and at night."}}, {"@type": "Question", "name": "Why do QLCS tornadoes have less warning?", "acceptedAnswer": {"@type": "Answer", "text": "Their parent circulations, called mesovortices, can develop and produce a tornado in the few minutes between radar scans, and the tornadoes are usually hidden in heavy rain where spotters cannot see them."}}]}</script>
 <link rel="stylesheet" href="/assets/ads.css?v=20260912">
 </head>
-<body>
+<a class="th-skip" href="#main-content">Skip to content</a><nav class="th-nav" aria-label="Menu"><div class="th-nav-inner"><a href="/" class="th-brand"><svg viewBox="0 0 32 36" fill="none" aria-hidden="true"><path d="M3 5h26M6 11h22M10 17h15M13 23h9M16 29h4M18 34h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Tornado Hub</a><button class="th-menu" type="button" aria-expanded="false" aria-controls="th-primary-links">Menu</button><div class="th-links" id="th-primary-links"><a href="/articles/">Guides</a><a href="/state-tornado-data/">State data</a><a href="/live-tornado-warnings-north-america/">Live warnings</a><a href="/safety/">Safety</a><a href="/search/">Search</a><a href="/simulator/" class="th-launch">Simulator ↗</a></div></div></nav>
 
-<a class="th-skip" href="#main-content">Skip to content</a><nav class="th-nav" aria-label="Menu"><div class="th-nav-inner"><a href="/" class="th-brand"><svg viewBox="0 0 32 36" fill="none" aria-hidden="true"><path d="M3 5h26M6 11h22M10 17h15M13 23h9M16 29h4M18 34h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Tornado Hub</a><button class="th-menu" type="button" aria-expanded="false" aria-controls="th-primary-links">Menu</button><div class="th-links" id="th-primary-links"><a href="/articles/">Guides</a><a href="/tornado-forecast/">Forecast</a><a href="/games/">Games</a><a href="/safety/">Safety</a><a href="/search/">Search</a><a href="/simulator/" class="th-launch">Simulator ↗</a></div></div></nav><noscript><style>.th-links{display:flex!important}.th-menu{display:none!important}</style></noscript>
+<div class="crumb"><a href="/">Home</a> / <a href="/articles/">Guides</a> / QLCS tornadoes</div>
+<main id="main-content" class="article">
+<header class="article-header"><div class="eyebrow">Storm science · Updated December 9, 2026</div><h1>QLCS Tornadoes: The Squall-Line Tornadoes That Give Little Warning</h1>
+<p class="lede">The classic tornado picture is a supercell over open Plains. But a large share of tornadoes, especially in the Southeast and in the cool season, spin up inside a fast-moving line of storms with little visual warning.</p></header>
+<div class="answer"><strong>Quick answer</strong><br>A <strong>QLCS tornado</strong> forms within a <strong>quasi-linear convective system</strong>, a squall line or bow echo, rather than in an isolated supercell. Roughly <strong>one in five U.S. tornadoes</strong> comes from a QLCS. They are usually weaker (EF0–EF2) and short-lived, but they form quickly along the leading edge of the line, are often <strong>wrapped in heavy rain</strong> and happen <strong>at night</strong>, so warnings tend to come with <strong>less lead time</strong>. Treat severe thunderstorm warnings for squall lines that mention "tornado possible" seriously.</div>
+<nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#what">What "QLCS" means</a></li><li><a href="#how">How QLCS tornadoes form</a></li><li><a href="#dangerous">Why QLCS tornadoes are dangerous</a></li><li><a href="#warnings">How forecasters warn for them</a></li><li><a href="#safety">Staying safe when a squall line approaches</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 
-<div class="breadcrumb"><a href="/">Home</a> · <a href="/articles/">Articles</a> · QLCS tornadoes</div>
+<section><h2 id="what">What "QLCS" means</h2>
+<p><strong>QLCS</strong> stands for <strong>quasi-linear convective system</strong>: a line or arc of thunderstorms tens to hundreds of miles long. The term covers squall lines, bow echoes and the line-shaped parts of larger storm complexes. QLCSs are famous for damaging straight-line winds, including <a href="/tornado-vs-derecho/">derechos</a>, but they can also produce tornadoes.</p>
+<p>Studies classifying the storms that produced U.S. tornadoes have found that roughly 18 to 25 percent came from QLCSs, with most of the rest from supercells. The share is higher in the Southeast, the Ohio Valley and the cool season, and higher at night.</p>
+</section>
 
-<article id="main-content" tabindex="-1">
-  <header class="article-header">
-    <div class="eyebrow">Storm science</div>
-    <h1>QLCS tornadoes <em>explained</em></h1>
-    <p class="lede">QLCS tornadoes are the ones you didn't see coming. Formed in fast-moving squall lines, they give minutes of warning at best — and they kill.</p>
-  </header>
+<section><h2 id="how">How QLCS tornadoes form</h2>
+<p>Supercell tornadoes come from a large, long-lived rotating updraft, the mesocyclone. QLCS tornadoes usually come from smaller, shorter-lived circulations called <strong>mesovortices</strong> that form along the leading edge of the line, often near a bulge or kink where the line is bowing forward.</p>
+<ol>
+<li>Strong wind shear in the lowest few kilometers of the atmosphere, often with a powerful low-level jet, helps create spin along the line's edge.</li>
+<li>Where the cold outflow from the storms pushes forward in a surge, often behind a bowing segment, it can stretch and intensify that spin into a mesovortex.</li>
+<li>A strong mesovortex can produce a tornado within minutes, sometimes from a circulation that was barely visible on radar one scan earlier.</li>
+</ol>
+<p>Forecasters watch for a combination sometimes called the "three-ingredient method": strong low-level shear, a line oriented roughly perpendicular to that shear, and a surge or bowing segment along the line.</p>
+</section>
 
+<section><h2 id="dangerous">Why QLCS tornadoes are dangerous</h2>
+<ul>
+<li><strong>Little lead time.</strong> Mesovortices can form and produce a tornado between radar scans. Research on warning performance has found that QLCS tornadoes are warned less often, and with shorter lead times, than supercell tornadoes.</li>
+<li><strong>Hidden in rain.</strong> The tornado is usually embedded in the heaviest rain at the front of the line, so it can't be seen. It often arrives at the same moment as the damaging winds.</li>
+<li><strong>Fast-moving.</strong> Squall lines in strong jet streams can race along at 50 to 70 mph.</li>
+<li><strong>Night and cool season.</strong> QLCSs often persist and strengthen overnight and are common in winter and spring in the South. See <a href="/tornado-safety-at-night/">tornado safety at night</a>.</li>
+<li><strong>Confused with wind damage.</strong> Damage surveys sometimes find tornado tracks embedded within broad swaths of straight-line wind damage, which is why some QLCS tornadoes are confirmed only after the storm.</li>
+</ul>
+<p>Most QLCS tornadoes are rated EF0 to EF2, but strong ones happen. Some of the deadliest tornadoes in Dixie Alley were embedded in lines or line segments. See <a href="/dixie-alley/">Dixie Alley</a>.</p>
+</section>
 
-  <h2 id="what-qlcs-means">What QLCS means</h2>
-  <p>QLCS = Quasi-Linear Convective System. It's the umbrella term for organized storm modes that form long lines rather than isolated cells: squall lines, bow echoes, and MCS (mesoscale convective systems).</p>
-  <p>About 30% of US tornadoes come from QLCS, not classic supercells. But QLCS tornadoes account for a disproportionate share of nighttime tornado fatalities.</p>
-  <h2 id="how-qlcs-tornadoes-form">How QLCS tornadoes form</h2>
-  <ol>
-    <li>A squall line or bow echo develops with strong low-level wind shear ahead of the front.</li>
-    <li>Locally intense downdrafts create small-scale rotation near the line's leading edge.</li>
-    <li>A mesovortex — smaller and shorter-lived than a supercell mesocyclone — spins up along the line.</li>
-    <li>The mesovortex can drop a tornado within minutes.</li>
-    <li>The tornado is often rain-wrapped, hard to see, and lasts under 5 minutes.</li>
-  </ol>
-  <h2 id="why-they-re-dangerous">Why they're dangerous</h2>
-  <ul>
-    <li>Warning lead time averages 5-7 minutes — half of supercell tornado lead time.</li>
-    <li>Often nighttime.</li>
-    <li>Often rain-wrapped — invisible.</li>
-    <li>Fast-moving parent line (40-60 mph) means limited time to react.</li>
-    <li>Fatality rate per warned tornado is higher than for supercell tornadoes.</li>
-    <li>Frequent in Dixie Alley (MS, AL, TN, GA).</li>
-  </ul>
-  <h2 id="how-qlcs-differs-from-supercell-tornadoes">How QLCS differs from supercell tornadoes</h2>
-  <div class="subtype-grid">
-    <div class="subtype"><div class="subtype-name">Formation environment</div><div class="subtype-desc">QLCS: linear line. Supercell: isolated cell.</div></div>
-    <div class="subtype"><div class="subtype-name">Rotation depth</div><div class="subtype-desc">QLCS: shallow (below 4 km). Supercell: deep (below 8+ km).</div></div>
-    <div class="subtype"><div class="subtype-name">Warning lead time</div><div class="subtype-desc">QLCS: 5-7 min. Supercell: 11-15 min.</div></div>
-    <div class="subtype"><div class="subtype-name">Duration</div><div class="subtype-desc">QLCS: usually under 5 min. Supercell: up to 3 hrs.</div></div>
-    <div class="subtype"><div class="subtype-name">Intensity</div><div class="subtype-desc">QLCS: usually EF0-EF2. Supercell: can reach EF5.</div></div>
-    <div class="subtype"><div class="subtype-name">Path length</div><div class="subtype-desc">QLCS: usually under 5 mi. Supercell: 30-100+ mi.</div></div>
-    <div class="subtype"><div class="subtype-name">Visibility</div><div class="subtype-desc">QLCS: often rain-wrapped. Supercell: often visible on Plains.</div></div>
-    <div class="subtype"><div class="subtype-name">Radar signature</div><div class="subtype-desc">QLCS: bookend vortex, TVS at bow apex. Supercell: hook echo, mesocyclone.</div></div>
-  </div>
-  <h2 id="radar-signatures">Radar signatures</h2>
-  <ul>
-    <li><strong>Bookend vortex</strong> — rotation at one or both ends of a bow echo.</li>
-    <li><strong>Tornado Vortex Signature (TVS)</strong> — Doppler signature of tight rotation.</li>
-    <li><strong>Line Echo Wave Pattern (LEWP)</strong> — S-shape indicating mesovortices.</li>
-    <li><strong>Rear Inflow Jet</strong> — strong wind punching into back of bow.</li>
-    <li><strong>Kinks and notches</strong> in the leading edge.</li>
-  </ul>
-  <h2 id="notorious-qlcs-events">Notorious QLCS events</h2>
-  <ul>
-    <li><strong>2011 Super Outbreak (April 25-28)</strong> — the second day was largely QLCS.</li>
-    <li><strong>Dec 10-11 2021 Quad State</strong> — the Mayfield-Bowling Green tornado was a long-track QLCS event.</li>
-    <li><strong>March 24-25 2023 Rolling Fork MS</strong> — QLCS + supercell hybrid, EF4.</li>
-    <li><strong>April 5 2023 QLCS</strong> — 200+ tornado reports across Southeast.</li>
-    <li><strong>Feb 15 2023 Southeast squall line</strong> — 14 tornadoes across TN, KY.</li>
-  </ul>
-  <h2 id="forecasting-qlcs-tornadoes">Forecasting QLCS tornadoes</h2>
-  <ul>
-    <li>Ingredient: strong low-level shear (SRH > 200 m²/s²).</li>
-    <li>Modest CAPE is fine — 500-1500 J/kg often produces QLCS tornadoes.</li>
-    <li>Low LCL heights favor tornadogenesis.</li>
-    <li>Warm sector overnight = high fatality risk.</li>
-    <li>HRRR is decent but still misses many.</li>
-    <li>Radar Warn-on-Forecast is the future for these events.</li>
-  </ul>
-  <h2 id="safety-notes">Safety notes</h2>
-  <ul>
-    <li>Take EVERY tornado warning seriously in QLCS events.</li>
-    <li>Sheltering options at night: NOAA Weather Radio with SAME + Wireless Emergency Alerts.</li>
-    <li>HP squall lines look impressive to radar — take them seriously.</li>
-    <li>Warning tags (RADAR INDICATED vs OBSERVED) matter less than they seem — TVS in a bow echo = tornado imminent.</li>
-    <li>Post-storm surveys sometimes reclassify QLCS tornadoes upward.</li>
-  </ul>
+<section><h2 id="warnings">How forecasters warn for them</h2>
+<p>Because QLCS tornadoes develop so quickly, forecasters often issue tornado warnings for a segment of the line that is showing the right ingredients, before a strong circulation is visible. Severe thunderstorm warnings for squall lines may also carry the tag <strong>"TORNADO...POSSIBLE"</strong>, meaning a brief tornado could form with little or no advance tornado warning. Radar upgrades, including faster scanning strategies and dual-polarization debris detection, have helped. See <a href="/tornado-debris-signature/">tornado debris signatures</a> and <a href="/tornado-warning-lead-time/">tornado warning lead time</a>.</p>
+</section>
 
-  <h2 id="learn-more">Learn more</h2>
-  <ul>
-    <li><a href="/what-is-a-supercell/">What is a supercell?</a></li>
-    <li><a href="/what-is-a-derecho/">What is a derecho?</a></li>
-    <li><a href="/tornado-alley-vs-dixie-alley/">Tornado Alley vs Dixie Alley</a></li>
-    <li><a href="/tornado-warning-lead-time/">Warning lead time history</a></li>
-  </ul>
+<section><h2 id="safety">Staying safe when a squall line approaches</h2>
+<ul class="checklist">
+<li><strong>Get inside a sturdy building before the line arrives.</strong> Damaging winds, tornado or not, can arrive suddenly along the leading edge.</li>
+<li><strong>Act on a severe thunderstorm warning that says "tornado possible"</strong> as you would a tornado warning: go to an interior room on the lowest floor.</li>
+<li><strong>Leave mobile homes early.</strong> Straight-line winds of 70 to 90 mph along a squall line can destroy them even without a tornado.</li>
+<li><strong>Make sure alerts can wake you,</strong> since many squall lines cross the South overnight.</li>
+</ul>
+<p>The complete checklist is in our <a href="/tornado-safety/">tornado safety guide</a>.</p>
+</section>
 
-
-
-
-
-
-<section class="article-sources"><h2>Further reading</h2><ul><li><a href="https://www.nssl.noaa.gov/education/svrwx101/tornadoes/">NOAA/NSSL Severe Weather 101: Tornadoes</a></li><li><a href="https://www.spc.noaa.gov/faq/tornado/">NOAA Storm Prediction Center tornado FAQ</a></li><li><a href="https://www.weather.gov/safety/tornado">National Weather Service tornado safety</a></li><li><a href="https://www.ncei.noaa.gov/products/storm-events">NOAA Storm Events Database</a></li></ul></section></article>
-
-<footer class="footer">
-  Part of <a href="/">Tornado Hub</a>. Educational content.
-</footer>
-
+<section><h2 id="faq">Frequently asked questions</h2><h3>What is a QLCS tornado?</h3><p>A tornado that forms within a quasi-linear convective system, such as a squall line or bow echo, rather than in an isolated supercell thunderstorm. They usually come from small, short-lived circulations along the leading edge of the line.</p><h3>Are QLCS tornadoes weaker than supercell tornadoes?</h3><p>Usually. Most are rated EF0 to EF2 and last only a few minutes. But they can be strong, and they are dangerous because they form quickly, are hidden in rain and often happen at night.</p><h3>How common are QLCS tornadoes?</h3><p>Studies have found that roughly 18 to 25 percent of U.S. tornadoes come from QLCSs. They are more common in the Southeast, the Ohio Valley, the cool season and at night.</p><h3>Why do QLCS tornadoes have less warning?</h3><p>Their parent circulations, called mesovortices, can develop and produce a tornado in the few minutes between radar scans, and the tornadoes are usually hidden in heavy rain where spotters cannot see them.</p></section>
+<div class="cta-box"><h3>See what a tornado would do to your town</h3><p>Place an EF0–EF5 tornado anywhere in the U.S. and get modeled damage, casualties and losses from real census data.</p><a href="/simulator/">Open the tornado simulator →</a></div>
+<section class="sources"><h2>Sources</h2><p>Written and fact-checked by the Tornado Hub editorial team against the primary sources below.</p><ul><li><a href="https://doi.org/10.1175/WAF-835.1" rel="noopener">Trapp et al. (2005). Tornadoes from squall lines and bow echoes. Part I: Climatological distribution. Weather and Forecasting</a></li><li><a href="https://doi.org/10.1175/WAF-D-11-00115.1" rel="noopener">Smith et al. (2012). Convective modes for significant severe thunderstorms in the contiguous United States. Weather and Forecasting</a></li><li><a href="https://doi.org/10.1175/WAF-D-12-00119.1" rel="noopener">Brotzge, Nelson, Thompson &amp; Smith (2013). Tornado probability of detection and lead time as a function of convective mode. Weather and Forecasting</a></li><li><a href="https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/types/" rel="noopener">NOAA NSSL – Severe weather 101: Thunderstorm types</a></li></ul></section>
+<section class="related"><h2>Keep reading</h2><ul><li><a href="/how-tornadoes-form/">How tornadoes form</a></li><li><a href="/types-of-tornadoes/">Types of tornadoes</a></li><li><a href="/dixie-alley/">Dixie Alley</a></li><li><a href="/tornado-safety-at-night/">Tornado safety at night</a></li><li><a href="/tornado-debris-signature/">Tornado debris signatures</a></li></ul></section>
+</main><footer class="th-footer"><div><strong>Tornado Hub</strong><p>Historical data, practical safety, and live warning tools.</p></div><div><a href="/articles/">Articles</a> · <a href="/safety/">Safety</a> · <a href="/about/">About</a></div></footer>
 <script src="/assets/article-tracker.js" defer></script>
-
-
-<script src="/assets/house-ads.js?v=15" defer></script>
-
-
+<script src="/assets/ads-config.js?v=20261017" defer></script>
+<script src="/assets/ads.js?v=20261017" defer></script>
 </body>
 </html>

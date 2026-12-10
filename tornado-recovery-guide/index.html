@@ -1,191 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="max-image-preview:large" />
-<title>Tornado Recovery Guide — What to Do in the First 72 Hours</title>
-<meta name="description" content="A step-by-step guide to the first 72 hours after a tornado hits your home. Documenting damage, contacting insurance, dealing with FEMA, staying safe, and avoiding contractor scams." />
-<meta name="twitter:description" content="A step-by-step guide to the first 72 hours after a tornado hits your home. Documenting damage, contacting insurance, dealing with FEMA, staying safe, and avoiding contractor scams." />
-<meta name="twitter:title" content="Tornado Recovery Guide — What to Do in the First 72 Hours" />
-<meta name="twitter:card" content="summary" />
-<meta property="og:site_name" content="Tornado Hub" />
-<meta name="keywords" content="tornado recovery guide, after tornado, tornado insurance claim, FEMA tornado assistance, tornado cleanup" />
-<meta property="og:title" content="Tornado Recovery Guide — What to Do in the First 72 Hours" />
-<meta property="og:description" content="A step-by-step guide to the first 72 hours after a tornado hits your home. Documenting damage, contacting insurance, dealing with FEMA, staying safe, and avoiding contractor scams." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://www.tornadosimulator.net/tornado-recovery-guide/" />
-<link rel="canonical" href="https://www.tornadosimulator.net/tornado-recovery-guide/" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-:root { --bg:#fbfaf7; --bg-alt:#f4f1ea; --surface:#fff; --text:#14161c; --text-secondary:#4a5061; --text-muted:#8b8f9c; --border:#e5e1d8; --accent:#a02818; --link:#1e3a5f; --serif:"Fraunces",Georgia,serif; --sans:"Inter",sans-serif; }
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.75}
-a{color:var(--link);text-decoration:none} a:hover{color:var(--accent);text-decoration:underline}
-.nav{background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-.nav-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.nav-brand{font-family:var(--serif);font-weight:700;font-size:20px;text-decoration:none;color:var(--text)}
-.nav-links{display:flex;gap:4px;flex-wrap:wrap}
-.nav-links a{color:var(--text-secondary);padding:8px 14px;font-size:14px;font-weight:500;border-radius:6px}
-.nav-links a:hover{background:var(--bg-alt);color:var(--text)}
-.nav-links a.cta{background:var(--accent);color:white;font-weight:600}
-.breadcrumb{max-width:760px;margin:16px auto 0;padding:0 24px;font-size:13px;color:var(--text-muted)}
-article{max-width:760px;margin:24px auto 60px;padding:0 24px}
-.article-header{margin-bottom:36px;padding-bottom:22px;border-bottom:1px solid var(--border)}
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-h1{font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:1.15;letter-spacing:-0.02em;margin-bottom:14px}
-h1 em{color:var(--accent);font-style:italic;font-weight:400}
-.lede{font-size:19px;color:var(--text-secondary);max-width:640px;line-height:1.55}
-article h2{font-family:var(--serif);font-size:26px;margin:36px 0 14px;letter-spacing:-0.01em}
-article h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;color:var(--accent)}
-article p{margin-bottom:14px;font-size:17px}
-article ul,article ol{margin:8px 0 18px 22px}
-article li{margin-bottom:6px;font-size:16px}
-.callout{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:6px;padding:20px 24px;margin:26px 0}
-.callout p{margin:0;font-size:15px;color:var(--text-secondary)}
-.subtype-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:20px 0 24px}
-.subtype{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
-.subtype-name{font-family:var(--serif);font-size:17px;font-weight:700;margin-bottom:4px;color:var(--accent)}
-.subtype-desc{font-size:13px;color:var(--text-secondary);line-height:1.55}
-.settings{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin:18px 0;overflow:hidden}
-.setting-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px 20px;border-bottom:1px solid var(--border);align-items:baseline}
-.setting-row:last-child{border-bottom:none}
-.setting-scene{font-family:var(--serif);font-weight:700;font-size:15px}
-.setting-desc{font-size:13px;color:var(--text-secondary)}
-.cta-box{background:linear-gradient(135deg,var(--accent) 0%,#7d1f13 100%);color:white;border-radius:14px;padding:26px 28px;margin:32px 0;display:flex;gap:18px;align-items:center;text-decoration:none;transition:transform 0.15s}
-.cta-box:hover{transform:translateY(-2px);text-decoration:none;color:white}
-.cta-emoji{font-size:40px;line-height:1}
-.cta-title{font-family:var(--serif);font-size:22px;font-weight:700;margin-bottom:4px}
-.cta-desc{opacity:0.9;font-size:14px}
-.cta-arrow{margin-left:auto;font-size:20px}
-.footer{text-align:center;padding:30px 24px;border-top:1px solid var(--border);background:var(--bg-alt);color:var(--text-muted);font-size:13px}
-.inline-ad{text-align:center;margin:28px auto;max-width:728px;overflow:hidden}
-</style>
-
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-<script type="application/ld+json" data-seo="page">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.tornadosimulator.net/tornado-recovery-guide/#webpage","url":"https://www.tornadosimulator.net/tornado-recovery-guide/","name":"Tornado Recovery Guide — What to Do in the First 72 Hours","description":"A step-by-step guide to the first 72 hours after a tornado hits your home. Documenting damage, contacting insurance, dealing with FEMA, staying safe, and avoiding contractor scams.","isPartOf":{"@id":"https://www.tornadosimulator.net/#website"},"publisher":{"@id":"https://www.tornadosimulator.net/#organization"},"inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://www.tornadosimulator.net/tornado-recovery-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.tornadosimulator.net/"},{"@type":"ListItem","position":2,"name":"Tornado Recovery Guide — What to Do in the First 72 Hours","item":"https://www.tornadosimulator.net/tornado-recovery-guide/"}]}]}
-</script><link rel="stylesheet" href="/assets/site-shell.css?v=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>After a Tornado: A Step-by-Step Recovery Guide for the First Hours, Days and Weeks | Tornado Hub</title>
+<meta name="description" content="What to do after a tornado hits your home: staying safe in the first hour, documenting damage, filing insurance claims, applying for FEMA assistance, avoiding contractor scams, cleaning up safely and getting emotional support.">
+<link rel="canonical" href="https://www.tornadosimulator.net/tornado-recovery-guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="After a Tornado: A Step-by-Step Recovery Guide for the First Hours, Days and Weeks">
+<meta property="og:description" content="What to do after a tornado hits your home: staying safe in the first hour, documenting damage, filing insurance claims, applying for FEMA assistance, avoiding contractor scams, cleaning up safely and getting emotional support.">
+<meta property="og:url" content="https://www.tornadosimulator.net/tornado-recovery-guide/">
+<meta property="og:image" content="https://www.tornadosimulator.net/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-shell.css?v=1">
+<link rel="stylesheet" href="/assets/search-answer.css?v=1">
+<link rel="stylesheet" href="/assets/state-data-guides.css?v=1">
+<link rel="stylesheet" href="/assets/editorial.css?v=2">
 <script src="/assets/site-shell.js?v=1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What to Do After a Tornado: A Recovery Guide", "description": "What to do after a tornado hits your home: staying safe in the first hour, documenting damage, filing insurance claims, applying for FEMA assistance, avoiding contractor scams, cleaning up safely and getting emotional support.", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "Tornado Hub", "url": "https://www.tornadosimulator.net/about/"}, "publisher": {"@type": "Organization", "name": "Tornado Hub", "logo": {"@type": "ImageObject", "url": "https://www.tornadosimulator.net/logo.png"}}, "mainEntityOfPage": "https://www.tornadosimulator.net/tornado-recovery-guide/", "image": "https://www.tornadosimulator.net/logo.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tornadosimulator.net/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.tornadosimulator.net/articles/"}, {"@type": "ListItem", "position": 3, "name": "Tornado recovery guide", "item": "https://www.tornadosimulator.net/tornado-recovery-guide/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should you do immediately after a tornado?", "acceptedAnswer": {"@type": "Answer", "text": "Account for everyone and treat injuries, leave damaged buildings, stay away from downed power lines, leave if you smell gas, and put on sturdy shoes and gloves. Then text family and listen to local officials for instructions."}}, {"@type": "Question", "name": "Does homeowners insurance cover tornado damage?", "acceptedAnswer": {"@type": "Answer", "text": "Most standard homeowners policies cover wind damage from tornadoes, including damage to the house, other structures and belongings, and often additional living expenses. Check your wind deductible and policy limits."}}, {"@type": "Question", "name": "How do I get FEMA help after a tornado?", "acceptedAnswer": {"@type": "Answer", "text": "If a major disaster is declared for your county, apply at DisasterAssistance.gov, in the FEMA app, or by calling 1-800-621-3362. File with your insurer first, since FEMA cannot duplicate insurance payments."}}, {"@type": "Question", "name": "Should I take photos of tornado damage before cleaning up?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Photograph and video all damage before moving or cleaning anything, and keep damaged items until your insurance adjuster has seen them, unless they are a health hazard."}}]}</script>
 <link rel="stylesheet" href="/assets/ads.css?v=20260912">
 </head>
-<body>
+<a class="th-skip" href="#main-content">Skip to content</a><nav class="th-nav" aria-label="Menu"><div class="th-nav-inner"><a href="/" class="th-brand"><svg viewBox="0 0 32 36" fill="none" aria-hidden="true"><path d="M3 5h26M6 11h22M10 17h15M13 23h9M16 29h4M18 34h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Tornado Hub</a><button class="th-menu" type="button" aria-expanded="false" aria-controls="th-primary-links">Menu</button><div class="th-links" id="th-primary-links"><a href="/articles/">Guides</a><a href="/state-tornado-data/">State data</a><a href="/live-tornado-warnings-north-america/">Live warnings</a><a href="/safety/">Safety</a><a href="/search/">Search</a><a href="/simulator/" class="th-launch">Simulator ↗</a></div></div></nav>
 
-<a class="th-skip" href="#main-content">Skip to content</a><nav class="th-nav" aria-label="Menu"><div class="th-nav-inner"><a href="/" class="th-brand"><svg viewBox="0 0 32 36" fill="none" aria-hidden="true"><path d="M3 5h26M6 11h22M10 17h15M13 23h9M16 29h4M18 34h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Tornado Hub</a><button class="th-menu" type="button" aria-expanded="false" aria-controls="th-primary-links">Menu</button><div class="th-links" id="th-primary-links"><a href="/articles/">Guides</a><a href="/tornado-forecast/">Forecast</a><a href="/games/">Games</a><a href="/safety/">Safety</a><a href="/search/">Search</a><a href="/simulator/" class="th-launch">Simulator ↗</a></div></div></nav><noscript><style>.th-links{display:flex!important}.th-menu{display:none!important}</style></noscript>
+<div class="crumb"><a href="/">Home</a> / <a href="/articles/">Guides</a> / Tornado recovery guide</div>
+<main id="main-content" class="article">
+<header class="article-header"><div class="eyebrow">Recovery · Updated December 9, 2026</div><h1>What to Do After a Tornado: A Recovery Guide</h1>
+<p class="lede">Many tornado injuries happen after the storm has passed, during rescue, cleanup and the scramble that follows. Recovery goes faster and safer when you take it in order.</p></header>
+<div class="answer"><strong>Quick answer</strong><br>First, <strong>account for everyone and treat injuries</strong>, then <strong>get away from damaged buildings, downed power lines and gas leaks</strong>. <strong>Photograph all damage before you clean up</strong>, and contact your insurer as soon as you can. If a federal disaster is declared, apply for help at <strong>DisasterAssistance.gov</strong> or 1-800-621-3362. Wear <strong>sturdy shoes, gloves and long sleeves</strong> during cleanup, never run a generator indoors, and be wary of contractors who show up at your door asking for money up front.</div>
+<nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#first-hour">The first hour: safety</a></li><li><a href="#first-day">The first day: communication and documentation</a></li><li><a href="#insurance">Filing an insurance claim</a></li><li><a href="#fema">Federal and local disaster assistance</a></li><li><a href="#scams">Avoiding contractor and charity scams</a></li><li><a href="#cleanup">Cleaning up safely</a></li><li><a href="#emotional">Taking care of yourself and your family</a></li><li><a href="#rebuild">Rebuilding stronger</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 
-<div class="breadcrumb"><a href="/">Home</a> · <a href="/articles/">Articles</a> · Tornado recovery</div>
+<section><h2 id="first-hour">The first hour: safety</h2>
+<ul class="checklist">
+<li><strong>Stay sheltered</strong> until the warning has expired. More storms may follow.</li>
+<li><strong>Account for everyone</strong> in your household, and check on neighbors once it is safe.</li>
+<li><strong>Give first aid</strong> and call 911 for serious injuries. Don't move badly injured people unless they are in immediate danger.</li>
+<li><strong>If you are trapped,</strong> cover your mouth with cloth, tap on pipes or walls, or use a whistle so rescuers can find you. Shout only as a last resort, to avoid inhaling dust.</li>
+<li><strong>Get out of damaged buildings.</strong> Walls, floors and roofs can collapse later. Don't go back inside until officials say it's safe.</li>
+<li><strong>Treat every downed power line as live,</strong> and stay well away from anything touching one, including water and fences. Report it to the utility.</li>
+<li><strong>If you smell gas or hear hissing,</strong> leave immediately and call the gas company or 911 from a safe distance. Don't use matches, lighters or light switches.</li>
+<li><strong>Put on sturdy shoes, long pants and gloves</strong> before walking through debris.</li>
+</ul>
+</section>
 
-<article id="main-content" tabindex="-1">
-  <header class="article-header">
-    <div class="eyebrow">Recovery guide</div>
-    <h1>Tornado recovery <em>guide</em></h1>
-    <p class="lede">The tornado is over. Now come the harder decisions. Here is what to do in the first 72 hours — hour by hour.</p>
-  </header>
+<section><h2 id="first-day">The first day: communication and documentation</h2>
+<ul class="checklist">
+<li><strong>Text rather than call</strong> to tell family you are safe. Texts get through more easily on overloaded networks.</li>
+<li><strong>Listen to local officials</strong> on a battery radio or phone for information about shelters, boil-water notices, curfews and road closures.</li>
+<li><strong>Photograph and video all damage</strong> before moving or cleaning anything: every room, the roof, outbuildings, vehicles, and damaged belongings, with wide shots and close-ups. Note serial numbers of damaged appliances and electronics.</li>
+<li><strong>Prevent further damage</strong> if it's safe, for example by tarping a roof or boarding windows, and keep receipts. Most policies require reasonable steps to protect your property, and the costs are often reimbursed.</li>
+<li><strong>Don't throw away damaged items</strong> until your adjuster has seen them or approved disposal, unless they are a health hazard. Photograph them first.</li>
+<li><strong>Find a place to stay</strong> if your home is unsafe: family, friends, a Red Cross shelter or a hotel. Keep receipts for living expenses.</li>
+</ul>
+</section>
 
+<section><h2 id="insurance">Filing an insurance claim</h2>
+<ol>
+<li><strong>Call your insurer or agent</strong> as soon as you can, and write down your claim number and the name of everyone you speak with.</li>
+<li><strong>Review your policy.</strong> Homeowners policies usually cover wind damage, including tornadoes. Renters policies cover your belongings and often temporary living costs. Check your wind or hurricane deductible, which may be a percentage of your home's insured value.</li>
+<li><strong>Make an inventory</strong> of damaged and destroyed belongings, with approximate age and value. Your pre-storm photos and receipts help a lot.</li>
+<li><strong>Be present for the adjuster's inspection</strong> if possible. Point out all damage, including less obvious problems such as roof leaks and foundation cracks.</li>
+<li><strong>Ask about Additional Living Expenses (ALE)</strong> or "loss of use" coverage for hotels, meals and other costs while your home is uninhabitable.</li>
+<li><strong>Don't sign anything you don't understand,</strong> and get disputes in writing. Your state insurance department can help if you have trouble with a claim.</li>
+</ol>
+<p>Our <a href="/tornado-insurance-claim-checklist/">tornado insurance claim checklist</a> goes into more detail.</p>
+</section>
 
-  <h2 id="first-15-minutes-safety-check">First 15 minutes — safety check</h2>
-  <ol>
-    <li>Account for every person.</li>
-    <li>Check for injuries. Call 911 for anything serious.</li>
-    <li>Do NOT re-enter damaged structures until inspected.</li>
-    <li>Watch for downed power lines — assume every wire is live.</li>
-    <li>Turn off gas at the meter if you smell it.</li>
-    <li>Turn off electrical main if wet.</li>
-    <li>Wear closed-toe shoes and gloves — nails, glass, insulation everywhere.</li>
-  </ol>
-  <h2 id="first-hour-communication">First hour — communication</h2>
-  <ol>
-    <li>Text, don't call — cell networks are jammed.</li>
-    <li>Register on Red Cross Safe & Well: safeandwell.communityos.org.</li>
-    <li>Turn on FEMA app for local emergency information.</li>
-    <li>Locate community shelter if home is uninhabitable.</li>
-    <li>Do NOT drive through damage zones unless emergency.</li>
-  </ol>
-  <h2 id="first-6-hours-documentation">First 6 hours — documentation</h2>
-  <ol>
-    <li>Photograph EVERYTHING with your phone. Wide, medium, close-up.</li>
-    <li>Include license plate of damaged vehicles.</li>
-    <li>Photograph serial numbers of damaged appliances.</li>
-    <li>Photograph the exterior from all 4 sides.</li>
-    <li>Video-walk the interior.</li>
-    <li>Do NOT throw anything away yet — insurance adjusters want to see damage.</li>
-    <li>Store photos in cloud (Google Drive, iCloud) so they survive further loss.</li>
-  </ol>
-  <h2 id="first-24-hours-insurance">First 24 hours — insurance</h2>
-  <ol>
-    <li>Call your insurance carrier. Filing early gets adjuster assigned faster.</li>
-    <li>Get a claim number in writing.</li>
-    <li>Ask about additional living expense (ALE) coverage — many policies cover hotel bills.</li>
-    <li>Do temporary repairs to prevent further damage: tarp the roof, board windows.</li>
-    <li>Save receipts for everything: tarps, tools, hotel, food, transportation.</li>
-    <li>Do NOT sign contracts with any contractor without insurance approval.</li>
-  </ol>
-  <h2 id="first-48-hours-assistance">First 48 hours — assistance</h2>
-  <ul>
-    <li>FEMA registration: apply at disasterassistance.gov if federal declaration issued.</li>
-    <li>Red Cross emergency assistance.</li>
-    <li>Salvation Army disaster services.</li>
-    <li>State emergency management (varies by state).</li>
-    <li>Local churches often coordinate volunteer help.</li>
-    <li>Bring: ID, insurance policy number, damage photos.</li>
-  </ul>
-  <h2 id="first-72-hours-scam-avoidance">First 72 hours — scam avoidance</h2>
-  <div class="callout"><p>Storm chasers are contractors who follow disasters. Some are legitimate. Many are not. Watch for:</p>
-<aside class="th-ad-slot" data-th-ad="primary" aria-label="Advertisement"><span class="th-ad-label">Advertisement</span><div class="th-ad-creative"></div></aside>
-</div>
-  <ul>
-    <li>Door-to-door contractors demanding cash upfront.</li>
-    <li>Contractors with out-of-state licenses.</li>
-    <li>Anyone who pressures you to sign immediately.</li>
-    <li>Anyone who offers to file insurance claim on your behalf without disclosing terms.</li>
-    <li>"Assignment of Benefits" contracts — assign your insurance payout to them.</li>
-    <li>Contractors without local address or references.</li>
-  </ul>
-  <ul>
-    <li>Verify contractor licenses with your state licensing board.</li>
-    <li>Get 3 estimates minimum.</li>
-    <li>Never pay more than 10% upfront.</li>
-    <li>Never pay cash.</li>
-    <li>Contract in writing, with materials specified.</li>
-  </ul>
-  <h2 id="emotional-recovery">Emotional recovery</h2>
-  <ul>
-    <li>Sleep will be broken for weeks. This is normal.</li>
-    <li>Kids may regress developmentally. This is temporary.</li>
-    <li>PTSD is common in tornado survivors. Free counseling is available through FEMA Crisis Counseling and Red Cross.</li>
-    <li>Substance use spikes post-disaster. Reach out for help early.</li>
-    <li>Grief support groups exist for tornado communities.</li>
-  </ul>
+<section><h2 id="fema">Federal and local disaster assistance</h2>
+<p>If the President declares a major disaster for your county, FEMA's Individuals and Households Program may help with temporary housing, home repairs and other needs that insurance doesn't cover. Apply at <strong>DisasterAssistance.gov</strong>, in the FEMA app, or by calling <strong>1-800-621-3362</strong>. File your insurance claim first, because FEMA can't pay for losses insurance already covers. The U.S. Small Business Administration also offers low-interest disaster loans to homeowners and renters, not just businesses.</p>
+<p>Local relief organizations, churches, the American Red Cross and the Salvation Army often provide food, supplies and cleanup help within days. Your county emergency management office will know what is available.</p>
+</section>
 
-  <h2 id="learn-more">Learn more</h2>
-  <ul>
-    <li><a href="/tornado-emergency-kit/">Tornado emergency kit</a></li>
-    <li><a href="/tornado-insurance-guide/">Tornado insurance guide</a></li>
-    <li><a href="/tornado-safety-checklist-printable/">Tornado safety checklist</a></li>
-    <li><a href="/mobile-home-tornado-safety/">Mobile home tornado safety</a></li>
-  </ul>
+<section><h2 id="scams">Avoiding contractor and charity scams</h2>
+<div class="callout"><strong>Storm chasers of the other kind.</strong> After every major tornado, out-of-town contractors and scammers flood into damaged neighborhoods. Most people who knock on your door are legitimate, but some take deposits and disappear.</div>
+<ul>
+<li>Get <strong>several written estimates</strong>, and check licenses with your state or city.</li>
+<li><strong>Don't pay large deposits up front</strong> or in cash. Pay as work is completed.</li>
+<li>Get a <strong>written contract</strong> with the price, scope, schedule and warranty.</li>
+<li>Be suspicious of anyone who offers to "handle your insurance claim" for a cut, or pressures you to sign immediately.</li>
+<li>Remember that <strong>FEMA and insurance inspectors never charge</strong> for inspections.</li>
+<li>Donate only to established charities, and be cautious with crowdfunding pages you can't verify.</li>
+</ul>
+</section>
 
+<section><h2 id="cleanup">Cleaning up safely</h2>
+<ul class="checklist">
+<li><strong>Never run a generator, grill or camp stove indoors,</strong> or in a garage, even with the door open. Keep generators at least 20 feet from windows and doors. Carbon monoxide poisoning kills people after storms every year.</li>
+<li><strong>Use chainsaws carefully,</strong> with eye and ear protection, chaps and gloves. Downed trees under tension can whip back. Leave large trees near power lines to professionals.</li>
+<li><strong>Wear an N95 mask</strong> around insulation, drywall dust and mold. Older homes may contain asbestos or lead paint.</li>
+<li><strong>Stay up to date on tetanus</strong> vaccination. Puncture wounds from nails are common.</li>
+<li><strong>Pace yourself.</strong> Heat exhaustion, heart problems and exhaustion are common during cleanup. Take breaks and drink water.</li>
+<li><strong>Throw out food</strong> that may have spoiled during power outages or touched floodwater.</li>
+</ul>
+</section>
 
+<section><h2 id="emotional">Taking care of yourself and your family</h2>
+<p>Feeling anxious, sad, angry or unable to sleep after a tornado is normal, and children may be frightened by every storm for months afterward. Keep routines as normal as possible, limit children's exposure to repeated news footage, and let them talk about what happened. If distress doesn't ease, reach out for help. The <strong>Disaster Distress Helpline</strong> (call or text <strong>1-800-985-5990</strong>) offers free, confidential support 24 hours a day.</p>
+</section>
 
+<section><h2 id="rebuild">Rebuilding stronger</h2>
+<p>If you are rebuilding or making major repairs, it is the cheapest moment to add protection: hurricane straps and other connections that tie the roof to the walls and the walls to the foundation, impact-resistant garage doors, and a <a href="/storm-shelter-guide/">FEMA-rated safe room</a>. FEMA hazard mitigation grants sometimes help pay for safe rooms after a disaster declaration. Ask your local building department about requirements and programs.</p>
+</section>
 
-
-
-<section class="article-sources"><h2>Further reading</h2><ul><li><a href="https://www.weather.gov/safety/">National Weather Service safety portal</a></li><li><a href="https://www.weather.gov/wrn/">NOAA Weather-Ready Nation</a></li></ul></section></article>
-
-<footer class="footer">
-  Part of <a href="/">Tornado Hub</a>. Educational content.
-</footer>
-
+<section><h2 id="faq">Frequently asked questions</h2><h3>What should you do immediately after a tornado?</h3><p>Account for everyone and treat injuries, leave damaged buildings, stay away from downed power lines, leave if you smell gas, and put on sturdy shoes and gloves. Then text family and listen to local officials for instructions.</p><h3>Does homeowners insurance cover tornado damage?</h3><p>Most standard homeowners policies cover wind damage from tornadoes, including damage to the house, other structures and belongings, and often additional living expenses. Check your wind deductible and policy limits.</p><h3>How do I get FEMA help after a tornado?</h3><p>If a major disaster is declared for your county, apply at DisasterAssistance.gov, in the FEMA app, or by calling 1-800-621-3362. File with your insurer first, since FEMA cannot duplicate insurance payments.</p><h3>Should I take photos of tornado damage before cleaning up?</h3><p>Yes. Photograph and video all damage before moving or cleaning anything, and keep damaged items until your insurance adjuster has seen them, unless they are a health hazard.</p></section>
+<div class="cta-box"><h3>See what a tornado would do to your town</h3><p>Place an EF0–EF5 tornado anywhere in the U.S. and get modeled damage, casualties and losses from real census data.</p><a href="/simulator/">Open the tornado simulator →</a></div>
+<section class="sources"><h2>Sources</h2><p>Written and fact-checked by the Tornado Hub editorial team against the primary sources below.</p><ul><li><a href="https://www.ready.gov/recovering-disaster" rel="noopener">Ready.gov – Recovering from disaster</a></li><li><a href="https://www.fema.gov/assistance/individual" rel="noopener">FEMA – Individual assistance</a></li><li><a href="https://www.disasterassistance.gov/" rel="noopener">DisasterAssistance.gov</a></li><li><a href="https://www.cdc.gov/carbon-monoxide/" rel="noopener">CDC – Carbon monoxide poisoning after a disaster</a></li><li><a href="https://www.samhsa.gov/find-help/disaster-distress-helpline" rel="noopener">SAMHSA – Disaster Distress Helpline</a></li><li><a href="https://www.iii.org/" rel="noopener">Insurance Information Institute – Filing a homeowners claim</a></li></ul></section>
+<section class="related"><h2>Keep reading</h2><ul><li><a href="/tornado-insurance-claim-checklist/">Tornado insurance claim checklist</a></li><li><a href="/tornado-safety/">Tornado safety guide</a></li><li><a href="/tornado-emergency-kit/">Tornado emergency kit checklist</a></li><li><a href="/storm-shelter-guide/">Storm shelter guide</a></li><li><a href="/how-to-help-tornado-victims/">How to help tornado victims</a></li></ul></section>
+</main><footer class="th-footer"><div><strong>Tornado Hub</strong><p>Historical data, practical safety, and live warning tools.</p></div><div><a href="/articles/">Articles</a> · <a href="/safety/">Safety</a> · <a href="/about/">About</a></div></footer>
 <script src="/assets/article-tracker.js" defer></script>
-
-
-<script src="/assets/house-ads.js?v=15" defer></script>
 <script src="/assets/ads-config.js?v=20261017" defer></script>
 <script src="/assets/ads.js?v=20261017" defer></script>
 </body>
