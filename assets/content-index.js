@@ -1043,9 +1043,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "EF Scale Guessing Game — Rate the Tornado Damage | Tornado Simulator A guessing game based on the Enhanced Fujita scale. Read a real damage description — guess the EF rating. Learn how NWS surveyors actually assign tornado ratings. ef scale game"
   },
   {
-    "title": "Enhanced Fujita (EF) Scale Explained — EF0 to EF5 Wind Speeds",
+    "title": "The Enhanced Fujita (EF) Scale, Explained",
     "path": "/ef-scale/",
-    "description": "The Enhanced Fujita Scale rates tornadoes from EF0 (65–85 mph) to EF5 (over 200 mph). Full breakdown of wind speeds, damage indicators, and how the EF rating is assigned.",
+    "description": "What EF0, EF1, EF2, EF3, EF4 and EF5 mean: wind speed ranges, what damage looks like at each level, how surveyors assign a rating, how common each rating is, and why the scale can underrate tornadoes.",
     "category": "Guide",
     "keywords": "Enhanced Fujita (EF) Scale Explained — EF0 to EF5 Wind Speeds The Enhanced Fujita Scale rates tornadoes from EF0 (65–85 mph) to EF5 (over 200 mph). Full breakdown of wind speeds, damage indicators, and how the EF rating is assigned. ef scale"
   },
@@ -1071,9 +1071,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "El Reno, Oklahoma Tornado of May 24, 2011 The May 24, 2011 El Reno EF5 tornado struck near Oklahoma City. 9 killed, extensive damage. One of Oklahoma's most significant recent violent tornadoes. el reno 2011"
   },
   {
-    "title": "El Reno Tornado of 2013 — 2.6 Miles Wide, Widest on Record",
+    "title": "The El Reno Tornado of May 31, 2013",
     "path": "/el-reno-2013/",
-    "description": "The El Reno, Oklahoma tornado of May 31, 2013 was 2.6 miles wide — the widest tornado ever recorded. Killed storm chasers Tim Samaras, Paul Samaras, and Carl Young.",
+    "description": "The El Reno, Oklahoma tornado of May 31, 2013 was 2.6 miles wide, the widest ever recorded. It killed eight people, including researchers Tim Samaras, Paul Samaras and Carl Young. Why it was rated EF3 despite near-300 mph radar winds, and what it taught chasers and the public.",
     "category": "Guide",
     "keywords": "El Reno Tornado of 2013 — 2.6 Miles Wide, Widest on Record The El Reno, Oklahoma tornado of May 31, 2013 was 2.6 miles wide — the widest tornado ever recorded. Killed storm chasers Tim Samaras, Paul Samaras, and Carl Young. el reno 2013"
   },
@@ -1813,9 +1813,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Home Weather Station Guide: Temperature, Wind, Rain, Pressure, and Useful Setup Tips How to choose and use a home weather station, including sensor placement, rain measurement, wind exposure, and pressure trends. home weather station guide"
   },
   {
-    "title": "Hook Echo - What Radar Shows When Tornadoes Form",
+    "title": "What Is a Hook Echo?",
     "path": "/hook-echo/",
-    "description": "Hook echo is a radar signature indicating tornado formation. Understanding what meteorologists see on radar when tornadoes develop.",
+    "description": "A hook echo is the curl on the radar image of a supercell where a tornado is most likely to form. What causes it, how to find one on a radar app, what velocity and debris signatures add, and why many tornadoes never show a hook.",
     "category": "Guide",
     "keywords": "Hook Echo - What Radar Shows When Tornadoes Form Hook echo is a radar signature indicating tornado formation. Understanding what meteorologists see on radar when tornadoes develop. hook echo"
   },
@@ -2240,9 +2240,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Johnstown Flood Weather History: Heavy Rain, Dam Failure, and Disaster Lessons The weather and infrastructure story behind the Johnstown Flood, including heavy rain, dam failure, flood wave, and disaster lessons. johnstown flood weather history"
   },
   {
-    "title": "Joplin Tornado of 2011 — EF5, 158 Killed, $2.8B in Damage",
+    "title": "The Joplin Tornado of May 22, 2011",
     "path": "/joplin-2011/",
-    "description": "The Joplin, Missouri tornado of May 22, 2011 was an EF5 with 200+ mph winds that killed 158 people — the deadliest single US tornado since 1947. Full facts, path, damage, and simulator.",
+    "description": "On May 22, 2011, an EF5 tornado crossed Joplin, Missouri, killing 158 people and destroying thousands of homes, a hospital and the high school. The timeline, why so many died despite a warning, and what changed afterward.",
     "category": "Guide",
     "keywords": "Joplin Tornado of 2011 — EF5, 158 Killed, $2.8B in Damage The Joplin, Missouri tornado of May 22, 2011 was an EF5 with 200+ mph winds that killed 158 people — the deadliest single US tornado since 1947. Full facts, path, damage, and simulator. joplin 2011"
   },
@@ -2639,9 +2639,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Missouri Tornadoes - Joplin, St. Louis, and the Deadliest Path Ever Missouri tornado history: home to Joplin 2011 EF5 (158 killed), St. Louis 1896 disaster (255 killed), and the western half of the 1925 Tri-State tornado. missouri tornadoes"
   },
   {
-    "title": "Mobile Home Night Tornado Plan: What to Decide Before Bed",
+    "title": "Tornado Safety in a Mobile Home",
     "path": "/mobile-home-tornado-safety/",
-    "description": "A nighttime tornado plan for mobile home residents, including alert layers, relocation choices, pets, medications, and when to leave early.",
+    "description": "Mobile and manufactured homes are the deadliest place to be in a tornado. Why tie-downs are not enough, when to leave, where to go, and how to make a plan that works at night and with little warning.",
     "category": "Mobile Homes",
     "keywords": "Mobile Home Night Tornado Plan: What to Decide Before Bed A nighttime tornado plan for mobile home residents, including alert layers, relocation choices, pets, medications, and when to leave early. mobile home night tornado plan"
   },
@@ -2688,16 +2688,16 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Montana Tornadoes - Rare Northern Plains Events Montana averages 6 tornadoes per year. Eastern plains produce occasional events. Mountain terrain suppresses formation across most of the state. montana tornadoes"
   },
   {
-    "title": "Bridge Creek–Moore Tornado of 1999 — F5, 301 mph Record Winds",
+    "title": "The Bridge Creek–Moore Tornado of May 3, 1999",
     "path": "/moore-1999/",
-    "description": "The Bridge Creek–Moore, Oklahoma tornado of May 3, 1999 was an F5 that produced the highest wind speed ever measured on Earth: 301 mph. 36 killed, 583 injured.",
+    "description": "On May 3, 1999, an F5 tornado tore through Bridge Creek, Moore and south Oklahoma City, killing 36 people. A mobile radar measured winds of about 300 mph. The timeline, the record wind, the overpass deaths and what the outbreak changed.",
     "category": "Guide",
     "keywords": "Bridge Creek–Moore Tornado of 1999 — F5, 301 mph Record Winds The Bridge Creek–Moore, Oklahoma tornado of May 3, 1999 was an F5 that produced the highest wind speed ever measured on Earth: 301 mph. 36 killed, 583 injured. moore 1999"
   },
   {
-    "title": "Moore, Oklahoma Tornado of 2013 — EF5, 210 mph Winds",
+    "title": "The Moore, Oklahoma Tornado of May 20, 2013",
     "path": "/moore-2013/",
-    "description": "The Moore, Oklahoma tornado of May 20, 2013 was an EF5 with 210 mph winds. 24 killed including 7 children at Plaza Towers Elementary. Full facts, path, and damage overview.",
+    "description": "On May 20, 2013, an EF5 tornado crossed Newcastle and Moore, Oklahoma, killing 24 people, including seven children at Plaza Towers Elementary. The timeline, the damage, the warning, and the building code Moore adopted afterward.",
     "category": "Guide",
     "keywords": "Moore, Oklahoma Tornado of 2013 — EF5, 210 mph Winds The Moore, Oklahoma tornado of May 20, 2013 was an EF5 with 210 mph winds. 24 killed including 7 children at Plaza Towers Elementary. Full facts, path, and damage overview. moore 2013"
   },
@@ -5320,9 +5320,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tornado Season by Region Guides: Plains, Midwest, Southeast, Florida, and the Carolinas A hub for regional tornado-season pages, including Tornado Alley, Dixie Alley, Hoosier Alley, the Plains, the Southeast, Florida, and the Carolinas. tornado season by region guides"
   },
   {
-    "title": "When Is Tornado Season? US Peak Months by Region",
+    "title": "When Is Tornado Season?",
     "path": "/tornado-season/",
-    "description": "Tornado season peaks in April–June nationally, but the timing depends on your region. Complete month-by-month and region-by-region breakdown of US tornado activity.",
+    "description": "U.S. tornado season peaks in May, but it starts in late winter in the South and runs into summer in the northern Plains. Peak months by state and region, the time of day tornadoes are most likely, and the fall second season, from 30 years of NOAA data.",
     "category": "Guide",
     "keywords": "When Is Tornado Season? US Peak Months by Region Tornado season peaks in April–June nationally, but the timing depends on your region. Complete month-by-month and region-by-region breakdown of US tornado activity. tornado season"
   },
@@ -5586,9 +5586,9 @@ window.TORNADO_CONTENT_INDEX = [
     "keywords": "Tree Damage After Windstorm: Limbs, Power Lines, Roofs, and Cleanup Safety How to handle tree damage after high wind, severe thunderstorms, ice storms, or tropical systems, including power lines and cleanup hazards. tree damage windstorm guide"
   },
   {
-    "title": "Tri-State Tornado of 1925 — Deadliest US Tornado in History",
+    "title": "The Tri-State Tornado of March 18, 1925",
     "path": "/tri-state-1925/",
-    "description": "The Tri-State tornado of March 18, 1925 killed 695 people across Missouri, Illinois, and Indiana over a 219-mile path — the deadliest single tornado in US history.",
+    "description": "The Tri-State Tornado crossed Missouri, Illinois and Indiana on March 18, 1925, killing 695 people, more than any other tornado in U.S. history. Its path, the towns it destroyed, what modern research says about it, and why it could happen again.",
     "category": "Guide",
     "keywords": "Tri-State Tornado of 1925 — Deadliest US Tornado in History The Tri-State tornado of March 18, 1925 killed 695 people across Missouri, Illinois, and Indiana over a 219-mile path — the deadliest single tornado in US history. tri state 1925"
   },
