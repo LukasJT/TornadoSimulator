@@ -26,7 +26,7 @@
       category: 'Preparedness'
     },
     {
-      path: '/tornado-car-safety-myths/',
+      path: '/tornado-safety-in-a-car/',
       title: 'Tornado car safety myths',
       description: 'Overpasses, ditches, driving away, and what actually lowers risk.',
       category: 'Myth Check'

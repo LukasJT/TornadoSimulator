@@ -7,7 +7,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="max-image-preview:large" />
+<meta name="robots" content="noindex,follow">
 <title>Weather Model Run Timing: Why Forecast Maps Update Several Times a Day</title>
 <meta name="description" content="Why weather models run on schedules, what model initialization means, and why one new run should not be treated as a guaranteed forecast change." />
 <meta name="twitter:description" content="Why weather models run on schedules, what model initialization means, and why one new run should not be treated as a guaranteed forecast change." />
@@ -68,7 +68,6 @@ p { font-size:17px; margin-bottom:16px; }
 <article id="main-content" tabindex="-1" class="article"><header class="article-header"><div class="eyebrow">Forecasting</div><h1>Weather Model Run Timing: Why Forecast Maps Update Several Times a Day</h1><p class="lede">Why weather models run on schedules, what model initialization means, and why one new run should not be treated as a guaranteed forecast change.</p></header>
 
 <div class="quick-answer"><strong>Quick answer:</strong> Weather models update on regular cycles after ingesting observations. A single new run is guidance, not a finished forecast.</div>
-<div class="inline-ad"></div>
 <h2 id="model-cycles">Model cycles</h2>
 <p>Models start from an analyzed snapshot of the atmosphere and then simulate forward.</p>
 <p>Major models update at set times, though products can arrive later after processing.</p>
