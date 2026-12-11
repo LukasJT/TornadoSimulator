@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-10T21:57:50Z",
+  "generated_at": "2026-12-11T22:53:00Z",
   "recent": [
+    {
+      "date": "2026-12-10T21:38:00+00:00",
+      "ef": "UNK",
+      "location": "2 NW Grover",
+      "county": "Cleveland",
+      "state": "NC",
+      "lat": "35.18",
+      "lon": "-81.48",
+      "notes": "A tornado touched down along Lavender Rd in southern Cleveland County... tracked southeast through the town of Grover... and dissipated in northeastern Cherokee County. (GSP)"
+    },
+    {
+      "date": "2026-12-07T01:42:00+00:00",
+      "ef": "UNK",
+      "location": "3 SW Stanley",
+      "county": "Daviess",
+      "state": "KY",
+      "lat": "37.79",
+      "lon": "-87.28",
+      "notes": "An EF-1 tornado touched down along the Green River near Birk City before shifting eastward to the far northwest side of Owensboro. The damage consisted of barn destruct (PAH)"
+    },
+    {
+      "date": "2026-12-07T01:28:00+00:00",
+      "ef": "UNK",
+      "location": "5 W Hebbardsville",
+      "county": "Henderson",
+      "state": "KY",
+      "lat": "37.76",
+      "lon": "-87.47",
+      "notes": "An EF-1 tornado touched down near Middle Delaware Rd in eastern Henderson County... KY... then traveled over 4 miles eastward... damaging and uprooting numerous trees a (PAH)"
+    },
     {
       "date": "2026-12-07T01:23:00+00:00",
       "ef": "UNK",
@@ -30,6 +60,16 @@
       "lat": "42.27",
       "lon": "-83.51",
       "notes": "Confirmed EF0 with max winds of 75 mph and path length of 0.5 mile. The period of the Tornado report was 1 minute. (DTX)"
+    },
+    {
+      "date": "2026-12-07T00:32:00+00:00",
+      "ef": "UNK",
+      "location": "1 E Shongaloo",
+      "county": "Webster",
+      "state": "LA",
+      "lat": "32.95",
+      "lon": "-93.27",
+      "notes": "Around 6:30 pm CST on December 6th... 2026... a supercell thunderstorm moved northeast of Cotton Valley... LA towards Shongaloo... LA. This supercell thunderstorm had a (SHV)"
     },
     {
       "date": "2026-12-07T00:31:00+00:00",
@@ -292,6 +332,16 @@
       "notes": "Damage reported at Four Mile Baptist Church in Wilsonville. (BMX)"
     },
     {
+      "date": "2026-12-06T18:59:00+00:00",
+      "ef": "UNK",
+      "location": "2 SE Fort Oglethorpe",
+      "county": "Catoosa",
+      "state": "GA",
+      "lat": "34.93",
+      "lon": "-85.23",
+      "notes": "An EF0 tornado touched down along Reeds Bridge road. The tornado lasted for about 2 minutes and 2 miles with max winds of 70mph. Max width of 50 yards. (FFC)"
+    },
+    {
       "date": "2026-12-06T18:56:00+00:00",
       "ef": "UNK",
       "location": "4 NE Columbiana",
@@ -300,6 +350,16 @@
       "lat": "33.22",
       "lon": "-86.58",
       "notes": "An EF-1 tornado was confirmed. Path length 5.15 miles. Max wind 110 mph. (BMX)"
+    },
+    {
+      "date": "2026-12-06T18:50:00+00:00",
+      "ef": "UNK",
+      "location": "1 NW Cooper Heights",
+      "county": "Walker",
+      "state": "GA",
+      "lat": "34.82",
+      "lon": "-85.4",
+      "notes": "NWS Survey found an EF0 tornado track. 1.4 miles long and 90 yards wide. Max winds of 75mph. (FFC)"
     },
     {
       "date": "2026-12-06T13:58:00+00:00",
@@ -480,6 +540,16 @@
       "lat": "34.68",
       "lon": "-95.99",
       "notes": "NWS Tulsa survey team found EF-1 damage southwest and west of Kiowa. Time is estimated from Radar data. (TSA)"
+    },
+    {
+      "date": "2026-12-06T01:50:00+00:00",
+      "ef": "UNK",
+      "location": "6 S Louann",
+      "county": "Union",
+      "state": "AR",
+      "lat": "33.31",
+      "lon": "-92.83",
+      "notes": "An NWS survey team confirmed a track of an EF-1 tornado in northern Union County AR SW of Smackover. Most of the damage consisted of large limbs down along with several (SHV)"
     },
     {
       "date": "2026-12-06T01:12:00+00:00",
@@ -840,16 +910,6 @@
       "lat": "39.64",
       "lon": "-75.7",
       "notes": "On the afternoon of November 12th... an EF-1 tornado occurred on the eastern side of Newark... in New Castle County... Delaware. The tornado began in the southern porti (PHI)"
-    },
-    {
-      "date": "2026-11-11T22:27:00+00:00",
-      "ef": "UNK",
-      "location": "2 SW Riley",
-      "county": "Vigo",
-      "state": "IN",
-      "lat": "39.36",
-      "lon": "-87.33",
-      "notes": "An EF-0 tornado with max wind speed of 85 mph and a path width of 25 yards began at this location. The tornado tracked for 1.10 miles and impacted a barn and RV. (IND)"
     }
   ],
   "ef5": [
