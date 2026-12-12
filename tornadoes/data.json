@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-11T22:53:00Z",
+  "generated_at": "2026-12-12T21:34:29Z",
   "recent": [
+    {
+      "date": "2026-12-10T22:34:00+00:00",
+      "ef": "UNK",
+      "location": "5 SW Lake Wylie",
+      "county": "York",
+      "state": "SC",
+      "lat": "35.05",
+      "lon": "-81.09",
+      "notes": "An EF1 tornado touched down near Windswept Cove on the west side of Lake Wylie and moved ESE... crossing the intersection of Concord Rd and Old Concord Rd... then movin (GSP)"
+    },
     {
       "date": "2026-12-10T21:38:00+00:00",
       "ef": "UNK",
@@ -60,16 +70,6 @@
       "lat": "42.27",
       "lon": "-83.51",
       "notes": "Confirmed EF0 with max winds of 75 mph and path length of 0.5 mile. The period of the Tornado report was 1 minute. (DTX)"
-    },
-    {
-      "date": "2026-12-07T00:32:00+00:00",
-      "ef": "UNK",
-      "location": "1 E Shongaloo",
-      "county": "Webster",
-      "state": "LA",
-      "lat": "32.95",
-      "lon": "-93.27",
-      "notes": "Around 6:30 pm CST on December 6th... 2026... a supercell thunderstorm moved northeast of Cotton Valley... LA towards Shongaloo... LA. This supercell thunderstorm had a (SHV)"
     },
     {
       "date": "2026-12-07T00:31:00+00:00",
@@ -362,16 +362,6 @@
       "notes": "NWS Survey found an EF0 tornado track. 1.4 miles long and 90 yards wide. Max winds of 75mph. (FFC)"
     },
     {
-      "date": "2026-12-06T13:58:00+00:00",
-      "ef": "UNK",
-      "location": "West",
-      "county": "Holmes",
-      "state": "MS",
-      "lat": "33.2",
-      "lon": "-89.78",
-      "notes": "This very brief... weak tornado tracked through downtown west and did minor tree damage and roof damage. One tree fell onto and damaged a home. Several other homes had (JAN)"
-    },
-    {
       "date": "2026-12-06T13:38:00+00:00",
       "ef": "UNK",
       "location": "4 E Hamilton",
@@ -380,16 +370,6 @@
       "lat": "34.14",
       "lon": "-87.92",
       "notes": "An EF-1 tornado was confirmed. Path length 2.5 miles. Max wind 100 mph. (BMX)"
-    },
-    {
-      "date": "2026-12-06T13:30:00+00:00",
-      "ef": "UNK",
-      "location": "3 N Ebenezer",
-      "county": "Holmes",
-      "state": "MS",
-      "lat": "33.02",
-      "lon": "-90.08",
-      "notes": "Corrected for coordinates. This brief tornado touched down between Price Road and Ebenezer Road. It uprooted and snapped several softwood trees on Ebenezer Road. It cro (JAN)"
     },
     {
       "date": "2026-12-06T13:30:00+00:00",
@@ -432,6 +412,16 @@
       "notes": "*** 1 INJ *** This tornado moved northeastward along Union Church Road where it damaged softwood trees and several structures. A property with several buildings on it i (JAN)"
     },
     {
+      "date": "2026-12-06T12:58:00+00:00",
+      "ef": "UNK",
+      "location": "West",
+      "county": "Holmes",
+      "state": "MS",
+      "lat": "33.2",
+      "lon": "-89.78",
+      "notes": "Corrected time. This very brief... weak tornado tracked through downtown west and did minor tree damage and roof damage. One tree fell onto and damaged a home. Several (JAN)"
+    },
+    {
       "date": "2026-12-06T12:42:00+00:00",
       "ef": "UNK",
       "location": "3 W Aberdeen",
@@ -440,6 +430,16 @@
       "lat": "33.82",
       "lon": "-88.6",
       "notes": "An EF1 tornado affected the west side of Aberdeen... MS. Minor home damage was observed with numerous trees snapped and uprooted. (MEG)"
+    },
+    {
+      "date": "2026-12-06T12:30:00+00:00",
+      "ef": "UNK",
+      "location": "3 N Ebenezer",
+      "county": "Holmes",
+      "state": "MS",
+      "lat": "33.02",
+      "lon": "-90.08",
+      "notes": "Corrected for coordinates and time. This brief tornado touched down between Price Road and Ebenezer Road. It uprooted and snapped several softwood trees on Ebenezer Roa (JAN)"
     },
     {
       "date": "2026-12-06T12:30:00+00:00",
@@ -572,6 +572,16 @@
       "notes": "Likely tornado. Marlow EM reports structural damage and semi overturned on US-81. (OUN)"
     },
     {
+      "date": "2026-12-06T00:32:00+00:00",
+      "ef": "UNK",
+      "location": "1 E Shongaloo",
+      "county": "Webster",
+      "state": "LA",
+      "lat": "32.95",
+      "lon": "-93.27",
+      "notes": "Corrected event time. Around 6:30 pm CST on December 6th... 2026... a supercell thunderstorm moved northeast of Cotton Valley... LA towards Shongaloo... LA. This superc (SHV)"
+    },
+    {
       "date": "2026-12-06T00:25:00+00:00",
       "ef": "UNK",
       "location": "4 E Davis",
@@ -592,6 +602,16 @@
       "notes": "Storm chaser observation of a tornado south of Turner Falls and north of Springer. (OUN)"
     },
     {
+      "date": "2026-12-06T00:02:00+00:00",
+      "ef": "UNK",
+      "location": "10 SW Cotton Valley",
+      "county": "Bossier",
+      "state": "LA",
+      "lat": "32.73",
+      "lon": "-93.57",
+      "notes": "This short EF-1 tornado began just south of LA Hwy 157 SW of Rocky Mount. The tornado generally moved NE along LA Hwy 157 downing numerous large and small tree limbs. O (SHV)"
+    },
+    {
       "date": "2026-12-05T23:03:00+00:00",
       "ef": "UNK",
       "location": "2 W Burkburnett",
@@ -600,6 +620,16 @@
       "lat": "34.1",
       "lon": "-98.6",
       "notes": "Livestream video from broadcast media. (OUN)"
+    },
+    {
+      "date": "2026-12-05T22:53:00+00:00",
+      "ef": "UNK",
+      "location": "7 NW Stonewall",
+      "county": "Caddo",
+      "state": "LA",
+      "lat": "32.32",
+      "lon": "-93.92",
+      "notes": "Time corrected from previous report. A long-track EF1 tornado first began from this cyclic supercell in southwest Caddo Parish northwest of Stonewall. The tornado would (SHV)"
     },
     {
       "date": "2026-12-05T22:50:00+00:00",
@@ -622,16 +652,6 @@
       "notes": "Spotter report of brief tornado north of Kadane Corner. (OUN)"
     },
     {
-      "date": "2026-12-05T22:36:00+00:00",
-      "ef": "UNK",
-      "location": "7 NW Stonewall",
-      "county": "Caddo",
-      "state": "LA",
-      "lat": "32.32",
-      "lon": "-93.92",
-      "notes": "A long-track EF1 tornado first began from this cyclic supercell in southwest Caddo Parish northwest of Stonewall. The tornado would eventually track northeast into Shre (SHV)"
-    },
-    {
       "date": "2026-12-05T22:29:00+00:00",
       "ef": "UNK",
       "location": "4 NE Maysville",
@@ -640,6 +660,16 @@
       "lat": "34.86",
       "lon": "-97.37",
       "notes": "Live coverage of tornado on broadcast media between Maysville and Wayne. (OUN)"
+    },
+    {
+      "date": "2026-12-05T21:10:00+00:00",
+      "ef": "UNK",
+      "location": "6 SW Avinger",
+      "county": "Marion",
+      "state": "TX",
+      "lat": "32.83",
+      "lon": "-94.62",
+      "notes": "An EF-0 tornado began on the east side of Lake o' the Pines just west of FM 729 southwest of the Mims Chapel community. It downed several hardwood and softwood tree bra (SHV)"
     },
     {
       "date": "2026-12-05T21:08:00+00:00",
@@ -702,6 +732,16 @@
       "notes": "Numerous pictures and video of a rotating wall cloud in the area with a brief TDS (tornadic debris signature) appearing on radar. Likely a brief tornado touchdown. No d (TAE)"
     },
     {
+      "date": "2026-12-04T17:30:00+00:00",
+      "ef": "UNK",
+      "location": "2 N Lucern",
+      "county": "Newton",
+      "state": "MS",
+      "lat": "32.55",
+      "lon": "-89.24",
+      "notes": "Downed trees along Roger Reid Rd & Prospect Rd N of Connehatta. (JAN)"
+    },
+    {
       "date": "2026-12-04T16:18:00+00:00",
       "ef": "UNK",
       "location": "4 N Polkville",
@@ -750,6 +790,16 @@
       "lat": "32.54",
       "lon": "-89.85",
       "notes": "TDS noted along Pete Lake Rd... along with video of the tornado. (JAN)"
+    },
+    {
+      "date": "2026-12-04T13:54:00+00:00",
+      "ef": "UNK",
+      "location": "3 N Sand Hill",
+      "county": "Rankin",
+      "state": "MS",
+      "lat": "32.53",
+      "lon": "-89.88",
+      "notes": "A tornado was observed by the public on private land north of MS Hwy 25 and west of Coal Bluff Road. The tornado produced mainly limb and minor tree damage along its br (JAN)"
     },
     {
       "date": "2026-12-04T12:53:00+00:00",
@@ -810,6 +860,16 @@
       "lat": "30.51",
       "lon": "-87.79",
       "notes": "An EF2 tornado was determined to have occurred in the Silverhill area. The tornado appears to have developed just south of the Heidelberg Dr and CR 9 junction. A TDS wa (MOB)"
+    },
+    {
+      "date": "2026-12-04T00:42:00+00:00",
+      "ef": "UNK",
+      "location": "9 SE Sikes",
+      "county": "Winn",
+      "state": "LA",
+      "lat": "31.97",
+      "lon": "-92.41",
+      "notes": "This EF-1 tornado began early in the evening on December 3rd... 2026... along Parish Road 723 in east central Winn Parish in Central Louisiana. Initial damage was weak (SHV)"
     },
     {
       "date": "2026-12-02T17:17:00+00:00",
@@ -880,36 +940,6 @@
       "lat": "32.73",
       "lon": "-102.25",
       "notes": "Broadcast media reports a tornado east of Seminole around 6 PM CST. (MAF)"
-    },
-    {
-      "date": "2026-11-12T21:00:00+00:00",
-      "ef": "UNK",
-      "location": "2 SE Bordentown Twp",
-      "county": "Burlington",
-      "state": "NJ",
-      "lat": "40.13",
-      "lon": "-74.67",
-      "notes": "An EF-1 tornado began along Old York Road. First noticeable damage was a farm building approximately 3/4 of a mile southwest of the Old York Road and Bordentown Chester (PHI)"
-    },
-    {
-      "date": "2026-11-12T18:15:00+00:00",
-      "ef": "UNK",
-      "location": "1 SE Eastburn Heights",
-      "county": "New Castle",
-      "state": "DE",
-      "lat": "39.69",
-      "lon": "-75.67",
-      "notes": "Several reports of tornado damage around Christiana Hospital. Radar analysis and video confirm a tornado did touch down in this area. More information regarding the tor (PHI)"
-    },
-    {
-      "date": "2026-11-12T18:05:00+00:00",
-      "ef": "UNK",
-      "location": "1 SW Woodshade",
-      "county": "New Castle",
-      "state": "DE",
-      "lat": "39.64",
-      "lon": "-75.7",
-      "notes": "On the afternoon of November 12th... an EF-1 tornado occurred on the eastern side of Newark... in New Castle County... Delaware. The tornado began in the southern porti (PHI)"
     }
   ],
   "ef5": [
