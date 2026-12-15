@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:55:23Z",
+  "generated_at": "2026-12-15T00:34:22Z",
   "recent": [
     {
       "date": "2026-12-10T22:34:00+00:00",
@@ -139,7 +139,7 @@
       "state": "AL",
       "lat": "32.77",
       "lon": "-85.48",
-      "notes": "An EF-0 tornado was confirmed. Path length 1.72 miles. Max wind 70 mph. (BMX)"
+      "notes": "NWS Storm Survey found damage caused by a tornado with winds up to 70 mph rated EF-0. (BMX)"
     },
     {
       "date": "2026-12-06T22:52:00+00:00",
@@ -149,7 +149,7 @@
       "state": "AL",
       "lat": "33.15",
       "lon": "-86.14",
-      "notes": "An EF-0 tornado was confirmed. Path length 0.93 miles. Max wind 85 mph. (BMX)"
+      "notes": "NWS Storm Survey team found damage caused by a tornado with winds up to 85 mph... rated EF-0. (BMX)"
     },
     {
       "date": "2026-12-06T22:47:00+00:00",
@@ -930,26 +930,6 @@
       "lat": "37.59",
       "lon": "-87.64",
       "notes": "An EF-0 tornado touched down 6 miles west of Sebree and tracked east-northeast... crossing Hwy 56 and passing by just northwest of the town itself. The tornado lifted a (PAH)"
-    },
-    {
-      "date": "2026-11-15T00:33:00+00:00",
-      "ef": "UNK",
-      "location": "4 NW Lamesa",
-      "county": "Dawson",
-      "state": "TX",
-      "lat": "32.79",
-      "lon": "-101.99",
-      "notes": "A brief tornado destroyed a metal outbuilding and some fencing west of Highway 137 and south of County Road 14. A tree was snapped and a couple of trailers were tossed. (MAF)"
-    },
-    {
-      "date": "2026-11-14T23:59:00+00:00",
-      "ef": "UNK",
-      "location": "5 NW Sand",
-      "county": "Gaines",
-      "state": "TX",
-      "lat": "32.73",
-      "lon": "-102.25",
-      "notes": "Broadcast media reports a tornado east of Seminole around 6 PM CST. (MAF)"
     }
   ],
   "ef5": [
