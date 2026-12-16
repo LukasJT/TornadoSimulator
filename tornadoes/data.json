@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-16T01:54:38Z",
+  "generated_at": "2026-12-16T16:42:07Z",
   "recent": [
+    {
+      "date": "2026-12-15T00:21:00+00:00",
+      "ef": "UNK",
+      "location": "3 SW Skyline",
+      "county": "Jackson",
+      "state": "AL",
+      "lat": "34.77",
+      "lon": "-86.15",
+      "notes": "NWS Survey found evidence of an EF-1 tornado in the Skyline community along CR 17. (HUN)"
+    },
     {
       "date": "2026-12-14T16:40:00+00:00",
       "ef": "UNK",
