@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:23:14Z",
+  "generated_at": "2026-12-18T11:59:08Z",
   "recent": [
     {
       "date": "2026-12-15T00:21:00+00:00",
@@ -510,6 +510,36 @@
       "lat": "36.19",
       "lon": "-94.54",
       "notes": "Radar confirmed by CC drop. Reports of power lines down. (TSA)"
+    },
+    {
+      "date": "2026-12-06T04:40:00+00:00",
+      "ef": "UNK",
+      "location": "1 SE Montgomery",
+      "county": "Grant",
+      "state": "LA",
+      "lat": "31.65",
+      "lon": "-92.87",
+      "notes": "This EF1 tornado began along Highway 71... just southeast of the community of Montgomery in Northwest Grant Parish... and produced mostly tree damage along its nearly 1 (SHV)"
+    },
+    {
+      "date": "2026-12-06T04:13:00+00:00",
+      "ef": "UNK",
+      "location": "10 NW Flatwoods",
+      "county": "Natchitoches",
+      "state": "LA",
+      "lat": "31.48",
+      "lon": "-93.02",
+      "notes": "This EF1 tornado in southeastern Natchitoches Parish produced mostly tree damage... with the exception of more concentrated structural damage on the northwest side of t (SHV)"
+    },
+    {
+      "date": "2026-12-06T04:06:00+00:00",
+      "ef": "UNK",
+      "location": "8 NE Kurthwood",
+      "county": "Natchitoches",
+      "state": "LA",
+      "lat": "31.41",
+      "lon": "-93.05",
+      "notes": "This EF0 tornado was on the ground for roughly 2.3 miles in Southeast Natchitoches Parish. The NWS ground survey team encountered only weak tree damage... but their sur (SHV)"
     },
     {
       "date": "2026-12-06T03:51:00+00:00",
