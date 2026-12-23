@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-22T13:29:49Z",
+  "generated_at": "2026-12-23T13:06:59Z",
   "recent": [
+    {
+      "date": "2026-12-23T06:57:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Goodhope",
+      "county": "Douglas",
+      "state": "MO",
+      "lat": "36.96",
+      "lon": "-92.8",
+      "notes": "Likely tornado debris signature in the area of Highway O and county road 529 area. (SGF)"
+    },
+    {
+      "date": "2026-12-23T06:04:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Halltown",
+      "county": "Lawrence",
+      "state": "MO",
+      "lat": "37.25",
+      "lon": "-93.62",
+      "notes": "Tornado debris signature occurred near this location and continued northeast a few miles. (SGF)"
+    },
+    {
+      "date": "2026-12-23T00:54:00+00:00",
+      "ef": "UNK",
+      "location": "4 E Buna",
+      "county": "Jasper",
+      "state": "TX",
+      "lat": "30.44",
+      "lon": "-93.89",
+      "notes": "Tornado on the ground. (LCH)"
+    },
+    {
+      "date": "2026-12-23T00:47:00+00:00",
+      "ef": "UNK",
+      "location": "2 S Buna",
+      "county": "Jasper",
+      "state": "TX",
+      "lat": "30.42",
+      "lon": "-93.95",
+      "notes": "Numerous photos and videos of significant damage to structures to the southeast of Buna along TX Highway 62... FM 2938... and FM 253 posted to social media. Time estima (LCH)"
+    },
+    {
+      "date": "2026-12-23T00:38:00+00:00",
+      "ef": "UNK",
+      "location": "4 N Evadale",
+      "county": "Jasper",
+      "state": "TX",
+      "lat": "30.39",
+      "lon": "-94.04",
+      "notes": "Tornadic debris signature observed on KLCH radar. (LCH)"
+    },
     {
       "date": "2026-12-15T00:21:00+00:00",
       "ef": "UNK",
@@ -950,36 +1000,6 @@
       "lat": "37.72",
       "lon": "-87.02",
       "notes": "A brief EF-0 tornado touched down 2 miles southwest of Philpot and continued on the ground for nearly 3 miles before lifting about 1 mile northeast of Philpot. A few tr (PAH)"
-    },
-    {
-      "date": "2026-11-29T20:55:00+00:00",
-      "ef": "UNK",
-      "location": "7 NW Calhoun",
-      "county": "McLean",
-      "state": "KY",
-      "lat": "37.63",
-      "lon": "-87.32",
-      "notes": "Survey Summary: An EF-0 tornado touched down in northwestern McLean County about 3 miles east-northeast of Beech Grove. It continued northeast into Daviess County and l (PAH)"
-    },
-    {
-      "date": "2026-11-29T20:37:00+00:00",
-      "ef": "UNK",
-      "location": "2 NW Sebree",
-      "county": "Webster",
-      "state": "KY",
-      "lat": "37.63",
-      "lon": "-87.54",
-      "notes": "Tornado reported just northwest of Sebree coincident with a TDS signature on radar. (PAH)"
-    },
-    {
-      "date": "2026-11-29T20:31:00+00:00",
-      "ef": "UNK",
-      "location": "6 NE Dixon",
-      "county": "Webster",
-      "state": "KY",
-      "lat": "37.59",
-      "lon": "-87.64",
-      "notes": "An EF-0 tornado touched down 6 miles west of Sebree and tracked east-northeast... crossing Hwy 56 and passing by just northwest of the town itself. The tornado lifted a (PAH)"
     }
   ],
   "ef5": [
