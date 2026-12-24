@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:06:59Z",
+  "generated_at": "2026-12-24T13:15:23Z",
   "recent": [
     {
       "date": "2026-12-23T06:57:00+00:00",
@@ -14,12 +14,62 @@
     {
       "date": "2026-12-23T06:04:00+00:00",
       "ef": "UNK",
+      "location": "3 NW Halltown",
+      "county": "Lawrence",
+      "state": "MO",
+      "lat": "37.23",
+      "lon": "-93.64",
+      "notes": "EF-0 tornado started at approximately 3 NW Halltown at 12:04 AM and moved north-northeast and ended southwest of Ash Grove around 12:10 AM. The tornado had a path width (SGF)"
+    },
+    {
+      "date": "2026-12-23T06:04:00+00:00",
+      "ef": "UNK",
       "location": "4 N Halltown",
       "county": "Lawrence",
       "state": "MO",
       "lat": "37.25",
       "lon": "-93.62",
       "notes": "Tornado debris signature occurred near this location and continued northeast a few miles. (SGF)"
+    },
+    {
+      "date": "2026-12-23T03:37:00+00:00",
+      "ef": "UNK",
+      "location": "4 E Locust Grove",
+      "county": "Mayes",
+      "state": "OK",
+      "lat": "36.2",
+      "lon": "-95.1",
+      "notes": "A tornado snapped and uprooted numerous trees... one of which fell through a home... and destroyed a couple outbuildings. Based on this observed damage... the tornado w (TSA)"
+    },
+    {
+      "date": "2026-12-23T03:00:00+00:00",
+      "ef": "UNK",
+      "location": "5 N Redbird",
+      "county": "Wagoner",
+      "state": "OK",
+      "lat": "35.96",
+      "lon": "-95.58",
+      "notes": "A tornado uprooted or snapped several trees... destroyed several outbuildings... damaged the roofs of several homes... and snapped numerous large tree limbs along a nea (TSA)"
+    },
+    {
+      "date": "2026-12-23T02:59:00+00:00",
+      "ef": "UNK",
+      "location": "4 E Oneta",
+      "county": "Wagoner",
+      "state": "OK",
+      "lat": "36.02",
+      "lon": "-95.64",
+      "notes": "A tornado snapped and uprooted trees... snapped power poles... damaged outbuildings... and snapped numerous large tree limbs along a nearly 5 mile track. Based on the o (TSA)"
+    },
+    {
+      "date": "2026-12-23T00:56:00+00:00",
+      "ef": "UNK",
+      "location": "7 E Buna",
+      "county": "Newton",
+      "state": "TX",
+      "lat": "30.46",
+      "lon": "-93.85",
+      "notes": "Per Official NWS Survey... the tornado continued on the ground northeast of Buna into southwest Newton County. (LCH)"
     },
     {
       "date": "2026-12-23T00:54:00+00:00",
@@ -50,6 +100,16 @@
       "lat": "30.39",
       "lon": "-94.04",
       "notes": "Tornadic debris signature observed on KLCH radar. (LCH)"
+    },
+    {
+      "date": "2026-12-23T00:34:00+00:00",
+      "ef": "UNK",
+      "location": "2 SW Evadale",
+      "county": "Jasper",
+      "state": "TX",
+      "lat": "30.33",
+      "lon": "-94.09",
+      "notes": "*** 1 FATAL... 7 INJ *** A tornado touched down at approximately 6:34 PM CST southwest of Evadale in southern Jasper County... initially producing minor tree damage. Th (LCH)"
     },
     {
       "date": "2026-12-15T00:21:00+00:00",
@@ -940,66 +1000,6 @@
       "lat": "32.32",
       "lon": "-90.34",
       "notes": "Home sustained roof damage with multiple trees down in the Kirkwood Subdivision on Royal Oak Dr. (JAN)"
-    },
-    {
-      "date": "2026-12-04T12:50:00+00:00",
-      "ef": "UNK",
-      "location": "1 SW Clinton",
-      "county": "Hinds",
-      "state": "MS",
-      "lat": "32.32",
-      "lon": "-90.35",
-      "notes": "Numerous trees down in Olde Vineyard Subdivision off Clinton-Raymond Rd... with a house sustaining roof damage on Concord Dr. (JAN)"
-    },
-    {
-      "date": "2026-12-04T11:42:00+00:00",
-      "ef": "UNK",
-      "location": "3 N Clay City",
-      "county": "Baldwin",
-      "state": "AL",
-      "lat": "30.52",
-      "lon": "-87.79",
-      "notes": "Trees and powerlines down along CR48 near the CR9 junction... matching a tornado debris signature on radar. Time estimated from radar. (MOB)"
-    },
-    {
-      "date": "2026-12-04T11:39:00+00:00",
-      "ef": "UNK",
-      "location": "2 NE Clay City",
-      "county": "Baldwin",
-      "state": "AL",
-      "lat": "30.51",
-      "lon": "-87.79",
-      "notes": "An EF2 tornado was determined to have occurred in the Silverhill area. The tornado appears to have developed just south of the Heidelberg Dr and CR 9 junction. A TDS wa (MOB)"
-    },
-    {
-      "date": "2026-12-04T00:42:00+00:00",
-      "ef": "UNK",
-      "location": "9 SE Sikes",
-      "county": "Winn",
-      "state": "LA",
-      "lat": "31.97",
-      "lon": "-92.41",
-      "notes": "This EF-1 tornado began early in the evening on December 3rd... 2026... along Parish Road 723 in east central Winn Parish in Central Louisiana. Initial damage was weak (SHV)"
-    },
-    {
-      "date": "2026-12-02T17:17:00+00:00",
-      "ef": "UNK",
-      "location": "2 E Sun City",
-      "county": "Maricopa",
-      "state": "AZ",
-      "lat": "33.62",
-      "lon": "-112.24",
-      "notes": "***DELAYED REPORT***A brief EF-0 tornado with maximum winds of 65-85 mph touched down in Peoria... just southwest of the Peoria Sports Complex. Based on the damage surv (PSR)"
-    },
-    {
-      "date": "2026-11-29T21:20:00+00:00",
-      "ef": "UNK",
-      "location": "2 SW Philpot",
-      "county": "Daviess",
-      "state": "KY",
-      "lat": "37.72",
-      "lon": "-87.02",
-      "notes": "A brief EF-0 tornado touched down 2 miles southwest of Philpot and continued on the ground for nearly 3 miles before lifting about 1 mile northeast of Philpot. A few tr (PAH)"
     }
   ],
   "ef5": [
