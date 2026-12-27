@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-26T12:27:01Z",
+  "generated_at": "2026-12-27T12:40:46Z",
   "recent": [
+    {
+      "date": "2026-12-23T17:05:00+00:00",
+      "ef": "UNK",
+      "location": "2 NE Ashton",
+      "county": "Ben Hill",
+      "state": "GA",
+      "lat": "31.72",
+      "lon": "-83.13",
+      "notes": "EF0 tornado confirmed by storm survey. (TAE)"
+    },
+    {
+      "date": "2026-12-23T16:22:00+00:00",
+      "ef": "UNK",
+      "location": "Eldorado",
+      "county": "Tift",
+      "state": "GA",
+      "lat": "31.36",
+      "lon": "-83.48",
+      "notes": "EF0 tornado confirmed by storm survey. (TAE)"
+    },
+    {
+      "date": "2026-12-23T15:44:00+00:00",
+      "ef": "UNK",
+      "location": "4 SW Bay",
+      "county": "Colquitt",
+      "state": "GA",
+      "lat": "31.14",
+      "lon": "-83.95",
+      "notes": "EF1 tornado confirmed by storm survey. (TAE)"
+    },
     {
       "date": "2026-12-23T06:57:00+00:00",
       "ef": "UNK",
@@ -970,36 +1000,6 @@
       "lat": "32.19",
       "lon": "-89.86",
       "notes": "This tornado touched down near the intersection of Johns Shiloh Road and Kersh Road where it did minor tree damage in a narrow... concentrated corridor. It tracked nort (JAN)"
-    },
-    {
-      "date": "2026-12-04T13:55:00+00:00",
-      "ef": "UNK",
-      "location": "4 S Ratliff Ferry",
-      "county": "Rankin",
-      "state": "MS",
-      "lat": "32.54",
-      "lon": "-89.85",
-      "notes": "TDS noted along Pete Lake Rd... along with video of the tornado. (JAN)"
-    },
-    {
-      "date": "2026-12-04T13:54:00+00:00",
-      "ef": "UNK",
-      "location": "3 N Sand Hill",
-      "county": "Rankin",
-      "state": "MS",
-      "lat": "32.53",
-      "lon": "-89.88",
-      "notes": "A tornado was observed by the public on private land north of MS Hwy 25 and west of Coal Bluff Road. The tornado produced mainly limb and minor tree damage along its br (JAN)"
-    },
-    {
-      "date": "2026-12-04T12:53:00+00:00",
-      "ef": "UNK",
-      "location": "1 SE Clinton",
-      "county": "Hinds",
-      "state": "MS",
-      "lat": "32.32",
-      "lon": "-90.33",
-      "notes": "Power lines down across Springridge Rd. at Abby Oaks Dr. (JAN)"
     }
   ],
   "ef5": [
