@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:40:46Z",
+  "generated_at": "2026-12-28T15:36:45Z",
   "recent": [
     {
       "date": "2026-12-23T17:05:00+00:00",
@@ -100,6 +100,16 @@
       "lat": "36.02",
       "lon": "-95.64",
       "notes": "A tornado snapped and uprooted trees... snapped power poles... damaged outbuildings... and snapped numerous large tree limbs along a nearly 5 mile track. Based on the o (TSA)"
+    },
+    {
+      "date": "2026-12-23T02:52:00+00:00",
+      "ef": "UNK",
+      "location": "3 E Pierce",
+      "county": "McIntosh",
+      "state": "OK",
+      "lat": "35.45",
+      "lon": "-95.66",
+      "notes": "A tornado damaged several small chicken houses... snapped the trunks of several softwood trees... snapped numerous large tree limbs... and damaged a couple wood-framed. (TSA)"
     },
     {
       "date": "2026-12-23T02:47:00+00:00",
@@ -990,16 +1000,6 @@
       "lat": "32.2",
       "lon": "-89.84",
       "notes": "TDS noted just E of Johns Shiloh rd. (JAN)"
-    },
-    {
-      "date": "2026-12-04T15:57:00+00:00",
-      "ef": "UNK",
-      "location": "4 N Johns",
-      "county": "Rankin",
-      "state": "MS",
-      "lat": "32.19",
-      "lon": "-89.86",
-      "notes": "This tornado touched down near the intersection of Johns Shiloh Road and Kersh Road where it did minor tree damage in a narrow... concentrated corridor. It tracked nort (JAN)"
     }
   ],
   "ef5": [
