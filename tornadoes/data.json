@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-28T15:36:45Z",
+  "generated_at": "2026-12-29T14:34:05Z",
   "recent": [
+    {
+      "date": "2026-12-29T03:59:00+00:00",
+      "ef": "UNK",
+      "location": "7 NE Comptche",
+      "county": "Mendocino",
+      "state": "CA",
+      "lat": "39.35",
+      "lon": "-123.51",
+      "notes": "[Landspout] Traffic Hazard due to Mud/Dirt/Rock Slides. Appx. 1.37\" of rain has fallen in the last 12hrs with 0.22\" in the last 3 hours. (EKA)"
+    },
     {
       "date": "2026-12-23T17:05:00+00:00",
       "ef": "UNK",
@@ -120,6 +130,26 @@
       "lat": "36.05",
       "lon": "-95.85",
       "notes": "A tornado damaged the roofs of several homes... damaged a bank and convenience store... destroyed privacy fences... and snapped numerous large tree limbs. Based on this (TSA)"
+    },
+    {
+      "date": "2026-12-23T01:30:00+00:00",
+      "ef": "UNK",
+      "location": "7 N Fields",
+      "county": "Beauregard",
+      "state": "LA",
+      "lat": "30.63",
+      "lon": "-93.6",
+      "notes": "A tornado touched down near Bivens in western Beauregard Parish at approximately 7:30 PM CST. The tornado moved to the northeast... with several pine trees uprooted whe (LCH)"
+    },
+    {
+      "date": "2026-12-23T01:07:00+00:00",
+      "ef": "UNK",
+      "location": "2 S Mittie",
+      "county": "Allen",
+      "state": "LA",
+      "lat": "30.67",
+      "lon": "-92.9",
+      "notes": "A tornado touched down in western Allen Parish near Ouiska Chitto Creek at approximately 7:07 PM CST. The tornado crossed Simmons Rd and passed through Simmons Settleme (LCH)"
     },
     {
       "date": "2026-12-23T00:56:00+00:00",
@@ -970,36 +1000,6 @@
       "lat": "32.55",
       "lon": "-89.24",
       "notes": "Downed trees along Roger Reid Rd & Prospect Rd N of Connehatta. (JAN)"
-    },
-    {
-      "date": "2026-12-04T16:18:00+00:00",
-      "ef": "UNK",
-      "location": "4 N Polkville",
-      "county": "Scott",
-      "state": "MS",
-      "lat": "32.25",
-      "lon": "-89.69",
-      "notes": "TDS on Hwy 13. (JAN)"
-    },
-    {
-      "date": "2026-12-04T16:08:00+00:00",
-      "ef": "UNK",
-      "location": "2 S Cross Roads",
-      "county": "Rankin",
-      "state": "MS",
-      "lat": "32.22",
-      "lon": "-89.77",
-      "notes": "TDS on Hwy 43. (JAN)"
-    },
-    {
-      "date": "2026-12-04T16:00:00+00:00",
-      "ef": "UNK",
-      "location": "5 N Johns",
-      "county": "Rankin",
-      "state": "MS",
-      "lat": "32.2",
-      "lon": "-89.84",
-      "notes": "TDS noted just E of Johns Shiloh rd. (JAN)"
     }
   ],
   "ef5": [
