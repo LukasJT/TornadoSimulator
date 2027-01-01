@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-31T13:54:21Z",
+  "generated_at": "2027-01-01T14:30:27Z",
   "recent": [
+    {
+      "date": "2026-12-31T20:15:00+00:00",
+      "ef": "UNK",
+      "location": "1 NW Altadena",
+      "county": "Los Angeles",
+      "state": "CA",
+      "lat": "34.2",
+      "lon": "-118.15",
+      "notes": "EF-0 Tornado based on an NWS Storm Survey... peak winds 80 mph with a path length of 0.5 miles and a width of 40 yard. Occurred in a residential area of Altadena. Damag (LOX)"
+    },
     {
       "date": "2026-12-23T17:05:00+00:00",
       "ef": "UNK",
@@ -990,16 +1000,6 @@
       "lat": "31.14",
       "lon": "-85.02",
       "notes": "Numerous pictures and video of a rotating wall cloud in the area with a brief TDS (tornadic debris signature) appearing on radar. Likely a brief tornado touchdown. No d (TAE)"
-    },
-    {
-      "date": "2026-12-04T17:30:00+00:00",
-      "ef": "UNK",
-      "location": "2 N Lucern",
-      "county": "Newton",
-      "state": "MS",
-      "lat": "32.55",
-      "lon": "-89.24",
-      "notes": "Downed trees along Roger Reid Rd & Prospect Rd N of Connehatta. (JAN)"
     }
   ],
   "ef5": [
