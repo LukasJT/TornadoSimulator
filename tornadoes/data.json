@@ -1,6 +1,26 @@
 {
-  "generated_at": "2027-01-01T14:30:27Z",
+  "generated_at": "2027-01-02T13:01:11Z",
   "recent": [
+    {
+      "date": "2027-01-01T14:18:00+00:00",
+      "ef": "UNK",
+      "location": "2 W Oxnard",
+      "county": "Ventura",
+      "state": "CA",
+      "lat": "34.2",
+      "lon": "-119.25",
+      "notes": "EF-0 tornado based on an NWS storm survey... peak winds of 70 mph with a path length of 0.5 miles and a width of 25 yards. Occurred in a residential mobile home park in (LOX)"
+    },
+    {
+      "date": "2027-01-01T11:23:00+00:00",
+      "ef": "UNK",
+      "location": "1 SE Lompoc",
+      "county": "Santa Barbara",
+      "state": "CA",
+      "lat": "34.65",
+      "lon": "-120.45",
+      "notes": "A severe thunderstorm produced a tornado that tracked through the city of Lompoc. Damaged included a power pole that was ripped from the ground... with the base moved i (LOX)"
+    },
     {
       "date": "2026-12-31T20:15:00+00:00",
       "ef": "UNK",
@@ -980,26 +1000,6 @@
       "lat": "33.81",
       "lon": "-84.81",
       "notes": "NWS Storm Survey found EF-0 Tornado Damage with max wind speeds of 70mph found near Bakers Bridge Road. (FFC)"
-    },
-    {
-      "date": "2026-12-04T22:17:00+00:00",
-      "ef": "UNK",
-      "location": "5 NE Hentown",
-      "county": "Early",
-      "state": "GA",
-      "lat": "31.34",
-      "lon": "-84.8",
-      "notes": "Tornadic debris signature (TDS) on radar with a corresponding picture of a wall cloud from this area. There was likely a brief tornado touchdown in this rural area base (TAE)"
-    },
-    {
-      "date": "2026-12-04T21:12:00+00:00",
-      "ef": "UNK",
-      "location": "2 NE Saffold",
-      "county": "Early",
-      "state": "GA",
-      "lat": "31.14",
-      "lon": "-85.02",
-      "notes": "Numerous pictures and video of a rotating wall cloud in the area with a brief TDS (tornadic debris signature) appearing on radar. Likely a brief tornado touchdown. No d (TAE)"
     }
   ],
   "ef5": [
